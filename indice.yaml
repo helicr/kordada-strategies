@@ -1,5 +1,7 @@
-# Indice maquina-legible del catalogo de estrategias.
-# Generado desde estrategias/*.md; estado: idea | en simulacion | validada | descartada
+# Indice maquina-legible del catalogo de estrategias (esquema v2, 2027-01-01).
+# venues: modo api|api_demo|api_real|manual|no|por_confirmar; instrumento spot_cripto|xstock_convert|real|cfd|-
+# estado: idea | en simulacion | validada | descartada
+esquema: 2
 total: 285
 estrategias:
 - id: T01
@@ -13,8 +15,17 @@ estrategias:
   - etf
   timeframe: 4h–semanal
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T02
   nombre: Cruce EMA rápida/lenta
   familia: tendencia
@@ -26,8 +37,17 @@ estrategias:
   - etf
   timeframe: 15m–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T03
   nombre: Precio sobre media larga + cruce (elegida por Helí)
   familia: tendencia
@@ -38,8 +58,17 @@ estrategias:
   - futuros
   timeframe: Diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T04
   nombre: Triple alineación EMA
   familia: tendencia
@@ -51,8 +80,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T05
   nombre: Retroceso a la EMA (pullback)
   familia: tendencia
@@ -63,8 +101,17 @@ estrategias:
   - futuros
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T06
   nombre: Donchian / Turtle
   familia: tendencia
@@ -76,8 +123,17 @@ estrategias:
   - etf
   timeframe: Diario–semanal
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T07
   nombre: Ruptura máximo/mínimo N días
   familia: tendencia
@@ -87,8 +143,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T08
   nombre: ADX/DMI
   familia: tendencia
@@ -100,8 +165,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T09
   nombre: Supertrend
   familia: tendencia
@@ -112,8 +186,17 @@ estrategias:
   - futuros
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T10
   nombre: Ichimoku
   familia: tendencia
@@ -125,8 +208,17 @@ estrategias:
   - etf
   timeframe: 4h–semanal
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T11
   nombre: Parabolic SAR
   familia: tendencia
@@ -137,8 +229,17 @@ estrategias:
   - acciones
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T12
   nombre: Canal de Keltner (ruptura)
   familia: tendencia
@@ -149,8 +250,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T13
   nombre: Chandelier Exit / trailing ATR
   familia: tendencia
@@ -161,8 +271,17 @@ estrategias:
   - futuros
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T14
   nombre: Medias adaptativas KAMA/HMA/DEMA
   familia: tendencia
@@ -173,8 +292,17 @@ estrategias:
   - futuros
   timeframe: 15m–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T15
   nombre: Regresión lineal / pendiente OLS
   familia: tendencia
@@ -185,8 +313,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: T16
   nombre: Alligator (Williams)
   familia: tendencia
@@ -196,8 +333,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M01
   nombre: MACD cruce de señal
   familia: momentum
@@ -209,8 +355,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M02
   nombre: MACD cruce de cero
   familia: momentum
@@ -221,8 +376,17 @@ estrategias:
   - futuros
   timeframe: 4h–semanal
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M03
   nombre: 'MACD histograma: giro'
   familia: momentum
@@ -232,8 +396,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M04
   nombre: ROC / momentum porcentual
   familia: momentum
@@ -245,8 +418,17 @@ estrategias:
   - forex
   timeframe: 1h–mensual
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M05
   nombre: Momentum serie temporal (TSMOM)
   familia: momentum
@@ -258,8 +440,17 @@ estrategias:
   - forex
   timeframe: Mensual
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M06
   nombre: Momentum transversal / ranking
   familia: momentum
@@ -269,8 +460,17 @@ estrategias:
   - cripto
   timeframe: Mensual
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M07
   nombre: RSI como momentum
   familia: momentum
@@ -281,8 +481,17 @@ estrategias:
   - forex
   timeframe: 4h–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M08
   nombre: Estocástico en tendencia
   familia: momentum
@@ -293,8 +502,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M09
   nombre: CCI ruptura
   familia: momentum
@@ -305,8 +523,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M10
   nombre: Awesome/Accelerator Oscillator
   familia: momentum
@@ -316,8 +543,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M11
   nombre: Divergencias RSI/MACD
   familia: momentum
@@ -328,8 +564,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M12
   nombre: Ruptura con volumen
   familia: momentum
@@ -339,8 +584,17 @@ estrategias:
   - etf
   timeframe: 15m–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: M13
   nombre: Fuerza relativa vs índice
   familia: momentum
@@ -350,8 +604,17 @@ estrategias:
   - cripto
   timeframe: Semanal–mensual
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R01
   nombre: RSI clásico sobreventa
   familia: reversion
@@ -362,8 +625,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R02
   nombre: RSI-2 Connors con filtro
   familia: reversion
@@ -373,8 +645,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R03
   nombre: Bollinger toque y reentrada
   familia: reversion
@@ -386,8 +667,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R04
   nombre: Bollinger %B extremo
   familia: reversion
@@ -397,8 +687,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R05
   nombre: Z-score de precio
   familia: reversion
@@ -409,8 +708,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R06
   nombre: Desviación vs VWAP
   familia: reversion
@@ -421,8 +729,17 @@ estrategias:
   - cripto
   timeframe: 1m–15m
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R07
   nombre: Estocástico en rango
   familia: reversion
@@ -432,8 +749,17 @@ estrategias:
   - cripto
   timeframe: 15m–4h
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R08
   nombre: CCI extremo en rango
   familia: reversion
@@ -443,8 +769,17 @@ estrategias:
   - acciones
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R09
   nombre: Williams %R
   familia: reversion
@@ -454,8 +789,17 @@ estrategias:
   - cripto
   timeframe: 1h–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R10
   nombre: Pares cointegrados (pairs)
   familia: reversion
@@ -466,8 +810,17 @@ estrategias:
   - cripto
   timeframe: 1h–diario
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R11
   nombre: Ratio entre dos activos
   familia: reversion
@@ -477,8 +830,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R12
   nombre: Reversión tras gap
   familia: reversion
@@ -487,8 +849,17 @@ estrategias:
   - etf
   timeframe: Diario
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R13
   nombre: Comprar la caída escalonada
   familia: reversion
@@ -498,8 +869,17 @@ estrategias:
   - acciones
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R14
   nombre: Filtro de régimen Hurst/ADX
   familia: reversion
@@ -507,8 +887,17 @@ estrategias:
   - todos
   timeframe: Diario
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: R15
   nombre: Kalman / media dinámica
   familia: reversion
@@ -518,8 +907,17 @@ estrategias:
   - pares
   timeframe: 1h–diario
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B01
   nombre: Ruptura de rango / Donchian
   familia: ruptura-volatilidad
@@ -531,8 +929,17 @@ estrategias:
   - etf
   timeframe: 4h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B02
   nombre: Squeeze Bollinger/Keltner (TTM)
   familia: ruptura-volatilidad
@@ -543,8 +950,17 @@ estrategias:
   - futuros
   timeframe: 15m–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B03
   nombre: Expansión de volatilidad ATR
   familia: ruptura-volatilidad
@@ -555,8 +971,17 @@ estrategias:
   - acciones
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B04
   nombre: Opening Range Breakout (ORB)
   familia: ruptura-volatilidad
@@ -566,8 +991,17 @@ estrategias:
   - futuros
   timeframe: Intradía
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B05
   nombre: Gap and go / gap fade
   familia: ruptura-volatilidad
@@ -576,8 +1010,17 @@ estrategias:
   - etf
   timeframe: Diario/intradía
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B06
   nombre: Ruptura soporte/resistencia horizontal
   familia: ruptura-volatilidad
@@ -588,8 +1031,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B07
   nombre: Ruptura de figura chartista
   familia: ruptura-volatilidad
@@ -599,8 +1051,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B08
   nombre: NR7 / inside bar
   familia: ruptura-volatilidad
@@ -611,8 +1072,17 @@ estrategias:
   - forex
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B09
   nombre: Ruptura de VWAP / bandas VWAP
   familia: ruptura-volatilidad
@@ -622,8 +1092,17 @@ estrategias:
   - futuros
   timeframe: 1m–15m
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B10
   nombre: Ruptura canal Keltner
   familia: ruptura-volatilidad
@@ -634,8 +1113,17 @@ estrategias:
   - futuros
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B11
   nombre: Trailing por volatilidad (Chandelier)
   familia: ruptura-volatilidad
@@ -646,8 +1134,17 @@ estrategias:
   - futuros
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B12
   nombre: Ruptura máximos históricos/52 sem.
   familia: ruptura-volatilidad
@@ -657,8 +1154,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: B13
   nombre: Bollinger band walk
   familia: ruptura-volatilidad
@@ -668,8 +1174,17 @@ estrategias:
   - etf
   timeframe: 1h–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G01
   nombre: Grid trading spot
   familia: grid-dca
@@ -678,8 +1193,17 @@ estrategias:
   - forex
   timeframe: 15m–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G02
   nombre: Grid infinito / trailing grid
   familia: grid-dca
@@ -687,8 +1211,17 @@ estrategias:
   - cripto
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G03
   nombre: DCA periódico
   familia: grid-dca
@@ -698,8 +1231,17 @@ estrategias:
   - acciones
   timeframe: Semanal–mensual
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G04
   nombre: DCA táctico en caídas
   familia: grid-dca
@@ -709,8 +1251,17 @@ estrategias:
   - acciones
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G05
   nombre: Martingala
   familia: grid-dca
@@ -720,8 +1271,17 @@ estrategias:
   - (casino)
   timeframe: Intradía–diario
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G06
   nombre: Anti-martingala / piramidación
   familia: grid-dca
@@ -731,8 +1291,17 @@ estrategias:
   - futuros
   timeframe: Diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G07
   nombre: Value averaging
   familia: grid-dca
@@ -742,8 +1311,17 @@ estrategias:
   - cripto
   timeframe: Mensual
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G08
   nombre: Rebalanceo por bandas
   familia: grid-dca
@@ -753,8 +1331,17 @@ estrategias:
   - acciones
   timeframe: Mensual–trimestral
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: G09
   nombre: Grid con futuros/perpetuos
   familia: grid-dca
@@ -763,8 +1350,17 @@ estrategias:
   - futuros
   timeframe: 15m–diario
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P01
   nombre: Velas de giro (envolvente, martillo)
   familia: patrones-estacionalidad
@@ -774,8 +1370,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P02
   nombre: Doji / indecisión en extremo
   familia: patrones-estacionalidad
@@ -785,8 +1390,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P03
   nombre: Hombro-cabeza-hombro
   familia: patrones-estacionalidad
@@ -797,8 +1411,17 @@ estrategias:
   - etf
   timeframe: Diario–semanal
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P04
   nombre: Doble suelo/techo
   familia: patrones-estacionalidad
@@ -808,8 +1431,17 @@ estrategias:
   - forex
   timeframe: 4h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P05
   nombre: Triángulos, banderas, cuñas
   familia: patrones-estacionalidad
@@ -819,8 +1451,17 @@ estrategias:
   - forex
   timeframe: 1h–diario
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P06
   nombre: Retrocesos Fibonacci
   familia: patrones-estacionalidad
@@ -830,8 +1471,17 @@ estrategias:
   - acciones
   timeframe: 1h–diario
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P07
   nombre: Pivotes y niveles S/R
   familia: patrones-estacionalidad
@@ -842,8 +1492,17 @@ estrategias:
   - acciones
   timeframe: Intradía–diario
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P08
   nombre: Estacionalidad mensual
   familia: patrones-estacionalidad
@@ -853,8 +1512,17 @@ estrategias:
   - cripto
   timeframe: Mensual
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P09
   nombre: Efectos de calendario corto
   familia: patrones-estacionalidad
@@ -863,8 +1531,17 @@ estrategias:
   - etf
   timeframe: Diario
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P10
   nombre: Earnings drift (PEAD)
   familia: patrones-estacionalidad
@@ -872,8 +1549,17 @@ estrategias:
   - acciones
   timeframe: Diario
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P11
   nombre: Pre/post resultados y eventos
   familia: patrones-estacionalidad
@@ -882,8 +1568,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P12
   nombre: Ciclo halving cripto
   familia: patrones-estacionalidad
@@ -891,8 +1586,17 @@ estrategias:
   - cripto
   timeframe: Mensual
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: P13
   nombre: Vencimientos y pinning de opciones
   familia: patrones-estacionalidad
@@ -902,8 +1606,17 @@ estrategias:
   - cripto
   timeframe: Diario
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q01
   nombre: Pairs trading (cointegración)
   familia: cuantitativas
@@ -914,8 +1627,17 @@ estrategias:
   - forex
   timeframe: varios
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q02
   nombre: Arbitraje estadístico en cesta (PCA/residuos)
   familia: cuantitativas
@@ -925,8 +1647,17 @@ estrategias:
   - forex
   timeframe: varios
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q03
   nombre: Market making
   familia: cuantitativas
@@ -937,8 +1668,17 @@ estrategias:
   - acciones
   timeframe: varios
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q04
   nombre: Scalping / HFT básico
   familia: cuantitativas
@@ -948,8 +1688,17 @@ estrategias:
   - forex
   timeframe: varios
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q05
   nombre: Carry genérico
   familia: cuantitativas
@@ -960,8 +1709,17 @@ estrategias:
   - bonos
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q06
   nombre: Momentum cross-sectional
   familia: cuantitativas
@@ -972,8 +1730,17 @@ estrategias:
   - futuros
   timeframe: varios
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q07
   nombre: Factor investing
   familia: cuantitativas
@@ -982,8 +1749,17 @@ estrategias:
   - etf
   timeframe: varios
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q08
   nombre: Rotación sectorial / TAA
   familia: cuantitativas
@@ -993,8 +1769,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q09
   nombre: Volatility targeting / risk parity
   familia: cuantitativas
@@ -1002,8 +1787,17 @@ estrategias:
   - todos
   timeframe: varios
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q10
   nombre: Carry FX
   familia: cuantitativas
@@ -1011,8 +1805,17 @@ estrategias:
   - forex
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q11
   nombre: Momentum/reversión cruces FX
   familia: cuantitativas
@@ -1020,8 +1823,17 @@ estrategias:
   - forex
   timeframe: varios
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q12
   nombre: Tendencia CTA (managed futures)
   familia: cuantitativas
@@ -1029,8 +1841,17 @@ estrategias:
   - futuros
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q13
   nombre: Carry / roll yield futuros
   familia: cuantitativas
@@ -1038,8 +1859,17 @@ estrategias:
   - futuros
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: Q14
   nombre: Spreads calendario / relative value
   familia: cuantitativas
@@ -1047,8 +1877,17 @@ estrategias:
   - futuros
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O01
   nombre: Covered call
   familia: opciones
@@ -1058,8 +1897,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O02
   nombre: Cash-secured put / wheel
   familia: opciones
@@ -1068,8 +1916,17 @@ estrategias:
   - etf
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O03
   nombre: Vertical spreads
   familia: opciones
@@ -1079,8 +1936,17 @@ estrategias:
   - acciones
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O04
   nombre: Iron condor / short strangle
   familia: opciones
@@ -1088,8 +1954,17 @@ estrategias:
   - indices
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O05
   nombre: Long straddle/strangle
   familia: opciones
@@ -1099,8 +1974,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O06
   nombre: Calendar/diagonal spreads
   familia: opciones
@@ -1109,8 +1993,17 @@ estrategias:
   - acciones
   timeframe: varios
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C01
   nombre: Funding rate arbitrage
   familia: cripto
@@ -1118,8 +2011,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C02
   nombre: Basis trade / cash-and-carry
   familia: cripto
@@ -1128,8 +2030,17 @@ estrategias:
   - eth
   timeframe: varios
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C03
   nombre: Arbitraje triangular
   familia: cripto
@@ -1137,8 +2048,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C04
   nombre: Arbitraje entre exchanges
   familia: cripto
@@ -1146,8 +2066,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: ML01
   nombre: Clasificación/regresión de señales
   familia: ml
@@ -1157,8 +2086,17 @@ estrategias:
   - etf
   timeframe: varios
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: ML02
   nombre: Ranking cross-sectional ML
   familia: ml
@@ -1167,8 +2105,17 @@ estrategias:
   - acciones
   timeframe: varios
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: ML03
   nombre: Aprendizaje por refuerzo (RL)
   familia: ml
@@ -1177,8 +2124,17 @@ estrategias:
   - futuros
   timeframe: varios
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: ML04
   nombre: NLP / sentimiento y eventos
   familia: ml
@@ -1187,8 +2143,17 @@ estrategias:
   - cripto
   timeframe: varios
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L01
   nombre: Indexación buy & hold
   familia: inversion-largo-plazo
@@ -1197,8 +2162,17 @@ estrategias:
   - fondos
   timeframe: 10+ años
   dificultad: 1
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L02
   nombre: DCA a largo plazo
   familia: inversion-largo-plazo
@@ -1208,8 +2182,17 @@ estrategias:
   - cripto
   timeframe: 5+ años
   dificultad: 1
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L03
   nombre: Value investing
   familia: inversion-largo-plazo
@@ -1218,8 +2201,17 @@ estrategias:
   - fondos
   timeframe: 3–10 años
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L04
   nombre: Growth
   familia: inversion-largo-plazo
@@ -1228,8 +2220,17 @@ estrategias:
   - fondos
   timeframe: 3–10 años
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L05
   nombre: Dividendos y rentas
   familia: inversion-largo-plazo
@@ -1239,8 +2240,17 @@ estrategias:
   - fondos
   timeframe: 5+ años
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L06
   nombre: Escalera de bonos/letras
   familia: inversion-largo-plazo
@@ -1249,8 +2259,17 @@ estrategias:
   - fondos
   timeframe: 1–10 años
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L07
   nombre: Inversión por factores (ver Q07)
   familia: inversion-largo-plazo
@@ -1259,8 +2278,17 @@ estrategias:
   - etf
   timeframe: 5+ años
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: L08
   nombre: 'Vehículo en España: fondo vs ETF'
   familia: inversion-largo-plazo
@@ -1269,8 +2297,17 @@ estrategias:
   - etf
   timeframe: —
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP01
   nombre: Cartera permanente (Harry Browne)
   familia: construccion-cartera
@@ -1280,8 +2317,17 @@ estrategias:
   - bonos
   timeframe: 10+ años
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP02
   nombre: Core-satellite
   familia: construccion-cartera
@@ -1292,8 +2338,17 @@ estrategias:
   - cripto
   timeframe: 5+ años
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP03
   nombre: Rotación sectorial/temática (ver Q08)
   familia: construccion-cartera
@@ -1301,8 +2356,17 @@ estrategias:
   - etf
   timeframe: meses–años
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP04
   nombre: Asignación estratégica (SAA)
   familia: construccion-cartera
@@ -1311,8 +2375,17 @@ estrategias:
   - etf
   timeframe: 5+ años
   dificultad: 1
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP05
   nombre: Asignación táctica (TAA)
   familia: construccion-cartera
@@ -1321,8 +2394,17 @@ estrategias:
   - etf
   timeframe: meses–años
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP06
   nombre: Rebalanceo por bandas/calendario (ver G08)
   familia: construccion-cartera
@@ -1332,8 +2414,17 @@ estrategias:
   - cripto
   timeframe: continuo
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP07
   nombre: Paridad de riesgo (ver Q09)
   familia: construccion-cartera
@@ -1343,8 +2434,17 @@ estrategias:
   - etf
   timeframe: 5+ años
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP08
   nombre: Cartera 60/40 y variantes
   familia: construccion-cartera
@@ -1354,8 +2454,17 @@ estrategias:
   - bonos
   timeframe: 5+ años
   dificultad: 1
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CP09
   nombre: Glidepath por edad/objetivo
   familia: construccion-cartera
@@ -1364,8 +2473,17 @@ estrategias:
   - etf
   timeframe: décadas
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF01
   nombre: VWAP de sesión
   familia: order-flow-volumen
@@ -1377,8 +2495,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF02
   nombre: VWAP anclado
   familia: order-flow-volumen
@@ -1390,8 +2517,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF03
   nombre: Volume profile POC/VAH/VAL
   familia: order-flow-volumen
@@ -1403,8 +2539,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF04
   nombre: Naked POC
   familia: order-flow-volumen
@@ -1416,8 +2561,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF05
   nombre: Delta y divergencia
   familia: order-flow-volumen
@@ -1429,8 +2583,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF06
   nombre: CVD y divergencia
   familia: order-flow-volumen
@@ -1442,8 +2605,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF07
   nombre: Footprint imbalances/absorción
   familia: order-flow-volumen
@@ -1455,8 +2627,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF08
   nombre: OBV / Chaikin Money Flow
   familia: order-flow-volumen
@@ -1468,8 +2649,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OF09
   nombre: Clímax de volumen
   familia: order-flow-volumen
@@ -1481,8 +2671,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: WY01
   nombre: Spring
   familia: wyckoff-elliott
@@ -1494,8 +2693,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: WY02
   nombre: Upthrust/UTAD
   familia: wyckoff-elliott
@@ -1507,8 +2715,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: WY03
   nombre: SOS/LPS, SOW/LPSY
   familia: wyckoff-elliott
@@ -1520,8 +2737,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: WY04
   nombre: Esfuerzo vs resultado (filtro)
   familia: wyckoff-elliott
@@ -1533,8 +2759,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EL01
   nombre: Comprar onda 3
   familia: wyckoff-elliott
@@ -1546,8 +2781,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EL02
   nombre: Comprar fin de C
   familia: wyckoff-elliott
@@ -1559,8 +2803,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EL03
   nombre: Escenarios e invalidación
   familia: wyckoff-elliott
@@ -1572,8 +2825,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 5
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM01
   nombre: Curva 2s10s
   familia: intermarket-sentimiento
@@ -1585,8 +2847,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM02
   nombre: Dólar DXY
   familia: intermarket-sentimiento
@@ -1598,8 +2869,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM03
   nombre: Tipos reales y oro/BTC
   familia: intermarket-sentimiento
@@ -1611,8 +2891,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM04
   nombre: Ratio cobre/oro
   familia: intermarket-sentimiento
@@ -1624,8 +2913,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM05
   nombre: Correlaciones móviles
   familia: intermarket-sentimiento
@@ -1637,8 +2935,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: IM06
   nombre: Spreads high yield
   familia: intermarket-sentimiento
@@ -1650,8 +2957,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE01
   nombre: Fear & Greed
   familia: intermarket-sentimiento
@@ -1663,8 +2979,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE02
   nombre: Put/call ratio
   familia: intermarket-sentimiento
@@ -1676,8 +3001,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE03
   nombre: COT posicionamiento
   familia: intermarket-sentimiento
@@ -1689,8 +3023,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE04
   nombre: VIX y estructura temporal
   familia: intermarket-sentimiento
@@ -1702,8 +3045,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE05
   nombre: Encuestas AAII/II
   familia: intermarket-sentimiento
@@ -1715,8 +3067,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SE06
   nombre: Funding y open interest cripto
   familia: intermarket-sentimiento
@@ -1728,8 +3089,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC01
   nombre: MVRV
   familia: on-chain-defi
@@ -1741,8 +3111,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC02
   nombre: SOPR/aSOPR
   familia: on-chain-defi
@@ -1754,8 +3133,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC03
   nombre: Flujos a exchanges
   familia: on-chain-defi
@@ -1767,8 +3155,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC04
   nombre: Ballenas y CDD
   familia: on-chain-defi
@@ -1780,8 +3177,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC05
   nombre: Hashrate / hash ribbons
   familia: on-chain-defi
@@ -1793,8 +3199,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC06
   nombre: NUPL y LTH/STH
   familia: on-chain-defi
@@ -1806,8 +3221,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: OC07
   nombre: Reservas exchanges/stablecoins
   familia: on-chain-defi
@@ -1819,8 +3243,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF01
   nombre: Staking nativo
   familia: on-chain-defi
@@ -1832,8 +3265,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF02
   nombre: Lending stablecoins
   familia: on-chain-defi
@@ -1845,8 +3287,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF03
   nombre: LP stable/stable
   familia: on-chain-defi
@@ -1858,8 +3309,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF04
   nombre: LP par volátil
   familia: on-chain-defi
@@ -1871,8 +3331,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF05
   nombre: Yield farming
   familia: on-chain-defi
@@ -1884,8 +3353,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF06
   nombre: Liquid staking/restaking
   familia: on-chain-defi
@@ -1897,8 +3375,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: DF07
   nombre: Delta-neutral DeFi
   familia: on-chain-defi
@@ -1910,8 +3397,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV01
   nombre: Anuncio de split
   familia: eventos-corporativos
@@ -1923,8 +3419,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV02
   nombre: Buyback
   familia: eventos-corporativos
@@ -1936,8 +3441,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV03
   nombre: Compras insiders cluster
   familia: eventos-corporativos
@@ -1949,8 +3463,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV04
   nombre: Cambios de dividendo
   familia: eventos-corporativos
@@ -1962,8 +3485,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 2
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV05
   nombre: Spin-offs
   familia: eventos-corporativos
@@ -1975,8 +3507,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV06
   nombre: Inclusión/exclusión índice
   familia: eventos-corporativos
@@ -1988,8 +3529,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 3
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EV07
   nombre: Guidance y revisiones
   familia: eventos-corporativos
@@ -2001,8 +3551,17 @@ estrategias:
   - futuros
   timeframe: ver ficha
   dificultad: 4
-  kraken_spot: false
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC01
   nombre: Squeeze en valores muy vendidos en corto
   familia: acciones-etf-fondos-reit
@@ -2010,8 +3569,17 @@ estrategias:
   - acciones
   timeframe: Días–semanas
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC02
   nombre: Calidad de beneficios / accruals
   familia: acciones-etf-fondos-reit
@@ -2019,8 +3587,17 @@ estrategias:
   - acciones
   timeframe: 6–12 meses
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC03
   nombre: Captura de dividendo ex-date (falsación)
   familia: acciones-etf-fondos-reit
@@ -2029,8 +3606,17 @@ estrategias:
   - etf
   timeframe: 1–6 sesiones
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC04
   nombre: Merger arbitrage en efectivo
   familia: acciones-etf-fondos-reit
@@ -2038,8 +3624,17 @@ estrategias:
   - acciones
   timeframe: Semanas–meses
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC05
   nombre: Merger arbitrage en acciones/collar
   familia: acciones-etf-fondos-reit
@@ -2047,8 +3642,17 @@ estrategias:
   - acciones
   timeframe: Meses
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC06
   nombre: Arbitraje convertibles delta-neutral
   familia: acciones-etf-fondos-reit
@@ -2057,8 +3661,17 @@ estrategias:
   - bonos
   timeframe: Semanas–meses
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC07
   nombre: ETF UCITS prima/descuento vs iNAV
   familia: acciones-etf-fondos-reit
@@ -2066,8 +3679,17 @@ estrategias:
   - etf
   timeframe: Intradía–días
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC08
   nombre: ETF apalancado/inverso UCITS táctico
   familia: acciones-etf-fondos-reit
@@ -2075,8 +3697,17 @@ estrategias:
   - etf
   timeframe: Días
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC09
   nombre: Tax-loss harvesting España
   familia: acciones-etf-fondos-reit
@@ -2086,8 +3717,17 @@ estrategias:
   - fondos
   timeframe: Mensual/cierre anual
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC10
   nombre: REIT/SOCIMI descuento NAV + AFFO
   familia: acciones-etf-fondos-reit
@@ -2096,8 +3736,17 @@ estrategias:
   - acciones
   timeframe: Meses–años
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC11
   nombre: REIT rotación por sensibilidad a tipos
   familia: acciones-etf-fondos-reit
@@ -2106,8 +3755,17 @@ estrategias:
   - acciones
   timeframe: Meses
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC12
   nombre: Momentum de fondos con traspasos
   familia: acciones-etf-fondos-reit
@@ -2115,8 +3773,17 @@ estrategias:
   - fondos
   timeframe: Mensual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC13
   nombre: Closed-end funds descuento NAV
   familia: acciones-etf-fondos-reit
@@ -2125,8 +3792,17 @@ estrategias:
   - acciones
   timeframe: Semanas–meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC14
   nombre: Expiración lockup IPO
   familia: acciones-etf-fondos-reit
@@ -2134,8 +3810,17 @@ estrategias:
   - acciones
   timeframe: Evento
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC15
   nombre: SPAC descuento a trust y redención
   familia: acciones-etf-fondos-reit
@@ -2143,8 +3828,17 @@ estrategias:
   - acciones
   timeframe: Meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC16
   nombre: Paridad dual-class / ADR-local
   familia: acciones-etf-fondos-reit
@@ -2152,8 +3846,17 @@ estrategias:
   - acciones
   timeframe: Días–semanas
   dificultad: 5
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: AC17
   nombre: Clon 13F paciente / crowding
   familia: acciones-etf-fondos-reit
@@ -2161,8 +3864,17 @@ estrategias:
   - acciones
   timeframe: Trimestral
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS01
   nombre: Prima/descuento xStock fuera de horario
   familia: xstocks
@@ -2171,8 +3883,17 @@ estrategias:
   - acciones
   timeframe: Nocturno
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS02
   nombre: Gap de apertura del lunes xStocks
   familia: xstocks
@@ -2181,8 +3902,17 @@ estrategias:
   - acciones
   timeframe: Semanal
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS03
   nombre: Ex-dividendo y multiplier xStocks (datos)
   familia: xstocks
@@ -2190,8 +3920,17 @@ estrategias:
   - xstocks
   timeframe: Diario
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS04
   nombre: Base xStock vs acción real misma cuenta
   familia: xstocks
@@ -2200,8 +3939,17 @@ estrategias:
   - acciones
   timeframe: Intradía
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS05
   nombre: IPO Access vía xStocks
   familia: xstocks
@@ -2209,8 +3957,17 @@ estrategias:
   - xstocks
   timeframe: Evento
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: XS06
   nombre: Yield overlay xStocks Vaults
   familia: xstocks
@@ -2219,8 +3976,17 @@ estrategias:
   - cripto
   timeframe: Semanas–meses
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX01
   nombre: Ruptura rango asiático apertura Londres
   familia: forex
@@ -2228,8 +3994,17 @@ estrategias:
   - forex
   timeframe: M5–M15
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX02
   nombre: Solape Londres–Nueva York
   familia: forex
@@ -2237,8 +4012,17 @@ estrategias:
   - forex
   timeframe: M5–M30
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX03
   nombre: Fixing WMR fin de mes
   familia: forex
@@ -2246,8 +4030,17 @@ estrategias:
   - forex
   timeframe: Mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX04
   nombre: Sorpresa macro CPI/NFP/FOMC diferida
   familia: forex
@@ -2256,8 +4049,17 @@ estrategias:
   - oro
   timeframe: Evento
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX05
   nombre: Overlay defensivo de eventos macro
   familia: forex
@@ -2266,8 +4068,17 @@ estrategias:
   - materias-primas
   timeframe: Overlay
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX06
   nombre: Intervención bancos centrales
   familia: forex
@@ -2275,8 +4086,17 @@ estrategias:
   - forex
   timeframe: H1–D1
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX07
   nombre: Desalineación PPP/BEER largo plazo
   familia: forex
@@ -2284,8 +4104,17 @@ estrategias:
   - forex
   timeframe: Mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX08
   nombre: Risk reversal FX filtro skew
   familia: forex
@@ -2294,8 +4123,17 @@ estrategias:
   - opciones
   timeframe: Diario/semanal
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX09
   nombre: Carry FX vol targeting y filtro crash
   familia: forex
@@ -2303,8 +4141,17 @@ estrategias:
   - forex
   timeframe: Semanal/mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: FX10
   nombre: Repricing senda tipos diferencial 2 años
   familia: forex
@@ -2313,8 +4160,17 @@ estrategias:
   - bonos
   timeframe: D1
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM01
   nombre: Basis cross-section backwardation/contango
   familia: materias-primas-futuros
@@ -2323,8 +4179,17 @@ estrategias:
   - materias-primas
   timeframe: Mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM02
   nombre: Roll óptimo / enhanced roll
   familia: materias-primas-futuros
@@ -2333,8 +4198,17 @@ estrategias:
   - materias-primas
   timeframe: Mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM03
   nombre: Escasez por inventarios stocks-to-use
   familia: materias-primas-futuros
@@ -2343,8 +4217,17 @@ estrategias:
   - materias-primas
   timeframe: Semanal/mensual
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM04
   nombre: Sorpresa EIA petróleo
   familia: materias-primas-futuros
@@ -2353,8 +4236,17 @@ estrategias:
   - materias-primas
   timeframe: Semanal
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM05
   nombre: Gas natural almacenamiento + HDD/CDD
   familia: materias-primas-futuros
@@ -2363,8 +4255,17 @@ estrategias:
   - materias-primas
   timeframe: Semanal
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM06
   nombre: Estacionalidad agrícola old/new crop
   familia: materias-primas-futuros
@@ -2373,8 +4274,17 @@ estrategias:
   - materias-primas
   timeframe: Semanal estacional
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM07
   nombre: Sorpresa WASDE stocks finales
   familia: materias-primas-futuros
@@ -2383,8 +4293,17 @@ estrategias:
   - materias-primas
   timeframe: Mensual
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM08
   nombre: Crack spread 3-2-1 estacional
   familia: materias-primas-futuros
@@ -2393,8 +4312,17 @@ estrategias:
   - materias-primas
   timeframe: D1
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM09
   nombre: Crush soja y Brent-WTI físico
   familia: materias-primas-futuros
@@ -2403,8 +4331,17 @@ estrategias:
   - materias-primas
   timeframe: D1
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CM10
   nombre: Ratio oro/plata ventana rodante
   familia: materias-primas-futuros
@@ -2414,8 +4351,17 @@ estrategias:
   - oro
   timeframe: D1
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF01
   nombre: Duración táctica + convexidad
   familia: renta-fija
@@ -2424,8 +4370,17 @@ estrategias:
   - etf
   timeframe: Semanas–meses
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF02
   nombre: Steepener/flattener y butterfly DV01
   familia: renta-fija
@@ -2434,8 +4389,17 @@ estrategias:
   - futuros
   timeframe: Días–meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF03
   nombre: Carry y roll-down riding the curve
   familia: renta-fija
@@ -2444,8 +4408,17 @@ estrategias:
   - etf
   timeframe: Meses
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF04
   nombre: Relative value crédito BBB/BB e IG/HY
   familia: renta-fija
@@ -2454,8 +4427,17 @@ estrategias:
   - etf
   timeframe: Meses–años
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF05
   nombre: Fallen angels venta forzada
   familia: renta-fija
@@ -2464,8 +4446,17 @@ estrategias:
   - etf
   timeframe: Meses–2 años
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF06
   nombre: Convertibles carry baja delta
   familia: renta-fija
@@ -2474,8 +4465,17 @@ estrategias:
   - acciones
   timeframe: Semanas–meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF07
   nombre: Breakeven inflación linkers vs nominales
   familia: renta-fija
@@ -2484,8 +4484,17 @@ estrategias:
   - etf
   timeframe: Meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF08
   nombre: Letras Tesoro rotación subasta vs €STR
   familia: renta-fija
@@ -2493,8 +4502,17 @@ estrategias:
   - bonos
   timeframe: 3–12 meses
   dificultad: 1
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF09
   nombre: Bonos emergentes divisa local carry+FX
   familia: renta-fija
@@ -2504,8 +4522,17 @@ estrategias:
   - forex
   timeframe: Meses
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RF10
   nombre: Callable convexidad negativa remunerada
   familia: renta-fija
@@ -2513,8 +4540,17 @@ estrategias:
   - bonos
   timeframe: Meses–años
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O07
   nombre: Variance risk premium delta-hedged
   familia: opciones
@@ -2523,8 +4559,17 @@ estrategias:
   - indices
   timeframe: 2–6 semanas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O08
   nombre: Skew trade risk reversal 25 delta
   familia: opciones
@@ -2534,8 +4579,17 @@ estrategias:
   - acciones
   timeframe: Semanas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O09
   nombre: Gamma scalping delta-hedged
   familia: opciones
@@ -2545,8 +4599,17 @@ estrategias:
   - acciones
   timeframe: Intradía–semanas
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O10
   nombre: Curva futuros VIX contango/decay ETP
   familia: opciones
@@ -2556,8 +4619,17 @@ estrategias:
   - futuros
   timeframe: Días–semanas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O11
   nombre: 0DTE riesgo definido intradía
   familia: opciones
@@ -2566,8 +4638,17 @@ estrategias:
   - indices
   timeframe: Intradía
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O12
   nombre: Dispersión índice vs componentes
   familia: opciones
@@ -2577,8 +4658,17 @@ estrategias:
   - acciones
   timeframe: 2–6 semanas
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O13
   nombre: Tail hedging / collar presupuesto
   familia: opciones
@@ -2588,8 +4678,17 @@ estrategias:
   - acciones
   timeframe: Meses–año
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O14
   nombre: LEAPS sustituto acciones / PMCC
   familia: opciones
@@ -2599,8 +4698,17 @@ estrategias:
   - etf
   timeframe: Meses–años
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O15
   nombre: Ratio spreads / backspreads
   familia: opciones
@@ -2610,8 +4718,17 @@ estrategias:
   - acciones
   timeframe: 2–8 semanas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O16
   nombre: Butterfly / broken-wing nivel objetivo
   familia: opciones
@@ -2621,8 +4738,17 @@ estrategias:
   - acciones
   timeframe: Días–semanas
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: O17
   nombre: Opciones cripto Deribit IV-RV/skew
   familia: opciones
@@ -2631,8 +4757,17 @@ estrategias:
   - cripto
   timeframe: Días–meses
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C05
   nombre: Depeg stablecoin reversión a par
   familia: cripto
@@ -2640,8 +4775,17 @@ estrategias:
   - cripto
   timeframe: Minutos–días
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C06
   nombre: Cascada liquidaciones absorción
   familia: cripto
@@ -2649,8 +4793,17 @@ estrategias:
   - cripto
   timeframe: Intradía
   dificultad: 4
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C07
   nombre: Unlocks/vesting presión y reentrada
   familia: cripto
@@ -2658,8 +4811,17 @@ estrategias:
   - cripto
   timeframe: Diario/semanal
   dificultad: 3
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C08
   nombre: Airdrop venta al claim / EV farming
   familia: cripto
@@ -2667,8 +4829,17 @@ estrategias:
   - cripto
   timeframe: Evento
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C09
   nombre: Flujos ETF BTC/ETH como régimen
   familia: cripto
@@ -2677,8 +4848,17 @@ estrategias:
   - etf
   timeframe: Diario/semanal
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C10
   nombre: Staking Kraken flexible vs bonded + tendencia
   familia: cripto
@@ -2686,8 +4866,17 @@ estrategias:
   - cripto
   timeframe: Semanas–meses
   dificultad: 2
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C11
   nombre: Memecoin bonding curve (simulación)
   familia: cripto
@@ -2695,8 +4884,17 @@ estrategias:
   - cripto
   timeframe: Segundos–minutos
   dificultad: 5
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C12
   nombre: MEV/sandwich modelo coste y defensa
   familia: cripto
@@ -2704,8 +4902,17 @@ estrategias:
   - cripto
   timeframe: Por operación
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C13
   nombre: Beta BTC altcoins cobertura
   familia: cripto
@@ -2713,8 +4920,17 @@ estrategias:
   - cripto
   timeframe: Semanal
   dificultad: 4
-  kraken_spot: parcial
   estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C14
   nombre: Rotación dominancia BTC + stablecoin
   familia: cripto
@@ -2722,8 +4938,17 @@ estrategias:
   - cripto
   timeframe: Semanal
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C15
   nombre: Listing/delisting Kraken evento
   familia: cripto
@@ -2731,8 +4956,17 @@ estrategias:
   - cripto
   timeframe: Evento
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C16
   nombre: Emisión neta buyback/burn menos unlocks
   familia: cripto
@@ -2740,8 +4974,17 @@ estrategias:
   - cripto
   timeframe: Mensual
   dificultad: 3
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C17
   nombre: Régimen fin de semana cripto
   familia: cripto
@@ -2749,8 +4992,17 @@ estrategias:
   - cripto
   timeframe: Semanal
   dificultad: 1
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: C18
   nombre: Oferta stablecoins liquidez régimen
   familia: cripto
@@ -2758,8 +5010,17 @@ estrategias:
   - cripto
   timeframe: Semanal
   dificultad: 2
-  kraken_spot: sí
   estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM01
   nombre: Arbitraje set completo YES+NO
   familia: prediccion
@@ -2767,8 +5028,17 @@ estrategias:
   - prediccion
   timeframe: Segundos–horas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM02
   nombre: Arbitraje multi-outcome predicción
   familia: prediccion
@@ -2776,8 +5046,17 @@ estrategias:
   - prediccion
   timeframe: Minutos–días
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM03
   nombre: Cross-venue Polymarket/Kalshi
   familia: prediccion
@@ -2785,8 +5064,17 @@ estrategias:
   - prediccion
   timeframe: Segundos–horas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM04
   nombre: Market making binario predicción
   familia: prediccion
@@ -2794,8 +5082,17 @@ estrategias:
   - prediccion
   timeframe: Intradía–días
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM05
   nombre: Calibración favorito-longshot
   familia: prediccion
@@ -2803,8 +5100,17 @@ estrategias:
   - prediccion
   timeframe: Días–meses
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM06
   nombre: Event-driven macro fair value binario
   familia: prediccion
@@ -2812,8 +5118,17 @@ estrategias:
   - prediccion
   timeframe: Horas–semanas
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: PM07
   nombre: Convergencia a vencimiento binario
   familia: prediccion
@@ -2821,8 +5136,17 @@ estrategias:
   - prediccion
   timeframe: Horas–días
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RW01
   nombre: Rotación cash T-bill tokenizado vs monetario
   familia: rwa-crowdlending
@@ -2832,8 +5156,17 @@ estrategias:
   - fondos
   timeframe: Semanal–mensual
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RW02
   nombre: Prima/descuento RWA vs NAV
   familia: rwa-crowdlending
@@ -2841,8 +5174,17 @@ estrategias:
   - rwa
   timeframe: Días–semanas
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RW03
   nombre: Bono tokenizado carry+duración
   familia: rwa-crowdlending
@@ -2851,8 +5193,17 @@ estrategias:
   - bonos
   timeframe: Meses–años
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RW04
   nombre: Inmobiliario fraccionado alquiler+salida
   familia: rwa-crowdlending
@@ -2861,8 +5212,17 @@ estrategias:
   - reit
   timeframe: Años
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CL01
   nombre: Ladder crowdlending diversificado
   familia: rwa-crowdlending
@@ -2870,8 +5230,17 @@ estrategias:
   - crowdlending
   timeframe: Meses–años
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CL02
   nombre: Scoring selección préstamos
   familia: rwa-crowdlending
@@ -2879,8 +5248,17 @@ estrategias:
   - crowdlending
   timeframe: Por proyecto
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CL03
   nombre: Autoinvest control mora/concentración
   familia: rwa-crowdlending
@@ -2888,8 +5266,17 @@ estrategias:
   - crowdlending
   timeframe: Semanal–mensual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: CL04
   nombre: Secundario crowdlending con descuento
   familia: rwa-crowdlending
@@ -2897,8 +5284,17 @@ estrategias:
   - crowdlending
   timeframe: Días–meses
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EU01
   nombre: Tendencia/momentum EUA vía ETC
   familia: carbono-electricidad-vol
@@ -2907,8 +5303,17 @@ estrategias:
   - etf
   timeframe: Diario/semanal
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EU02
   nombre: Calendar spread EUA y roll
   familia: carbono-electricidad-vol
@@ -2917,8 +5322,17 @@ estrategias:
   - futuros
   timeframe: Mensual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EU03
   nombre: Evento subasta/MSR/emisiones EUA
   familia: carbono-electricidad-vol
@@ -2927,8 +5341,17 @@ estrategias:
   - etf
   timeframe: Días–semanas
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EU04
   nombre: Fuel switching gas-carbón
   familia: carbono-electricidad-vol
@@ -2937,8 +5360,17 @@ estrategias:
   - materias-primas
   timeframe: Semanal
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EN01
   nombre: Arbitraje batería intradía OMIE
   familia: carbono-electricidad-vol
@@ -2946,8 +5378,17 @@ estrategias:
   - electricidad
   timeframe: 15 min
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EN02
   nombre: Desplazamiento carga PVPC vs fija
   familia: carbono-electricidad-vol
@@ -2955,8 +5396,17 @@ estrategias:
   - electricidad
   timeframe: Cuartohorario
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EN03
   nombre: Precio capturado solar
   familia: carbono-electricidad-vol
@@ -2964,8 +5414,17 @@ estrategias:
   - electricidad
   timeframe: 15 min–mensual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: EN04
   nombre: Spread ES-PT/ES-FR congestión
   familia: carbono-electricidad-vol
@@ -2973,8 +5432,17 @@ estrategias:
   - electricidad
   timeframe: Horario
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: VO01
   nombre: Short vol filtro estructura temporal
   familia: carbono-electricidad-vol
@@ -2983,8 +5451,17 @@ estrategias:
   - futuros
   timeframe: Diario/semanal
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: VO02
   nombre: Long vol tail hedge por régimen
   familia: carbono-electricidad-vol
@@ -2993,8 +5470,17 @@ estrategias:
   - futuros
   timeframe: Semanal/mensual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: VO03
   nombre: Calendar spread volatilidad
   familia: carbono-electricidad-vol
@@ -3003,8 +5489,17 @@ estrategias:
   - futuros
   timeframe: Semanal
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: VO04
   nombre: Relative value VSTOXX vs VIX
   familia: carbono-electricidad-vol
@@ -3013,8 +5508,17 @@ estrategias:
   - futuros
   timeframe: Diario/semanal
   dificultad: 4
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RA01
   nombre: Glidepath perfil/edad con bandas
   familia: roboadvisors-nulo
@@ -3023,8 +5527,17 @@ estrategias:
   - etf
   timeframe: Mensual/anual
   dificultad: 1
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RA02
   nombre: Rebalanceo absoluto vs relativo/asimétrico
   familia: roboadvisors-nulo
@@ -3033,8 +5546,17 @@ estrategias:
   - etf
   timeframe: Control diario
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RA03
   nombre: Aportación periódica vs lump sum con costes
   familia: roboadvisors-nulo
@@ -3043,8 +5565,17 @@ estrategias:
   - etf
   timeframe: Mensual
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RA04
   nombre: Optimización fiscal traspasos fondos
   familia: roboadvisors-nulo
@@ -3052,8 +5583,17 @@ estrategias:
   - fondos
   timeframe: Anual
   dificultad: 3
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: RA05
   nombre: Coste drag roboadvisor vs DIY
   familia: roboadvisors-nulo
@@ -3062,8 +5602,17 @@ estrategias:
   - etf
   timeframe: Anual
   dificultad: 1
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SI01
   nombre: Modelo nulo RNG validación
   familia: roboadvisors-nulo
@@ -3071,8 +5620,17 @@ estrategias:
   - simulacion
   timeframe: Tick–diario
   dificultad: 2
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
 - id: SI02
   nombre: Ruina martingala/grid proceso con saltos
   familia: roboadvisors-nulo
@@ -3080,5 +5638,14 @@ estrategias:
   - simulacion
   timeframe: Simulación
   dificultad: 1
-  kraken_spot: 'no'
   estado: idea
+  venues:
+    kraken:
+      modo: 'no'
+      instrumento: '-'
+      notas: ''
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
+        pendiente de cruzar
