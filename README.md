@@ -5,6 +5,20 @@ agrupadas por familia y cruzadas por tipo de activo. Material educativo y
 técnico: ninguna estrategia garantiza ganancias; cada ficha declara cuándo
 falla y qué costes hay que modelar para que la simulación no mienta.
 
+## Propósito: alimentar RoboTrader
+
+Este catálogo alimenta el trading de **RoboTrader**, el producto que está
+creando Helí: las estrategias catalogadas aquí son las que el robot podrá
+ejecutar tras validarlas en el simulador. Por ahora los venues son
+**Kraken y eToro**, y se añadirán más brokers; por eso cada estrategia debe
+declararse de forma **agnóstica de broker y válida para cualquier tipo de
+activo de trading** (acciones, ETF, cripto, xStocks/tokenizadas, forex,
+materias primas, futuros, bonos, opciones y demás clases catalogadas),
+con los costes, horarios, apalancamiento permitido y restricciones de cada
+venue y activo modelados aparte en su ficha de `activos/`. Una estrategia
+que solo funcione en un broker o un activo concreto debe decirlo
+explícitamente en su ficha.
+
 ## Estructura
 
 - `estrategias/` — una ficha por familia (tendencia, momentum, reversión,
