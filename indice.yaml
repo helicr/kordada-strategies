@@ -1,0 +1,3084 @@
+# Indice maquina-legible del catalogo de estrategias.
+# Generado desde estrategias/*.md; estado: idea | en simulacion | validada | descartada
+total: 285
+estrategias:
+- id: T01
+  nombre: Cruce SMA rápida/lenta
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 4h–semanal
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: T02
+  nombre: Cruce EMA rápida/lenta
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 15m–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: T03
+  nombre: Precio sobre media larga + cruce (elegida por Helí)
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - futuros
+  timeframe: Diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: T04
+  nombre: Triple alineación EMA
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 1h–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: T05
+  nombre: Retroceso a la EMA (pullback)
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T06
+  nombre: Donchian / Turtle
+  familia: tendencia
+  activos:
+  - futuros
+  - cripto
+  - forex
+  - acciones
+  - etf
+  timeframe: Diario–semanal
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T07
+  nombre: Ruptura máximo/mínimo N días
+  familia: tendencia
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: T08
+  nombre: ADX/DMI
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T09
+  nombre: Supertrend
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T10
+  nombre: Ichimoku
+  familia: tendencia
+  activos:
+  - forex
+  - acciones
+  - cripto
+  - futuros
+  - etf
+  timeframe: 4h–semanal
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: T11
+  nombre: Parabolic SAR
+  familia: tendencia
+  activos:
+  - cripto
+  - forex
+  - futuros
+  - acciones
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T12
+  nombre: Canal de Keltner (ruptura)
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T13
+  nombre: Chandelier Exit / trailing ATR
+  familia: tendencia
+  activos:
+  - acciones
+  - etf
+  - cripto
+  - futuros
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: T14
+  nombre: Medias adaptativas KAMA/HMA/DEMA
+  familia: tendencia
+  activos:
+  - cripto
+  - forex
+  - acciones
+  - futuros
+  timeframe: 15m–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: T15
+  nombre: Regresión lineal / pendiente OLS
+  familia: tendencia
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - etf
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: T16
+  nombre: Alligator (Williams)
+  familia: tendencia
+  activos:
+  - forex
+  - cripto
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: M01
+  nombre: MACD cruce de señal
+  familia: momentum
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 1h–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: M02
+  nombre: MACD cruce de cero
+  familia: momentum
+  activos:
+  - acciones
+  - etf
+  - cripto
+  - futuros
+  timeframe: 4h–semanal
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: M03
+  nombre: 'MACD histograma: giro'
+  familia: momentum
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: M04
+  nombre: ROC / momentum porcentual
+  familia: momentum
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - futuros
+  - forex
+  timeframe: 1h–mensual
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: M05
+  nombre: Momentum serie temporal (TSMOM)
+  familia: momentum
+  activos:
+  - futuros
+  - etf
+  - acciones
+  - cripto
+  - forex
+  timeframe: Mensual
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: M06
+  nombre: Momentum transversal / ranking
+  familia: momentum
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Mensual
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: M07
+  nombre: RSI como momentum
+  familia: momentum
+  activos:
+  - acciones
+  - cripto
+  - etf
+  - forex
+  timeframe: 4h–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: M08
+  nombre: Estocástico en tendencia
+  familia: momentum
+  activos:
+  - acciones
+  - forex
+  - cripto
+  - etf
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: M09
+  nombre: CCI ruptura
+  familia: momentum
+  activos:
+  - futuros
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: M10
+  nombre: Awesome/Accelerator Oscillator
+  familia: momentum
+  activos:
+  - forex
+  - cripto
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: M11
+  nombre: Divergencias RSI/MACD
+  familia: momentum
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: M12
+  nombre: Ruptura con volumen
+  familia: momentum
+  activos:
+  - acciones
+  - cripto
+  - etf
+  timeframe: 15m–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: M13
+  nombre: Fuerza relativa vs índice
+  familia: momentum
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Semanal–mensual
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: R01
+  nombre: RSI clásico sobreventa
+  familia: reversion
+  activos:
+  - acciones
+  - cripto
+  - forex
+  - etf
+  timeframe: 1h–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: R02
+  nombre: RSI-2 Connors con filtro
+  familia: reversion
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R03
+  nombre: Bollinger toque y reentrada
+  familia: reversion
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - etf
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R04
+  nombre: Bollinger %B extremo
+  familia: reversion
+  activos:
+  - acciones
+  - cripto
+  - forex
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R05
+  nombre: Z-score de precio
+  familia: reversion
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - etf
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R06
+  nombre: Desviación vs VWAP
+  familia: reversion
+  activos:
+  - acciones
+  - etf
+  - futuros
+  - cripto
+  timeframe: 1m–15m
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: R07
+  nombre: Estocástico en rango
+  familia: reversion
+  activos:
+  - forex
+  - acciones
+  - cripto
+  timeframe: 15m–4h
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R08
+  nombre: CCI extremo en rango
+  familia: reversion
+  activos:
+  - futuros
+  - forex
+  - acciones
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R09
+  nombre: Williams %R
+  familia: reversion
+  activos:
+  - acciones
+  - forex
+  - cripto
+  timeframe: 1h–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: R10
+  nombre: Pares cointegrados (pairs)
+  familia: reversion
+  activos:
+  - acciones
+  - etf
+  - forex
+  - cripto
+  timeframe: 1h–diario
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: R11
+  nombre: Ratio entre dos activos
+  familia: reversion
+  activos:
+  - etf
+  - acciones
+  - cripto
+  timeframe: Diario
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: R12
+  nombre: Reversión tras gap
+  familia: reversion
+  activos:
+  - acciones
+  - etf
+  timeframe: Diario
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: R13
+  nombre: Comprar la caída escalonada
+  familia: reversion
+  activos:
+  - cripto
+  - etf
+  - acciones
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: R14
+  nombre: Filtro de régimen Hurst/ADX
+  familia: reversion
+  activos:
+  - todos
+  timeframe: Diario
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: R15
+  nombre: Kalman / media dinámica
+  familia: reversion
+  activos:
+  - forex
+  - cripto
+  - pares
+  timeframe: 1h–diario
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: B01
+  nombre: Ruptura de rango / Donchian
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  - etf
+  timeframe: 4h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: B02
+  nombre: Squeeze Bollinger/Keltner (TTM)
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 15m–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: B03
+  nombre: Expansión de volatilidad ATR
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - futuros
+  - forex
+  - acciones
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: B04
+  nombre: Opening Range Breakout (ORB)
+  familia: ruptura-volatilidad
+  activos:
+  - acciones
+  - etf
+  - futuros
+  timeframe: Intradía
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: B05
+  nombre: Gap and go / gap fade
+  familia: ruptura-volatilidad
+  activos:
+  - acciones
+  - etf
+  timeframe: Diario/intradía
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: B06
+  nombre: Ruptura soporte/resistencia horizontal
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - etf
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: B07
+  nombre: Ruptura de figura chartista
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: B08
+  nombre: NR7 / inside bar
+  familia: ruptura-volatilidad
+  activos:
+  - futuros
+  - acciones
+  - cripto
+  - forex
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: B09
+  nombre: Ruptura de VWAP / bandas VWAP
+  familia: ruptura-volatilidad
+  activos:
+  - acciones
+  - etf
+  - futuros
+  timeframe: 1m–15m
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: B10
+  nombre: Ruptura canal Keltner
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  - futuros
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: B11
+  nombre: Trailing por volatilidad (Chandelier)
+  familia: ruptura-volatilidad
+  activos:
+  - acciones
+  - etf
+  - cripto
+  - futuros
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: B12
+  nombre: Ruptura máximos históricos/52 sem.
+  familia: ruptura-volatilidad
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: B13
+  nombre: Bollinger band walk
+  familia: ruptura-volatilidad
+  activos:
+  - cripto
+  - acciones
+  - etf
+  timeframe: 1h–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G01
+  nombre: Grid trading spot
+  familia: grid-dca
+  activos:
+  - cripto
+  - forex
+  timeframe: 15m–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G02
+  nombre: Grid infinito / trailing grid
+  familia: grid-dca
+  activos:
+  - cripto
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: G03
+  nombre: DCA periódico
+  familia: grid-dca
+  activos:
+  - cripto
+  - etf
+  - acciones
+  timeframe: Semanal–mensual
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: G04
+  nombre: DCA táctico en caídas
+  familia: grid-dca
+  activos:
+  - cripto
+  - etf
+  - acciones
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G05
+  nombre: Martingala
+  familia: grid-dca
+  activos:
+  - cripto
+  - forex
+  - (casino)
+  timeframe: Intradía–diario
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: G06
+  nombre: Anti-martingala / piramidación
+  familia: grid-dca
+  activos:
+  - cripto
+  - acciones
+  - futuros
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G07
+  nombre: Value averaging
+  familia: grid-dca
+  activos:
+  - etf
+  - acciones
+  - cripto
+  timeframe: Mensual
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G08
+  nombre: Rebalanceo por bandas
+  familia: grid-dca
+  activos:
+  - etf
+  - cripto
+  - acciones
+  timeframe: Mensual–trimestral
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: G09
+  nombre: Grid con futuros/perpetuos
+  familia: grid-dca
+  activos:
+  - cripto
+  - futuros
+  timeframe: 15m–diario
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: P01
+  nombre: Velas de giro (envolvente, martillo)
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: P02
+  nombre: Doji / indecisión en extremo
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: P03
+  nombre: Hombro-cabeza-hombro
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  - cripto
+  - forex
+  - etf
+  timeframe: Diario–semanal
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: P04
+  nombre: Doble suelo/techo
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 4h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: P05
+  nombre: Triángulos, banderas, cuñas
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  - acciones
+  - forex
+  timeframe: 1h–diario
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: P06
+  nombre: Retrocesos Fibonacci
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  - forex
+  - acciones
+  timeframe: 1h–diario
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: P07
+  nombre: Pivotes y niveles S/R
+  familia: patrones-estacionalidad
+  activos:
+  - forex
+  - futuros
+  - cripto
+  - acciones
+  timeframe: Intradía–diario
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: P08
+  nombre: Estacionalidad mensual
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Mensual
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: P09
+  nombre: Efectos de calendario corto
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  - etf
+  timeframe: Diario
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: P10
+  nombre: Earnings drift (PEAD)
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  timeframe: Diario
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: P11
+  nombre: Pre/post resultados y eventos
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  - cripto
+  timeframe: Diario
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: P12
+  nombre: Ciclo halving cripto
+  familia: patrones-estacionalidad
+  activos:
+  - cripto
+  timeframe: Mensual
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: P13
+  nombre: Vencimientos y pinning de opciones
+  familia: patrones-estacionalidad
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: Diario
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: Q01
+  nombre: Pairs trading (cointegración)
+  familia: cuantitativas
+  activos:
+  - acciones
+  - etf
+  - cripto
+  - forex
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: Q02
+  nombre: Arbitraje estadístico en cesta (PCA/residuos)
+  familia: cuantitativas
+  activos:
+  - acciones
+  - cripto
+  - forex
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: Q03
+  nombre: Market making
+  familia: cuantitativas
+  activos:
+  - cripto
+  - forex
+  - futuros
+  - acciones
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: Q04
+  nombre: Scalping / HFT básico
+  familia: cuantitativas
+  activos:
+  - cripto
+  - futuros
+  - forex
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: Q05
+  nombre: Carry genérico
+  familia: cuantitativas
+  activos:
+  - forex
+  - futuros
+  - cripto
+  - bonos
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: Q06
+  nombre: Momentum cross-sectional
+  familia: cuantitativas
+  activos:
+  - acciones
+  - etf
+  - cripto
+  - futuros
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: Q07
+  nombre: Factor investing
+  familia: cuantitativas
+  activos:
+  - acciones
+  - etf
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: Q08
+  nombre: Rotación sectorial / TAA
+  familia: cuantitativas
+  activos:
+  - etf
+  - acciones
+  - cripto
+  timeframe: varios
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: Q09
+  nombre: Volatility targeting / risk parity
+  familia: cuantitativas
+  activos:
+  - todos
+  timeframe: varios
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: Q10
+  nombre: Carry FX
+  familia: cuantitativas
+  activos:
+  - forex
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: Q11
+  nombre: Momentum/reversión cruces FX
+  familia: cuantitativas
+  activos:
+  - forex
+  timeframe: varios
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: Q12
+  nombre: Tendencia CTA (managed futures)
+  familia: cuantitativas
+  activos:
+  - futuros
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: Q13
+  nombre: Carry / roll yield futuros
+  familia: cuantitativas
+  activos:
+  - futuros
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: Q14
+  nombre: Spreads calendario / relative value
+  familia: cuantitativas
+  activos:
+  - futuros
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: O01
+  nombre: Covered call
+  familia: opciones
+  activos:
+  - acciones
+  - etf
+  - cripto
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: O02
+  nombre: Cash-secured put / wheel
+  familia: opciones
+  activos:
+  - acciones
+  - etf
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: O03
+  nombre: Vertical spreads
+  familia: opciones
+  activos:
+  - indices
+  - etf
+  - acciones
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: O04
+  nombre: Iron condor / short strangle
+  familia: opciones
+  activos:
+  - indices
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: O05
+  nombre: Long straddle/strangle
+  familia: opciones
+  activos:
+  - acciones
+  - índices
+  - cripto
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: O06
+  nombre: Calendar/diagonal spreads
+  familia: opciones
+  activos:
+  - indices
+  - acciones
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: C01
+  nombre: Funding rate arbitrage
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: C02
+  nombre: Basis trade / cash-and-carry
+  familia: cripto
+  activos:
+  - btc
+  - eth
+  timeframe: varios
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: C03
+  nombre: Arbitraje triangular
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: C04
+  nombre: Arbitraje entre exchanges
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: ML01
+  nombre: Clasificación/regresión de señales
+  familia: ml
+  activos:
+  - cripto
+  - acciones
+  - etf
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: ML02
+  nombre: Ranking cross-sectional ML
+  familia: ml
+  activos:
+  - cripto
+  - acciones
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: ML03
+  nombre: Aprendizaje por refuerzo (RL)
+  familia: ml
+  activos:
+  - cripto
+  - futuros
+  timeframe: varios
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: ML04
+  nombre: NLP / sentimiento y eventos
+  familia: ml
+  activos:
+  - acciones
+  - cripto
+  timeframe: varios
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: L01
+  nombre: Indexación buy & hold
+  familia: inversion-largo-plazo
+  activos:
+  - etf
+  - fondos
+  timeframe: 10+ años
+  dificultad: 1
+  kraken_spot: false
+  estado: idea
+- id: L02
+  nombre: DCA a largo plazo
+  familia: inversion-largo-plazo
+  activos:
+  - fondos
+  - etf
+  - cripto
+  timeframe: 5+ años
+  dificultad: 1
+  kraken_spot: parcial
+  estado: idea
+- id: L03
+  nombre: Value investing
+  familia: inversion-largo-plazo
+  activos:
+  - acciones
+  - fondos
+  timeframe: 3–10 años
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: L04
+  nombre: Growth
+  familia: inversion-largo-plazo
+  activos:
+  - acciones
+  - fondos
+  timeframe: 3–10 años
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: L05
+  nombre: Dividendos y rentas
+  familia: inversion-largo-plazo
+  activos:
+  - acciones
+  - etf
+  - fondos
+  timeframe: 5+ años
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: L06
+  nombre: Escalera de bonos/letras
+  familia: inversion-largo-plazo
+  activos:
+  - bonos
+  - fondos
+  timeframe: 1–10 años
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: L07
+  nombre: Inversión por factores (ver Q07)
+  familia: inversion-largo-plazo
+  activos:
+  - acciones
+  - etf
+  timeframe: 5+ años
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: L08
+  nombre: 'Vehículo en España: fondo vs ETF'
+  familia: inversion-largo-plazo
+  activos:
+  - fondos
+  - etf
+  timeframe: —
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: CP01
+  nombre: Cartera permanente (Harry Browne)
+  familia: construccion-cartera
+  activos:
+  - etf
+  - fondos
+  - bonos
+  timeframe: 10+ años
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: CP02
+  nombre: Core-satellite
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  - acciones
+  - cripto
+  timeframe: 5+ años
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: CP03
+  nombre: Rotación sectorial/temática (ver Q08)
+  familia: construccion-cartera
+  activos:
+  - etf
+  timeframe: meses–años
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: CP04
+  nombre: Asignación estratégica (SAA)
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  timeframe: 5+ años
+  dificultad: 1
+  kraken_spot: false
+  estado: idea
+- id: CP05
+  nombre: Asignación táctica (TAA)
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  timeframe: meses–años
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: CP06
+  nombre: Rebalanceo por bandas/calendario (ver G08)
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  - cripto
+  timeframe: continuo
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: CP07
+  nombre: Paridad de riesgo (ver Q09)
+  familia: construccion-cartera
+  activos:
+  - acciones
+  - bonos
+  - etf
+  timeframe: 5+ años
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: CP08
+  nombre: Cartera 60/40 y variantes
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  - bonos
+  timeframe: 5+ años
+  dificultad: 1
+  kraken_spot: false
+  estado: idea
+- id: CP09
+  nombre: Glidepath por edad/objetivo
+  familia: construccion-cartera
+  activos:
+  - fondos
+  - etf
+  timeframe: décadas
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: OF01
+  nombre: VWAP de sesión
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: OF02
+  nombre: VWAP anclado
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: OF03
+  nombre: Volume profile POC/VAH/VAL
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: OF04
+  nombre: Naked POC
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: OF05
+  nombre: Delta y divergencia
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: OF06
+  nombre: CVD y divergencia
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: OF07
+  nombre: Footprint imbalances/absorción
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: OF08
+  nombre: OBV / Chaikin Money Flow
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: OF09
+  nombre: Clímax de volumen
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: WY01
+  nombre: Spring
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: WY02
+  nombre: Upthrust/UTAD
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: WY03
+  nombre: SOS/LPS, SOW/LPSY
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: WY04
+  nombre: Esfuerzo vs resultado (filtro)
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: EL01
+  nombre: Comprar onda 3
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: EL02
+  nombre: Comprar fin de C
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: EL03
+  nombre: Escenarios e invalidación
+  familia: wyckoff-elliott
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 5
+  kraken_spot: false
+  estado: idea
+- id: IM01
+  nombre: Curva 2s10s
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: IM02
+  nombre: Dólar DXY
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: IM03
+  nombre: Tipos reales y oro/BTC
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: IM04
+  nombre: Ratio cobre/oro
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: IM05
+  nombre: Correlaciones móviles
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: IM06
+  nombre: Spreads high yield
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: SE01
+  nombre: Fear & Greed
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: SE02
+  nombre: Put/call ratio
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: SE03
+  nombre: COT posicionamiento
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: SE04
+  nombre: VIX y estructura temporal
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: SE05
+  nombre: Encuestas AAII/II
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: SE06
+  nombre: Funding y open interest cripto
+  familia: intermarket-sentimiento
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: OC01
+  nombre: MVRV
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: OC02
+  nombre: SOPR/aSOPR
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: OC03
+  nombre: Flujos a exchanges
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: OC04
+  nombre: Ballenas y CDD
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: OC05
+  nombre: Hashrate / hash ribbons
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: OC06
+  nombre: NUPL y LTH/STH
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: OC07
+  nombre: Reservas exchanges/stablecoins
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: DF01
+  nombre: Staking nativo
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: DF02
+  nombre: Lending stablecoins
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: DF03
+  nombre: LP stable/stable
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: DF04
+  nombre: LP par volátil
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: DF05
+  nombre: Yield farming
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: DF06
+  nombre: Liquid staking/restaking
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: DF07
+  nombre: Delta-neutral DeFi
+  familia: on-chain-defi
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: EV01
+  nombre: Anuncio de split
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: EV02
+  nombre: Buyback
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: EV03
+  nombre: Compras insiders cluster
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: EV04
+  nombre: Cambios de dividendo
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 2
+  kraken_spot: false
+  estado: idea
+- id: EV05
+  nombre: Spin-offs
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: EV06
+  nombre: Inclusión/exclusión índice
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 3
+  kraken_spot: false
+  estado: idea
+- id: EV07
+  nombre: Guidance y revisiones
+  familia: eventos-corporativos
+  activos:
+  - cripto
+  - acciones
+  - etf
+  - forex
+  - futuros
+  timeframe: ver ficha
+  dificultad: 4
+  kraken_spot: false
+  estado: idea
+- id: AC01
+  nombre: Squeeze en valores muy vendidos en corto
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Días–semanas
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: AC02
+  nombre: Calidad de beneficios / accruals
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: 6–12 meses
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: AC03
+  nombre: Captura de dividendo ex-date (falsación)
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  - etf
+  timeframe: 1–6 sesiones
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: AC04
+  nombre: Merger arbitrage en efectivo
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Semanas–meses
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: AC05
+  nombre: Merger arbitrage en acciones/collar
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Meses
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: AC06
+  nombre: Arbitraje convertibles delta-neutral
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  - bonos
+  timeframe: Semanas–meses
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: AC07
+  nombre: ETF UCITS prima/descuento vs iNAV
+  familia: acciones-etf-fondos-reit
+  activos:
+  - etf
+  timeframe: Intradía–días
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: AC08
+  nombre: ETF apalancado/inverso UCITS táctico
+  familia: acciones-etf-fondos-reit
+  activos:
+  - etf
+  timeframe: Días
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: AC09
+  nombre: Tax-loss harvesting España
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  - etf
+  - fondos
+  timeframe: Mensual/cierre anual
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: AC10
+  nombre: REIT/SOCIMI descuento NAV + AFFO
+  familia: acciones-etf-fondos-reit
+  activos:
+  - reit
+  - acciones
+  timeframe: Meses–años
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: AC11
+  nombre: REIT rotación por sensibilidad a tipos
+  familia: acciones-etf-fondos-reit
+  activos:
+  - reit
+  - acciones
+  timeframe: Meses
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: AC12
+  nombre: Momentum de fondos con traspasos
+  familia: acciones-etf-fondos-reit
+  activos:
+  - fondos
+  timeframe: Mensual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: AC13
+  nombre: Closed-end funds descuento NAV
+  familia: acciones-etf-fondos-reit
+  activos:
+  - fondos
+  - acciones
+  timeframe: Semanas–meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: AC14
+  nombre: Expiración lockup IPO
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Evento
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: AC15
+  nombre: SPAC descuento a trust y redención
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: AC16
+  nombre: Paridad dual-class / ADR-local
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Días–semanas
+  dificultad: 5
+  kraken_spot: parcial
+  estado: idea
+- id: AC17
+  nombre: Clon 13F paciente / crowding
+  familia: acciones-etf-fondos-reit
+  activos:
+  - acciones
+  timeframe: Trimestral
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: XS01
+  nombre: Prima/descuento xStock fuera de horario
+  familia: xstocks
+  activos:
+  - xstocks
+  - acciones
+  timeframe: Nocturno
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: XS02
+  nombre: Gap de apertura del lunes xStocks
+  familia: xstocks
+  activos:
+  - xstocks
+  - acciones
+  timeframe: Semanal
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: XS03
+  nombre: Ex-dividendo y multiplier xStocks (datos)
+  familia: xstocks
+  activos:
+  - xstocks
+  timeframe: Diario
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: XS04
+  nombre: Base xStock vs acción real misma cuenta
+  familia: xstocks
+  activos:
+  - xstocks
+  - acciones
+  timeframe: Intradía
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: XS05
+  nombre: IPO Access vía xStocks
+  familia: xstocks
+  activos:
+  - xstocks
+  timeframe: Evento
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: XS06
+  nombre: Yield overlay xStocks Vaults
+  familia: xstocks
+  activos:
+  - xstocks
+  - cripto
+  timeframe: Semanas–meses
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: FX01
+  nombre: Ruptura rango asiático apertura Londres
+  familia: forex
+  activos:
+  - forex
+  timeframe: M5–M15
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: FX02
+  nombre: Solape Londres–Nueva York
+  familia: forex
+  activos:
+  - forex
+  timeframe: M5–M30
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: FX03
+  nombre: Fixing WMR fin de mes
+  familia: forex
+  activos:
+  - forex
+  timeframe: Mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: FX04
+  nombre: Sorpresa macro CPI/NFP/FOMC diferida
+  familia: forex
+  activos:
+  - forex
+  - oro
+  timeframe: Evento
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: FX05
+  nombre: Overlay defensivo de eventos macro
+  familia: forex
+  activos:
+  - forex
+  - materias-primas
+  timeframe: Overlay
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: FX06
+  nombre: Intervención bancos centrales
+  familia: forex
+  activos:
+  - forex
+  timeframe: H1–D1
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: FX07
+  nombre: Desalineación PPP/BEER largo plazo
+  familia: forex
+  activos:
+  - forex
+  timeframe: Mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: FX08
+  nombre: Risk reversal FX filtro skew
+  familia: forex
+  activos:
+  - forex
+  - opciones
+  timeframe: Diario/semanal
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: FX09
+  nombre: Carry FX vol targeting y filtro crash
+  familia: forex
+  activos:
+  - forex
+  timeframe: Semanal/mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: FX10
+  nombre: Repricing senda tipos diferencial 2 años
+  familia: forex
+  activos:
+  - forex
+  - bonos
+  timeframe: D1
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM01
+  nombre: Basis cross-section backwardation/contango
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM02
+  nombre: Roll óptimo / enhanced roll
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM03
+  nombre: Escasez por inventarios stocks-to-use
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Semanal/mensual
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM04
+  nombre: Sorpresa EIA petróleo
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Semanal
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: CM05
+  nombre: Gas natural almacenamiento + HDD/CDD
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Semanal
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: CM06
+  nombre: Estacionalidad agrícola old/new crop
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Semanal estacional
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM07
+  nombre: Sorpresa WASDE stocks finales
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: Mensual
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: CM08
+  nombre: Crack spread 3-2-1 estacional
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: D1
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM09
+  nombre: Crush soja y Brent-WTI físico
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  timeframe: D1
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CM10
+  nombre: Ratio oro/plata ventana rodante
+  familia: materias-primas-futuros
+  activos:
+  - futuros
+  - materias-primas
+  - oro
+  timeframe: D1
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RF01
+  nombre: Duración táctica + convexidad
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  timeframe: Semanas–meses
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RF02
+  nombre: Steepener/flattener y butterfly DV01
+  familia: renta-fija
+  activos:
+  - bonos
+  - futuros
+  timeframe: Días–meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RF03
+  nombre: Carry y roll-down riding the curve
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  timeframe: Meses
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: RF04
+  nombre: Relative value crédito BBB/BB e IG/HY
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  timeframe: Meses–años
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RF05
+  nombre: Fallen angels venta forzada
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  timeframe: Meses–2 años
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RF06
+  nombre: Convertibles carry baja delta
+  familia: renta-fija
+  activos:
+  - bonos
+  - acciones
+  timeframe: Semanas–meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RF07
+  nombre: Breakeven inflación linkers vs nominales
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  timeframe: Meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RF08
+  nombre: Letras Tesoro rotación subasta vs €STR
+  familia: renta-fija
+  activos:
+  - bonos
+  timeframe: 3–12 meses
+  dificultad: 1
+  kraken_spot: 'no'
+  estado: idea
+- id: RF09
+  nombre: Bonos emergentes divisa local carry+FX
+  familia: renta-fija
+  activos:
+  - bonos
+  - etf
+  - forex
+  timeframe: Meses
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RF10
+  nombre: Callable convexidad negativa remunerada
+  familia: renta-fija
+  activos:
+  - bonos
+  timeframe: Meses–años
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: O07
+  nombre: Variance risk premium delta-hedged
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  timeframe: 2–6 semanas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: O08
+  nombre: Skew trade risk reversal 25 delta
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: Semanas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: O09
+  nombre: Gamma scalping delta-hedged
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: Intradía–semanas
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: O10
+  nombre: Curva futuros VIX contango/decay ETP
+  familia: opciones
+  activos:
+  - opciones
+  - volatilidad
+  - futuros
+  timeframe: Días–semanas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: O11
+  nombre: 0DTE riesgo definido intradía
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  timeframe: Intradía
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: O12
+  nombre: Dispersión índice vs componentes
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: 2–6 semanas
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: O13
+  nombre: Tail hedging / collar presupuesto
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: Meses–año
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: O14
+  nombre: LEAPS sustituto acciones / PMCC
+  familia: opciones
+  activos:
+  - opciones
+  - acciones
+  - etf
+  timeframe: Meses–años
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: O15
+  nombre: Ratio spreads / backspreads
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: 2–8 semanas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: O16
+  nombre: Butterfly / broken-wing nivel objetivo
+  familia: opciones
+  activos:
+  - opciones
+  - indices
+  - acciones
+  timeframe: Días–semanas
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: O17
+  nombre: Opciones cripto Deribit IV-RV/skew
+  familia: opciones
+  activos:
+  - opciones
+  - cripto
+  timeframe: Días–meses
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: C05
+  nombre: Depeg stablecoin reversión a par
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Minutos–días
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: C06
+  nombre: Cascada liquidaciones absorción
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Intradía
+  dificultad: 4
+  kraken_spot: sí
+  estado: idea
+- id: C07
+  nombre: Unlocks/vesting presión y reentrada
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Diario/semanal
+  dificultad: 3
+  kraken_spot: parcial
+  estado: idea
+- id: C08
+  nombre: Airdrop venta al claim / EV farming
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Evento
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: C09
+  nombre: Flujos ETF BTC/ETH como régimen
+  familia: cripto
+  activos:
+  - cripto
+  - etf
+  timeframe: Diario/semanal
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: C10
+  nombre: Staking Kraken flexible vs bonded + tendencia
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Semanas–meses
+  dificultad: 2
+  kraken_spot: parcial
+  estado: idea
+- id: C11
+  nombre: Memecoin bonding curve (simulación)
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Segundos–minutos
+  dificultad: 5
+  kraken_spot: 'no'
+  estado: idea
+- id: C12
+  nombre: MEV/sandwich modelo coste y defensa
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Por operación
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: C13
+  nombre: Beta BTC altcoins cobertura
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Semanal
+  dificultad: 4
+  kraken_spot: parcial
+  estado: idea
+- id: C14
+  nombre: Rotación dominancia BTC + stablecoin
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Semanal
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: C15
+  nombre: Listing/delisting Kraken evento
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Evento
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: C16
+  nombre: Emisión neta buyback/burn menos unlocks
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Mensual
+  dificultad: 3
+  kraken_spot: sí
+  estado: idea
+- id: C17
+  nombre: Régimen fin de semana cripto
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Semanal
+  dificultad: 1
+  kraken_spot: sí
+  estado: idea
+- id: C18
+  nombre: Oferta stablecoins liquidez régimen
+  familia: cripto
+  activos:
+  - cripto
+  timeframe: Semanal
+  dificultad: 2
+  kraken_spot: sí
+  estado: idea
+- id: PM01
+  nombre: Arbitraje set completo YES+NO
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Segundos–horas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: PM02
+  nombre: Arbitraje multi-outcome predicción
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Minutos–días
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: PM03
+  nombre: Cross-venue Polymarket/Kalshi
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Segundos–horas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: PM04
+  nombre: Market making binario predicción
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Intradía–días
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: PM05
+  nombre: Calibración favorito-longshot
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Días–meses
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: PM06
+  nombre: Event-driven macro fair value binario
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Horas–semanas
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: PM07
+  nombre: Convergencia a vencimiento binario
+  familia: prediccion
+  activos:
+  - prediccion
+  timeframe: Horas–días
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: RW01
+  nombre: Rotación cash T-bill tokenizado vs monetario
+  familia: rwa-crowdlending
+  activos:
+  - rwa
+  - bonos
+  - fondos
+  timeframe: Semanal–mensual
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: RW02
+  nombre: Prima/descuento RWA vs NAV
+  familia: rwa-crowdlending
+  activos:
+  - rwa
+  timeframe: Días–semanas
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RW03
+  nombre: Bono tokenizado carry+duración
+  familia: rwa-crowdlending
+  activos:
+  - rwa
+  - bonos
+  timeframe: Meses–años
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RW04
+  nombre: Inmobiliario fraccionado alquiler+salida
+  familia: rwa-crowdlending
+  activos:
+  - rwa
+  - reit
+  timeframe: Años
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: CL01
+  nombre: Ladder crowdlending diversificado
+  familia: rwa-crowdlending
+  activos:
+  - crowdlending
+  timeframe: Meses–años
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: CL02
+  nombre: Scoring selección préstamos
+  familia: rwa-crowdlending
+  activos:
+  - crowdlending
+  timeframe: Por proyecto
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: CL03
+  nombre: Autoinvest control mora/concentración
+  familia: rwa-crowdlending
+  activos:
+  - crowdlending
+  timeframe: Semanal–mensual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: CL04
+  nombre: Secundario crowdlending con descuento
+  familia: rwa-crowdlending
+  activos:
+  - crowdlending
+  timeframe: Días–meses
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: EU01
+  nombre: Tendencia/momentum EUA vía ETC
+  familia: carbono-electricidad-vol
+  activos:
+  - carbono
+  - etf
+  timeframe: Diario/semanal
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: EU02
+  nombre: Calendar spread EUA y roll
+  familia: carbono-electricidad-vol
+  activos:
+  - carbono
+  - futuros
+  timeframe: Mensual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: EU03
+  nombre: Evento subasta/MSR/emisiones EUA
+  familia: carbono-electricidad-vol
+  activos:
+  - carbono
+  - etf
+  timeframe: Días–semanas
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: EU04
+  nombre: Fuel switching gas-carbón
+  familia: carbono-electricidad-vol
+  activos:
+  - carbono
+  - materias-primas
+  timeframe: Semanal
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: EN01
+  nombre: Arbitraje batería intradía OMIE
+  familia: carbono-electricidad-vol
+  activos:
+  - electricidad
+  timeframe: 15 min
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: EN02
+  nombre: Desplazamiento carga PVPC vs fija
+  familia: carbono-electricidad-vol
+  activos:
+  - electricidad
+  timeframe: Cuartohorario
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: EN03
+  nombre: Precio capturado solar
+  familia: carbono-electricidad-vol
+  activos:
+  - electricidad
+  timeframe: 15 min–mensual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: EN04
+  nombre: Spread ES-PT/ES-FR congestión
+  familia: carbono-electricidad-vol
+  activos:
+  - electricidad
+  timeframe: Horario
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: VO01
+  nombre: Short vol filtro estructura temporal
+  familia: carbono-electricidad-vol
+  activos:
+  - volatilidad
+  - futuros
+  timeframe: Diario/semanal
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: VO02
+  nombre: Long vol tail hedge por régimen
+  familia: carbono-electricidad-vol
+  activos:
+  - volatilidad
+  - futuros
+  timeframe: Semanal/mensual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: VO03
+  nombre: Calendar spread volatilidad
+  familia: carbono-electricidad-vol
+  activos:
+  - volatilidad
+  - futuros
+  timeframe: Semanal
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: VO04
+  nombre: Relative value VSTOXX vs VIX
+  familia: carbono-electricidad-vol
+  activos:
+  - volatilidad
+  - futuros
+  timeframe: Diario/semanal
+  dificultad: 4
+  kraken_spot: 'no'
+  estado: idea
+- id: RA01
+  nombre: Glidepath perfil/edad con bandas
+  familia: roboadvisors-nulo
+  activos:
+  - fondos
+  - etf
+  timeframe: Mensual/anual
+  dificultad: 1
+  kraken_spot: 'no'
+  estado: idea
+- id: RA02
+  nombre: Rebalanceo absoluto vs relativo/asimétrico
+  familia: roboadvisors-nulo
+  activos:
+  - fondos
+  - etf
+  timeframe: Control diario
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RA03
+  nombre: Aportación periódica vs lump sum con costes
+  familia: roboadvisors-nulo
+  activos:
+  - fondos
+  - etf
+  timeframe: Mensual
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: RA04
+  nombre: Optimización fiscal traspasos fondos
+  familia: roboadvisors-nulo
+  activos:
+  - fondos
+  timeframe: Anual
+  dificultad: 3
+  kraken_spot: 'no'
+  estado: idea
+- id: RA05
+  nombre: Coste drag roboadvisor vs DIY
+  familia: roboadvisors-nulo
+  activos:
+  - fondos
+  - etf
+  timeframe: Anual
+  dificultad: 1
+  kraken_spot: 'no'
+  estado: idea
+- id: SI01
+  nombre: Modelo nulo RNG validación
+  familia: roboadvisors-nulo
+  activos:
+  - simulacion
+  timeframe: Tick–diario
+  dificultad: 2
+  kraken_spot: 'no'
+  estado: idea
+- id: SI02
+  nombre: Ruina martingala/grid proceso con saltos
+  familia: roboadvisors-nulo
+  activos:
+  - simulacion
+  timeframe: Simulación
+  dificultad: 1
+  kraken_spot: 'no'
+  estado: idea
