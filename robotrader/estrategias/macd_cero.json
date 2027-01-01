@@ -1,0 +1,53 @@
+{
+ "esquema": 1,
+ "id": "macd_cero",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M02"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "macd_cero",
+  "nombre": "MACD, cruce de cero",
+  "idea": "Espera a que la media corta supere de verdad a la larga.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "macd",
+     "n": 12,
+     "m": 26
+    },
+    "op": "cruza_arriba",
+    "b": 0
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "macd",
+     "n": 12,
+     "m": 26
+    },
+    "op": "cruza_abajo",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Espera a que la media corta supere de verdad a la larga.",
+  "compra": "La línea MACD pasa a ser positiva.",
+  "vende": "La línea MACD pasa a ser negativa.",
+  "falla": "Falla porque entra más tarde que con la señal."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M02",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

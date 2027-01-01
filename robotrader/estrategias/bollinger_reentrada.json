@@ -1,0 +1,69 @@
+{
+ "esquema": 1,
+ "id": "bollinger_reentrada",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R03"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "bollinger_reentrada",
+  "nombre": "Bollinger, vuelta dentro",
+  "idea": "Espera a que el precio vuelva a su zona normal tras una caída exagerada.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close",
+     "lag": 1
+    },
+    "op": "<",
+    "b": {
+     "ind": "bb_low",
+     "n": 20,
+     "k": 2,
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "bb_low",
+     "n": 20,
+     "k": 2
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Espera a que el precio vuelva a su zona normal tras una caída exagerada.",
+  "compra": "Ayer cerró bajo la banda inferior y hoy cierra dentro.",
+  "vende": "Llega a su media de 20 velas, o pasan 20 velas.",
+  "falla": "Falla cuando la caída sigue tras el primer rebote."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R03",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

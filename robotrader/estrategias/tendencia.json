@@ -1,0 +1,26 @@
+{
+ "esquema": 1,
+ "id": "tendencia",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T03"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "serie": true,
+ "nombre": "Seguimiento de tendencia",
+ "llano": {
+  "resumen": "Compra cuando el precio empieza a subir de forma sostenida. Vende cuando esa subida se gira.",
+  "compra": "La media de 20 velas supera a la de 50 y el precio está sobre la de 200.",
+  "vende": "La media de 20 vuelve a caer bajo la de 50, o el precio cierra bajo la de 200.",
+  "falla": "Falla si el mercado va de lado: entra y sale sin ganar."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo, T03",
+  "url": ""
+ },
+ "evidencia": "Viene con RoboTrader desde el principio. Mira su última validación.",
+ "cuidado": "Mover sus números hasta que el pasado salga bien no la mejora."
+}

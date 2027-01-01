@@ -1,0 +1,70 @@
+{
+ "esquema": 1,
+ "id": "supertrend",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T09"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "supertrend",
+  "nombre": "Supertrend 10/3",
+  "idea": "Una línea que persigue al precio a tres veces su movimiento normal.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "supertrend",
+     "n": 10,
+     "k": 3
+    }
+   },
+   {
+    "a": {
+     "ind": "close",
+     "lag": 1
+    },
+    "op": "<=",
+    "b": {
+     "ind": "supertrend",
+     "n": 10,
+     "k": 3,
+     "lag": 1
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "supertrend",
+     "n": 10,
+     "k": 3
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Una línea que persigue al precio a tres veces su movimiento normal.",
+  "compra": "El precio pasa por encima de la línea Supertrend.",
+  "vende": "El precio cierra por debajo de la línea.",
+  "falla": "Falla en mercados laterales con mucho movimiento: gira una y otra vez."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T09",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

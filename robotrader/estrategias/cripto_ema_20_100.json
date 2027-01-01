@@ -1,0 +1,55 @@
+{
+ "esquema": 1,
+ "id": "cripto_ema_20_100",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T02"
+ ],
+ "familia": "tendencia",
+ "clase": "cripto",
+ "definicion": {
+  "key": "cripto_ema_20_100",
+  "nombre": "Tendencia con EMA 20/100 (cripto)",
+  "idea": "Momentum de serie temporal con medias exponenciales corta y larga: dentro mientras la EMA de 20 está sobre la de 100.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 20
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "ema",
+     "n": 100
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 20
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "ema",
+     "n": 100
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Compra cuando la media rápida de 20 días supera a la de 100. Vende cuando vuelve a quedar por debajo.",
+  "compra": "La media rápida de 20 velas cruza por encima de la de 100.",
+  "vende": "La media de 20 cruza por debajo de la de 100.",
+  "falla": "Falla en mercados sin rumbo: tarda en reaccionar."
+ },
+ "fuente": {
+  "titulo": "Momentum Trading in Cryptocurrencies: Time-Series and Cross-Sectional (Buhalterinės apskaitos teorija ir praktika)",
+  "url": "https://www.journals.vu.lt/BATP/en/article/view/44540"
+ },
+ "evidencia": "En 8 criptos, 2020-2025, el momentum de serie temporal con EMA corta y larga dio un 31,96 % anual y superó al momentum relativo.",
+ "cuidado": "El estudio ajusta la exposición a la volatilidad, y aquí no: el resultado puede ser más irregular."
+}

@@ -1,0 +1,68 @@
+{
+ "esquema": 1,
+ "id": "cci_lateral",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R08"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "cci_lateral",
+  "nombre": "CCI, extremo a la baja",
+  "idea": "Compra extremos a la baja cuando no hay una tendencia fuerte.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "cci",
+     "n": 20,
+     "lag": 1
+    },
+    "op": "<",
+    "b": -100
+   },
+   {
+    "a": {
+     "ind": "cci",
+     "n": 20
+    },
+    "op": ">",
+    "b": -100
+   },
+   {
+    "a": {
+     "ind": "adx",
+     "n": 14
+    },
+    "op": "<",
+    "b": 25
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "cci",
+     "n": 20
+    },
+    "op": ">",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Compra extremos a la baja cuando no hay una tendencia fuerte.",
+  "compra": "El CCI vuelve a subir de −100 sin tendencia fuerte.",
+  "vende": "El CCI pasa de 0, o pasan 20 velas.",
+  "falla": "Falla cuando empieza una tendencia bajista."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

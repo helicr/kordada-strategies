@@ -1,0 +1,78 @@
+{
+ "esquema": 1,
+ "id": "triple_media",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T04"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "triple_media",
+  "nombre": "Tres medias alineadas 8/21/55",
+  "idea": "Solo compra cuando el corto, el medio y el largo plazo apuntan hacia arriba.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 8
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 21
+    }
+   },
+   {
+    "a": {
+     "ind": "ema",
+     "n": 21
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 55
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 8
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 8
+    },
+    "op": "<",
+    "b": {
+     "ind": "ema",
+     "n": 21
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Solo compra cuando el corto, el medio y el largo plazo apuntan hacia arriba.",
+  "compra": "Las medias de 8, 21 y 55 velas están en orden y el precio sobre las tres.",
+  "vende": "La media de 8 cae por debajo de la de 21.",
+  "falla": "Falla cuando entra tarde, con casi toda la subida hecha."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T04",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,78 @@
+{
+ "esquema": 1,
+ "id": "bollinger_b",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R04"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "bollinger_b",
+  "nombre": "Bollinger %B extremo",
+  "idea": "Con la tendencia de fondo al alza, compra un extremo y busca el otro.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "bb_pct",
+     "n": 20,
+     "k": 2,
+     "lag": 1
+    },
+    "op": "<",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "bb_pct",
+     "n": 20,
+     "k": 2
+    },
+    "op": ">",
+    "b": {
+     "ind": "bb_pct",
+     "n": 20,
+     "k": 2,
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "bb_pct",
+     "n": 20,
+     "k": 2
+    },
+    "op": ">",
+    "b": 0.8
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 30
+ },
+ "llano": {
+  "resumen": "Con la tendencia de fondo al alza, compra un extremo y busca el otro.",
+  "compra": "Estaba bajo la banda inferior, empieza a subir y el precio sigue sobre su media de 200.",
+  "vende": "Se acerca a la banda superior, o pasan 30 velas.",
+  "falla": "Falla cuando la tendencia de fondo se rompe."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R04",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

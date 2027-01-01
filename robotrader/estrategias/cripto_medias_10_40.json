@@ -1,0 +1,55 @@
+{
+ "esquema": 1,
+ "id": "cripto_medias_10_40",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T01"
+ ],
+ "familia": "tendencia",
+ "clase": "cripto",
+ "definicion": {
+  "key": "cripto_medias_10_40",
+  "nombre": "Cruce de medias 10/40 (cripto)",
+  "idea": "Medias simples de unos 10 y 40 días: compra cuando la corta cruza sobre la larga y vende en el cruce contrario.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "sma",
+     "n": 10
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "sma",
+     "n": 40
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "sma",
+     "n": 10
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "sma",
+     "n": 40
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Compra cuando la media de 10 días cruza por encima de la de 40. Vende en el cruce contrario.",
+  "compra": "La media de 10 velas cruza por encima de la de 40.",
+  "vende": "La media de 10 cruza por debajo de la de 40.",
+  "falla": "Falla si el mercado va de lado: da muchas señales falsas."
+ },
+ "fuente": {
+  "titulo": "A Decade of Evidence of Trend Following Investing in Cryptocurrencies (arXiv, 2020)",
+  "url": "https://arxiv.org/html/2009.12155v1"
+ },
+ "evidencia": "En BTC/USD 2011-2019, medias simples de unos 10 y 40 días funcionaron de forma consistente, con Sharpe de 0,5 a 1,5 y solo un año en pérdidas.",
+ "cuidado": "Los propios autores ven peor resultado en los años más recientes; muchas falsas señales cuando el mercado va de lado."
+}

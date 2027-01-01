@@ -1,0 +1,49 @@
+{
+ "esquema": 1,
+ "id": "awesome",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M10"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "awesome",
+  "nombre": "Oscilador Awesome",
+  "idea": "Compara el empuje de las últimas 5 velas con el de las últimas 34.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "ao"
+    },
+    "op": "cruza_arriba",
+    "b": 0
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "ao"
+    },
+    "op": "cruza_abajo",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compara el empuje de las últimas 5 velas con el de las últimas 34.",
+  "compra": "El empuje reciente supera al de fondo.",
+  "vende": "El empuje reciente cae por debajo.",
+  "falla": "Falla en mercados sin rumbo."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M10",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

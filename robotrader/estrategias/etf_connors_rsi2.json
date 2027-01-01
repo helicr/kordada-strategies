@@ -1,0 +1,62 @@
+{
+ "esquema": 1,
+ "id": "etf_connors_rsi2",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R02"
+ ],
+ "familia": "reversion",
+ "clase": "acciones",
+ "definicion": {
+  "key": "etf_connors_rsi2",
+  "nombre": "Rebote RSI(2) de Connors",
+  "idea": "Con el índice sobre su media de 200 días, compra cuando el RSI de 2 días baja de 10 y vende al primer cierre sobre la media de 5 días.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   },
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 2
+    },
+    "op": "<",
+    "b": 10
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 5
+    }
+   }
+  ],
+  "max_dias": 10
+ },
+ "llano": {
+  "resumen": "Con la tendencia de fondo al alza, compra tras una caída rápida de dos días y vende en el primer rebote.",
+  "compra": "Con el precio sobre su media de 200, el RSI de 2 velas baja de 10.",
+  "vende": "Cierra sobre su media de 5 velas, o pasan 10 velas.",
+  "falla": "Falla si la caída no rebota."
+ },
+ "fuente": {
+  "titulo": "RSI(2) en SPY: 32 años de backtest de las reglas de Connors (ripbacktest)",
+  "url": "https://ripbacktest.com/posts/rsi-2-strategy-spy/"
+ },
+ "evidencia": "En SPY 1994-2026: +0,62 % por operación tras costes, 76 % de aciertos y caída máxima del 14,8 %, frente al 55,2 % de mantener.",
+ "cuidado": "Ganó al azar, pero no a mantener: x9,76 frente a x29,06, invertida solo el 10 % del tiempo. Funciona peor en acciones sueltas."
+}

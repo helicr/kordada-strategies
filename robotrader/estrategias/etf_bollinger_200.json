@@ -1,0 +1,65 @@
+{
+ "esquema": 1,
+ "id": "etf_bollinger_200",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R03"
+ ],
+ "familia": "reversion",
+ "clase": "acciones",
+ "definicion": {
+  "key": "etf_bollinger_200",
+  "nombre": "Bollinger en tendencia (ETF)",
+  "idea": "Compra cuando el cierre cae bajo la banda inferior de Bollinger (20, 2) con el precio sobre la media de 200 días; vende al volver a la media de 20.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "bb_low",
+     "n": 20,
+     "k": 2
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   }
+  ],
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Con la tendencia de fondo al alza, compra una caída exagerada y vende al volver a su media de 20 días.",
+  "compra": "Con el precio sobre su media de 200, cierra bajo la banda inferior de Bollinger.",
+  "vende": "Vuelve a su media de 20 velas, o pasan 20 velas.",
+  "falla": "Falla si la caída continúa."
+ },
+ "fuente": {
+  "titulo": "RSI mean reversion: the two-day RSI rule, tested (Finabase, tabla comparativa)",
+  "url": "https://finabase.io/learn/strategies/rsi-mean-reversion"
+ },
+ "evidencia": "Pariente del RSI(2): compra caídas fuertes dentro de una subida y aguanta de una a cuatro semanas.",
+ "cuidado": "Riesgo principal: una caída que no rebota. Comprobar siempre frente a mantener."
+}

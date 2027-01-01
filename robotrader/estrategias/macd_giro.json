@@ -1,0 +1,105 @@
+{
+ "esquema": 1,
+ "id": "macd_giro",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M03"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "macd_giro",
+  "nombre": "MACD, giro del histograma",
+  "idea": "Intenta llegar pronto: compra cuando la caída pierde fuerza.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9
+    },
+    "op": "<",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9
+    },
+    "op": ">",
+    "b": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9,
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9,
+     "lag": 1
+    },
+    "op": ">",
+    "b": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9,
+     "lag": 2
+    }
+   },
+   {
+    "a": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9,
+     "lag": 2
+    },
+    "op": "<=",
+    "b": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9,
+     "lag": 3
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "macd_hist",
+     "n": 12,
+     "m": 26,
+     "s": 9
+    },
+    "op": "cruza_abajo",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 40
+ },
+ "llano": {
+  "resumen": "Intenta llegar pronto: compra cuando la caída pierde fuerza.",
+  "compra": "El histograma del MACD es negativo pero mejora dos velas seguidas.",
+  "vende": "El histograma vuelve a ser negativo, o pasan 40 velas.",
+  "falla": "Falla cuando la caída solo estaba descansando."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M03",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

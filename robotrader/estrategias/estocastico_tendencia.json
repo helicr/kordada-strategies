@@ -1,0 +1,77 @@
+{
+ "esquema": 1,
+ "id": "estocastico_tendencia",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M08"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "estocastico_tendencia",
+  "nombre": "Estocástico en tendencia",
+  "idea": "En plena tendencia al alza, compra los descansos.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   },
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "estoc_d",
+     "n": 14,
+     "s": 3
+    }
+   },
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3,
+     "lag": 1
+    },
+    "op": "<",
+    "b": 25
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3
+    },
+    "op": ">",
+    "b": 80
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 30
+ },
+ "llano": {
+  "resumen": "En plena tendencia al alza, compra los descansos.",
+  "compra": "Con el precio sobre su media de 200, el estocástico gira al alza desde abajo.",
+  "vende": "El estocástico pasa de 80, o pasan 30 velas.",
+  "falla": "Falla cuando el descanso es el principio de una caída."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

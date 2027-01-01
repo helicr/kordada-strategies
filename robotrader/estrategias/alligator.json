@@ -1,0 +1,85 @@
+{
+ "esquema": 1,
+ "id": "alligator",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T16"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "alligator",
+  "nombre": "Alligator de Williams",
+  "idea": "Tres medias retrasadas: separadas hay tendencia, enredadas no.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "smma",
+     "n": 5,
+     "lag": 3
+    },
+    "op": ">",
+    "b": {
+     "ind": "smma",
+     "n": 8,
+     "lag": 5
+    }
+   },
+   {
+    "a": {
+     "ind": "smma",
+     "n": 8,
+     "lag": 5
+    },
+    "op": ">",
+    "b": {
+     "ind": "smma",
+     "n": 13,
+     "lag": 8
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "smma",
+     "n": 5,
+     "lag": 3
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "smma",
+     "n": 5,
+     "lag": 3
+    },
+    "op": "<",
+    "b": {
+     "ind": "smma",
+     "n": 8,
+     "lag": 5
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Tres medias retrasadas: separadas hay tendencia, enredadas no.",
+  "compra": "Las tres medias se abren hacia arriba con el precio encima.",
+  "vende": "La rápida vuelve a cruzarse con la intermedia.",
+  "falla": "Falla porque avisa tarde y en laterales largos."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T16",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

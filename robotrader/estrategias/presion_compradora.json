@@ -1,0 +1,61 @@
+{
+ "esquema": 1,
+ "id": "presion_compradora",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "OF08"
+ ],
+ "familia": "order-flow-volumen",
+ "clase": "ambos",
+ "definicion": {
+  "key": "presion_compradora",
+  "nombre": "Presión compradora (CMF)",
+  "idea": "Mira si el volumen entra cuando el precio cierra arriba.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "cmf",
+     "n": 20
+    },
+    "op": "cruza_arriba",
+    "b": 0.05
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "cmf",
+     "n": 20
+    },
+    "op": "<",
+    "b": -0.05
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Mira si el volumen entra cuando el precio cierra arriba.",
+  "compra": "La presión compradora pasa a ser positiva con el precio sobre su media de 50.",
+  "vende": "La presión pasa a ser vendedora.",
+  "falla": "Falla si el volumen no es de fiar. Por eso no vale en eToro."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha OF08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

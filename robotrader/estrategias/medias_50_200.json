@@ -1,0 +1,57 @@
+{
+ "esquema": 1,
+ "id": "medias_50_200",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T01"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "medias_50_200",
+  "nombre": "Cruce dorado 50/200",
+  "idea": "Sigue las tendencias muy largas: entra pocas veces y aguanta meses.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "sma",
+     "n": 50
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "sma",
+     "n": 50
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Sigue las tendencias muy largas: entra pocas veces y aguanta meses.",
+  "compra": "La media de 50 velas cruza por encima de la de 200.",
+  "vende": "La media de 50 cruza por debajo de la de 200.",
+  "falla": "Falla en los giros rápidos: entra y sale con mucho retraso."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T01",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

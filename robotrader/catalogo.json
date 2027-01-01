@@ -1,0 +1,2705 @@
+{
+ "esquema": 1,
+ "familias": {
+  "tendencia": "Tendencia",
+  "momentum": "Momentum",
+  "reversion": "Reversión",
+  "ruptura-volatilidad": "Ruptura y volatilidad",
+  "grid-dca": "Rejillas y compras periódicas",
+  "patrones-estacionalidad": "Patrones y calendario",
+  "cuantitativas": "Cuantitativas",
+  "opciones": "Opciones",
+  "cripto": "Cripto",
+  "ml": "Aprendizaje automático",
+  "inversion-largo-plazo": "Largo plazo",
+  "construccion-cartera": "Cartera",
+  "order-flow-volumen": "Volumen",
+  "wyckoff-elliott": "Wyckoff y Elliott",
+  "intermarket-sentimiento": "Macro y sentimiento",
+  "on-chain-defi": "On-chain y DeFi",
+  "eventos-corporativos": "Eventos de empresas",
+  "acciones-etf-fondos-reit": "Acciones, ETF y fondos",
+  "xstocks": "Acciones en cadena de bloques",
+  "forex": "Divisas",
+  "materias-primas-futuros": "Materias primas",
+  "renta-fija": "Bonos y letras",
+  "prediccion": "Mercados de predicción",
+  "rwa-crowdlending": "Préstamos e inmuebles",
+  "carbono-electricidad-vol": "Carbono, luz y volatilidad",
+  "roboadvisors-nulo": "Carteras automáticas"
+ },
+ "fichas": [
+  {
+   "id": "T01",
+   "nombre": "Cruce SMA rápida/lenta",
+   "familia": "tendencia",
+   "regla": "Larga si SMA rápida cruza sobre la lenta; salida en cruce inverso",
+   "falla": "Lateral: cruces repetidos",
+   "dificultad": 1,
+   "ejecutable": [
+    "cripto_medias_10_40",
+    "medias_50_200"
+   ]
+  },
+  {
+   "id": "T02",
+   "nombre": "Cruce EMA rápida/lenta",
+   "familia": "tendencia",
+   "regla": "Igual que T01 con EMA, reacciona antes",
+   "falla": "Ruido intradía, falsas rupturas",
+   "dificultad": 1,
+   "ejecutable": [
+    "cripto_ema_20_100"
+   ]
+  },
+  {
+   "id": "T03",
+   "nombre": "Precio sobre media larga + cruce",
+   "familia": "tendencia",
+   "regla": "Compra solo si cierre > SMA200 y EMA20 cruza sobre EMA50; vende en cruce inverso, cierre < SMA200 o stop −8 %",
+   "falla": "Tendencias cortas que no activan el filtro",
+   "dificultad": 1,
+   "ejecutable": [
+    "etf_media_200",
+    "tendencia"
+   ]
+  },
+  {
+   "id": "T04",
+   "nombre": "Triple alineación EMA",
+   "familia": "tendencia",
+   "regla": "Larga si EMA corta > media > larga y precio sobre las tres; salida si se pierde la alineación",
+   "falla": "Entrada tardía tras gran parte del movimiento",
+   "dificultad": 1,
+   "ejecutable": [
+    "triple_media"
+   ]
+  },
+  {
+   "id": "T05",
+   "nombre": "Retroceso a la EMA (pullback)",
+   "familia": "tendencia",
+   "regla": "Con EMA rápida > lenta, compra retroceso a la EMA rápida con cierre de nuevo sobre ella; salida bajo EMA lenta o trailing",
+   "falla": "El «retroceso» es inicio de caída real",
+   "dificultad": 2,
+   "ejecutable": [
+    "retroceso_keltner"
+   ]
+  },
+  {
+   "id": "T06",
+   "nombre": "Donchian / Turtle",
+   "familia": "tendencia",
+   "regla": "Larga al cerrar sobre máximo de N velas; salida al cerrar bajo mínimo de M; stop 2×ATR. Ver también B01",
+   "falla": "Falsas rupturas en rango; drawdowns largos",
+   "dificultad": 2,
+   "ejecutable": [
+    "cripto_canal_20_10",
+    "tortugas_55_20"
+   ]
+  },
+  {
+   "id": "T07",
+   "nombre": "Ruptura máximo/mínimo N días",
+   "familia": "tendencia",
+   "regla": "Compra nuevo máximo 52 semanas; vende nuevo mínimo 26 o trailing. Ver B12",
+   "falla": "Compra en euforia antes de corrección",
+   "dificultad": 1,
+   "ejecutable": [
+    "maximo_52_semanas"
+   ]
+  },
+  {
+   "id": "T08",
+   "nombre": "ADX/DMI",
+   "familia": "tendencia",
+   "regla": "Larga si ADX > umbral y +DI > −DI; salida si −DI supera a +DI o ADX cae bajo umbral",
+   "falla": "ADX llega tarde; lateral débil",
+   "dificultad": 2,
+   "ejecutable": [
+    "adx_direccion"
+   ]
+  },
+  {
+   "id": "T09",
+   "nombre": "Supertrend",
+   "familia": "tendencia",
+   "regla": "Larga al cerrar sobre banda ATR con giro alcista; salida al girar bajista",
+   "falla": "Lateral volátil: giros constantes",
+   "dificultad": 2,
+   "ejecutable": [
+    "supertrend"
+   ]
+  },
+  {
+   "id": "T10",
+   "nombre": "Ichimoku",
+   "familia": "tendencia",
+   "regla": "Larga si precio sobre la nube, Tenkan > Kijun y Chikou libre; salida si precio entra en la nube o Tenkan < Kijun",
+   "falla": "Sin tendencia; pensado para diario",
+   "dificultad": 3,
+   "ejecutable": [
+    "ichimoku"
+   ]
+  },
+  {
+   "id": "T11",
+   "nombre": "Parabolic SAR",
+   "familia": "tendencia",
+   "regla": "Larga si precio sobre puntos SAR; salida/giro si cierra bajo el SAR",
+   "falla": "Lateral: salta de lado a lado",
+   "dificultad": 2,
+   "ejecutable": [
+    "sar_parabolico"
+   ]
+  },
+  {
+   "id": "T12",
+   "nombre": "Canal de Keltner (ruptura)",
+   "familia": "tendencia",
+   "regla": "Larga al cerrar sobre banda superior EMA + k×ATR; salida al volver a la EMA central. Ver B10",
+   "falla": "Ruptura falsa tras noticia; slippage",
+   "dificultad": 2,
+   "ejecutable": [
+    "keltner_ruptura"
+   ]
+  },
+  {
+   "id": "T13",
+   "nombre": "Chandelier Exit / trailing ATR",
+   "familia": "tendencia",
+   "regla": "Entrada por otra señal (p. ej. T02); salida si precio cae k×ATR desde el máximo desde la entrada. Ver B11",
+   "falla": "Gaps saltan el stop",
+   "dificultad": 2,
+   "ejecutable": [
+    "chandelier"
+   ]
+  },
+  {
+   "id": "T14",
+   "nombre": "Medias adaptativas KAMA/HMA/DEMA",
+   "familia": "tendencia",
+   "regla": "Cruce precio/KAMA o HMA rápida/lenta; salida en cruce inverso",
+   "falla": "Menos retraso = más ruido; sobreajuste",
+   "dificultad": 3,
+   "ejecutable": [
+    "kama"
+   ]
+  },
+  {
+   "id": "T15",
+   "nombre": "Regresión lineal / pendiente OLS",
+   "familia": "tendencia",
+   "regla": "Larga si pendiente de N velas > 0 y precio sobre la línea; salida si pendiente < 0",
+   "falla": "Cambios de régimen; pendiente inestable",
+   "dificultad": 3,
+   "ejecutable": [
+    "pendiente"
+   ]
+  },
+  {
+   "id": "T16",
+   "nombre": "Alligator (Williams)",
+   "familia": "tendencia",
+   "regla": "Larga si mandíbulas/dientes/labios se abren al alza tras entrelazarse; salida al entrelazarse",
+   "falla": "Señal tardía; lateral prolongado",
+   "dificultad": 3,
+   "ejecutable": [
+    "alligator"
+   ]
+  },
+  {
+   "id": "M01",
+   "nombre": "MACD cruce de señal",
+   "familia": "momentum",
+   "regla": "Larga si MACD cruza sobre su señal; salida en cruce inverso",
+   "falla": "Lateral: cruces sin recorrido",
+   "dificultad": 1,
+   "ejecutable": [
+    "macd_senal"
+   ]
+  },
+  {
+   "id": "M02",
+   "nombre": "MACD cruce de cero",
+   "familia": "momentum",
+   "regla": "Larga si MACD cruza sobre 0; salida bajo 0",
+   "falla": "Equivale a cruce EMA lento: tardío",
+   "dificultad": 1,
+   "ejecutable": [
+    "macd_cero"
+   ]
+  },
+  {
+   "id": "M03",
+   "nombre": "MACD histograma: giro",
+   "familia": "momentum",
+   "regla": "Compra cuando el histograma deja de caer bajo cero y gira al alza 2–3 velas; salida si gira a la baja sobre cero",
+   "falla": "Anticipa demasiado: giros falsos",
+   "dificultad": 2,
+   "ejecutable": [
+    "macd_giro"
+   ]
+  },
+  {
+   "id": "M04",
+   "nombre": "ROC / momentum porcentual",
+   "familia": "momentum",
+   "regla": "Larga si retorno de N velas > 0 (o > umbral); salida si pasa a negativo",
+   "falla": "Giros en V; comprar tras subida extrema",
+   "dificultad": 1,
+   "ejecutable": [
+    "cripto_momentum_12s",
+    "momentum"
+   ]
+  },
+  {
+   "id": "M05",
+   "nombre": "Momentum serie temporal (TSMOM)",
+   "familia": "momentum",
+   "regla": "Larga si retorno acumulado 12 meses > 0; fuera/corta si < 0; rebalanceo mensual",
+   "falla": "Rebotes bruscos tras caídas",
+   "dificultad": 2,
+   "ejecutable": [
+    "momentum_12m"
+   ]
+  },
+  {
+   "id": "M06",
+   "nombre": "Momentum transversal / ranking",
+   "familia": "momentum",
+   "regla": "Cada mes comprar decil con mejor retorno 6–12 m; vender los que salen. Ver Q06",
+   "falla": "Rotación violenta de liderazgo; costes",
+   "dificultad": 4,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "M07",
+   "nombre": "RSI como momentum",
+   "familia": "momentum",
+   "regla": "Larga si RSI cruza sobre 50–60 con precio sobre SMA200; salida si RSI < 50",
+   "falla": "Lateral cruza 50 constantemente",
+   "dificultad": 1,
+   "ejecutable": [
+    "rsi_fuerza"
+   ]
+  },
+  {
+   "id": "M08",
+   "nombre": "Estocástico en tendencia",
+   "familia": "momentum",
+   "regla": "Con precio > SMA200, compra %K cruza sobre %D saliendo de <20; salida %K bajo %D sobre 80",
+   "falla": "Sin filtro se convierte en reversión mala",
+   "dificultad": 2,
+   "ejecutable": [
+    "estocastico_tendencia"
+   ]
+  },
+  {
+   "id": "M09",
+   "nombre": "CCI ruptura",
+   "familia": "momentum",
+   "regla": "Larga si CCI cruza sobre +100; salida si cae bajo 0",
+   "falla": "Picos por noticia que revierten",
+   "dificultad": 2,
+   "ejecutable": [
+    "cci_ruptura"
+   ]
+  },
+  {
+   "id": "M10",
+   "nombre": "Awesome/Accelerator Oscillator",
+   "familia": "momentum",
+   "regla": "Larga si AO cruza sobre 0 o platillo alcista; salida si AO < 0",
+   "falla": "MACD sin exponenciales: mismas limitaciones",
+   "dificultad": 2,
+   "ejecutable": [
+    "awesome"
+   ]
+  },
+  {
+   "id": "M11",
+   "nombre": "Divergencias RSI/MACD",
+   "familia": "momentum",
+   "regla": "Compra mínimo de precio más bajo con RSI/MACD más alto + confirmación; salida en divergencia contraria",
+   "falla": "Subjetiva; en tendencia dura semanas",
+   "dificultad": 4,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "M12",
+   "nombre": "Ruptura con volumen",
+   "familia": "momentum",
+   "regla": "Ruptura Donchian/resistencia con volumen > k× media; salida bajo nivel roto o trailing ATR",
+   "falla": "Volumen cripto poco fiable entre exchanges",
+   "dificultad": 3,
+   "ejecutable": [
+    "ruptura"
+   ]
+  },
+  {
+   "id": "M13",
+   "nombre": "Fuerza relativa vs índice",
+   "familia": "momentum",
+   "regla": "Comprar activos con ratio precio/índice en máximos y sobre su media; rotar mensual",
+   "falla": "El líder cae con el mercado; correlación en crisis",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "R01",
+   "nombre": "RSI clásico sobreventa",
+   "familia": "reversion",
+   "regla": "Compra RSI < 30 y recruza sobre 30; vende RSI > 70 o cruza 50",
+   "falla": "Tendencia bajista: RSI <30 semanas",
+   "dificultad": 1,
+   "ejecutable": [
+    "reversion",
+    "rsi_sobreventa"
+   ]
+  },
+  {
+   "id": "R02",
+   "nombre": "RSI-2 Connors con filtro",
+   "familia": "reversion",
+   "regla": "Compra RSI(2) < 10 y precio > SMA200; vende RSI(2) > 65 o cierre > EMA5",
+   "falla": "Caída estructural que rompe SMA200 tras entrar",
+   "dificultad": 2,
+   "ejecutable": [
+    "etf_connors_rsi2"
+   ]
+  },
+  {
+   "id": "R03",
+   "nombre": "Bollinger toque y reentrada",
+   "familia": "reversion",
+   "regla": "Compra perforación banda inferior con cierre de nuevo dentro; vende en banda media/superior",
+   "falla": "Precio «camina» pegado a la banda",
+   "dificultad": 2,
+   "ejecutable": [
+    "bollinger_reentrada",
+    "etf_bollinger_200",
+    "reversion"
+   ]
+  },
+  {
+   "id": "R04",
+   "nombre": "Bollinger %B extremo",
+   "familia": "reversion",
+   "regla": "Compra %B < 0 girando al alza; vende %B > 1 o vuelta a 0,5",
+   "falla": "Como R03 con más señales",
+   "dificultad": 2,
+   "ejecutable": [
+    "bollinger_b"
+   ]
+  },
+  {
+   "id": "R05",
+   "nombre": "Z-score de precio",
+   "familia": "reversion",
+   "regla": "Compra z=(precio−media N)/σ < −2; vende z→0; stop z < −3",
+   "falla": "Cambio de régimen: la media deja de existir",
+   "dificultad": 2,
+   "ejecutable": [
+    "zscore"
+   ]
+  },
+  {
+   "id": "R06",
+   "nombre": "Desviación vs VWAP",
+   "familia": "reversion",
+   "regla": "Compra kσ bajo VWAP de sesión y recuperación; vende al volver a VWAP",
+   "falla": "Día de tendencia: nunca vuelve",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "R07",
+   "nombre": "Estocástico en rango",
+   "familia": "reversion",
+   "regla": "Solo ADX < 20: compra %K sobre %D bajo 20; vende sobre 80",
+   "falla": "El rango rompe y empieza tendencia",
+   "dificultad": 2,
+   "ejecutable": [
+    "estocastico_rango"
+   ]
+  },
+  {
+   "id": "R08",
+   "nombre": "CCI extremo en rango",
+   "familia": "reversion",
+   "regla": "Compra CCI < −100 girando al alza; vende CCI > +100 o vuelta a 0",
+   "falla": "Tendencia mantiene CCI extremo",
+   "dificultad": 2,
+   "ejecutable": [
+    "cci_lateral"
+   ]
+  },
+  {
+   "id": "R09",
+   "nombre": "Williams %R",
+   "familia": "reversion",
+   "regla": "Compra salida de <−80 al alza; vende salida de >−20 a la baja",
+   "falla": "Equivalente al estocástico",
+   "dificultad": 1,
+   "ejecutable": [
+    "williams_r"
+   ]
+  },
+  {
+   "id": "R10",
+   "nombre": "Pares cointegrados (pairs)",
+   "familia": "reversion",
+   "regla": "Spread z > +2: corto caro/largo barato; cierre z≈0; stop z>3,5. Ver Q01",
+   "falla": "Cointegración se rompe (noticia, fork)",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "R11",
+   "nombre": "Ratio entre dos activos",
+   "familia": "reversion",
+   "regla": "Como R10 con ratio A/B y su z-score, sin test formal",
+   "falla": "Correlación ≠ cointegración: deriva",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "R12",
+   "nombre": "Reversión tras gap",
+   "familia": "reversion",
+   "regla": "Compra gap bajista > k×ATR si recupera parte; vende al cerrar gap o 1–3 días. Ver B05",
+   "falla": "Gap por noticia real: sigue cayendo",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "R13",
+   "nombre": "Comprar la caída escalonada",
+   "familia": "reversion",
+   "regla": "Compras parciales cada −x % o −1σ; venta al recuperar media. Ver G04",
+   "falla": "Caída larga agota capital antes del suelo",
+   "dificultad": 2,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "R14",
+   "nombre": "Filtro de régimen Hurst/ADX",
+   "familia": "reversion",
+   "regla": "No es señal: permitir R01–R09 solo si Hurst < 0,5 o ADX < 20",
+   "falla": "Hurst ruidoso; cambia tarde",
+   "dificultad": 4,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "R15",
+   "nombre": "Kalman / media dinámica",
+   "familia": "reversion",
+   "regla": "Media con filtro de Kalman; compra desviación < −2σ innovación; vende a 0",
+   "falla": "Sobreajuste de parámetros del filtro",
+   "dificultad": 5,
+   "motivo": "Es un modelo que aprende, no una regla. Con tan pocos datos se aprende el ruido."
+  },
+  {
+   "id": "B01",
+   "nombre": "Ruptura de rango / Donchian",
+   "familia": "ruptura-volatilidad",
+   "regla": "Larga al cerrar sobre máximo de N velas; salida bajo mínimo de M o stop 2×ATR. Ficha principal T06",
+   "falla": "Falsas rupturas en lateral amplio",
+   "dificultad": 2,
+   "ejecutable": [
+    "tortugas_55_20"
+   ]
+  },
+  {
+   "id": "B02",
+   "nombre": "Squeeze Bollinger/Keltner (TTM)",
+   "familia": "ruptura-volatilidad",
+   "regla": "Bandas Bollinger dentro de Keltner = compresión; entra en la dirección de la ruptura al salir del squeeze, momentum (histograma) como confirmación; salida trailing o vuelta a la media",
+   "falla": "Ruptura en dirección contraria al momentum inicial",
+   "dificultad": 3,
+   "ejecutable": [
+    "squeeze"
+   ]
+  },
+  {
+   "id": "B03",
+   "nombre": "Expansión de volatilidad ATR",
+   "familia": "ruptura-volatilidad",
+   "regla": "Entra si rango de vela > k×ATR y cierra en extremo en dirección del movimiento; salida trailing ATR",
+   "falla": "Vela de noticia que revierte (clímax)",
+   "dificultad": 2,
+   "ejecutable": [
+    "expansion_rango"
+   ]
+  },
+  {
+   "id": "B04",
+   "nombre": "Opening Range Breakout (ORB)",
+   "familia": "ruptura-volatilidad",
+   "regla": "Rango de los primeros X minutos de sesión; compra ruptura del máximo, vende/cierra ruptura del mínimo; stop extremo opuesto, objetivo múltiplo del rango",
+   "falla": "Días sin dirección: doble ruptura y stop",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "B05",
+   "nombre": "Gap and go / gap fade",
+   "familia": "ruptura-volatilidad",
+   "regla": "Gap alcista con volumen: seguirlo (go); gap sin catalizador que se rellena: fade. Ver R12 para fade",
+   "falla": "Gap por noticia real contra la posición fade",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "B06",
+   "nombre": "Ruptura soporte/resistencia horizontal",
+   "familia": "ruptura-volatilidad",
+   "regla": "Compra cierre sobre resistencia probada ≥2 veces con volumen; stop bajo nivel roto (retesteo como entrada alternativa)",
+   "falla": "Nivel subjetivo; barrido de stops (liquidity grab)",
+   "dificultad": 3,
+   "ejecutable": [
+    "ruptura"
+   ]
+  },
+  {
+   "id": "B07",
+   "nombre": "Ruptura de figura chartista",
+   "familia": "ruptura-volatilidad",
+   "regla": "Triángulo, bandera, cuña: entra en ruptura del borde en dirección de la tendencia previa; objetivo altura de la figura. Ver P05",
+   "falla": "Figuras ambiguas; detección automática frágil",
+   "dificultad": 4,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "B08",
+   "nombre": "NR7 / inside bar",
+   "familia": "ruptura-volatilidad",
+   "regla": "Vela de rango mínimo de 7 (NR7) o inside bar: orden a la ruptura del extremo en la dirección que rompa; stop extremo opuesto",
+   "falla": "Ruptura sin continuación en lateral",
+   "dificultad": 2,
+   "ejecutable": [
+    "nr7"
+   ]
+  },
+  {
+   "id": "B09",
+   "nombre": "Ruptura de VWAP / bandas VWAP",
+   "familia": "ruptura-volatilidad",
+   "regla": "Compra cruce y aceptación sobre VWAP con volumen creciente; salida pérdida de VWAP",
+   "falla": "Día lateral: cruces constantes; en cripto VWAP 24h difuso",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "B10",
+   "nombre": "Ruptura canal Keltner",
+   "familia": "ruptura-volatilidad",
+   "regla": "Cierre sobre EMA + k×ATR; salida vuelta a EMA. Ficha principal T12",
+   "falla": "Ruptura falsa tras noticia",
+   "dificultad": 2,
+   "ejecutable": [
+    "keltner_ruptura"
+   ]
+  },
+  {
+   "id": "B11",
+   "nombre": "Trailing por volatilidad (Chandelier)",
+   "familia": "ruptura-volatilidad",
+   "regla": "No es entrada: salida a k×ATR del máximo desde entrada; combinable con cualquier ruptura. Ficha T13",
+   "falla": "Gaps saltan el stop",
+   "dificultad": 2,
+   "ejecutable": [
+    "chandelier"
+   ]
+  },
+  {
+   "id": "B12",
+   "nombre": "Ruptura máximos históricos/52 sem.",
+   "familia": "ruptura-volatilidad",
+   "regla": "Compra nuevo máximo de 52 semanas con volumen; trailing o mínimo 26 sem. Ficha T07",
+   "falla": "Euforia previa a corrección",
+   "dificultad": 1,
+   "ejecutable": [
+    "maximo_52_semanas"
+   ]
+  },
+  {
+   "id": "B13",
+   "nombre": "Bollinger band walk",
+   "familia": "ruptura-volatilidad",
+   "regla": "En tendencia, precio camina pegado a banda superior: compra retrocesos a la media 20 mientras %B se mantiene alto; salida cierre bajo media",
+   "falla": "Fin de tendencia: la vuelta a la media es caída mayor",
+   "dificultad": 2,
+   "ejecutable": [
+    "banda_alta"
+   ]
+  },
+  {
+   "id": "G01",
+   "nombre": "Grid trading spot",
+   "familia": "grid-dca",
+   "regla": "Rejilla de compras bajo el precio y ventas sobre él dentro de un rango; cada nivel vende un escalón arriba; stop si rompe el rango",
+   "falla": "Tendencia fuerte: acumula en caída o queda fuera en subida",
+   "dificultad": 2,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G02",
+   "nombre": "Grid infinito / trailing grid",
+   "familia": "grid-dca",
+   "regla": "Rejilla que se desplaza con el precio (compra caídas, vende subidas sin rango fijo); sin stop de rango, exige capital amplio",
+   "falla": "Caída larga: inventario creciente sin suelo",
+   "dificultad": 3,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G03",
+   "nombre": "DCA periódico",
+   "familia": "grid-dca",
+   "regla": "Compra cantidad fija cada semana/mes pase lo que pase; sin venta por señal (salida por objetivo/rebalanceo)",
+   "falla": "Activo en declive estructural: acumula pérdidas",
+   "dificultad": 1,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G04",
+   "nombre": "DCA táctico en caídas",
+   "familia": "grid-dca",
+   "regla": "Compras parciales cada −x % desde máximo o por z-score; venta al recuperar media/objetivo. Ficha R13",
+   "falla": "Se agota capital antes del suelo",
+   "dificultad": 2,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G05",
+   "nombre": "Martingala",
+   "familia": "grid-dca",
+   "regla": "Doblar tamaño tras cada pérdida buscando recuperar con una ganancia; salida al primer acierto",
+   "falla": "Racha de pérdidas: ruina exponencial. Incluir solo para demostrarlo en simulador",
+   "dificultad": 1,
+   "motivo": "Dobla el dinero después de cada pérdida. Va contra tu límite de pérdida y no se va a programar."
+  },
+  {
+   "id": "G06",
+   "nombre": "Anti-martingala / piramidación",
+   "familia": "grid-dca",
+   "regla": "Aumentar tamaño solo en posiciones ganadoras (pirámide en tendencia); reducir tras pérdidas",
+   "falla": "Giro tras piramidar: devuelve beneficios",
+   "dificultad": 2,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G07",
+   "nombre": "Value averaging",
+   "familia": "grid-dca",
+   "regla": "Aportar lo necesario para que el valor de la posición crezca una senda fija: compra más si cae, vende si sube demasiado",
+   "falla": "Exige ventas/compras grandes en extremos",
+   "dificultad": 2,
+   "motivo": "Compra o vende en varios trozos. El motor abre una sola posición por activo y la cierra entera."
+  },
+  {
+   "id": "G08",
+   "nombre": "Rebalanceo por bandas",
+   "familia": "grid-dca",
+   "regla": "Cartera objetivo por pesos; rebalancear cuando un activo se desvía > banda (p. ej. ±5 pp): vende lo que subió, compra lo que bajó",
+   "falla": "Tendencia larga de un activo: vende al ganador pronto",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "G09",
+   "nombre": "Grid con futuros/perpetuos",
+   "familia": "grid-dca",
+   "regla": "Grid largo/corto o neutral con apalancamiento y funding; beneficios en rango, liquidación si rompe",
+   "falla": "Ruptura de rango con apalancamiento = liquidación",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "P01",
+   "nombre": "Velas de giro (envolvente, martillo)",
+   "familia": "patrones-estacionalidad",
+   "regla": "En soporte/tendencia previa: vela envolvente alcista o martillo con volumen; stop bajo mínimo de la vela; objetivo resistencia/R múltiplo",
+   "falla": "Sin contexto es ruido; en tendencia fuerte el giro no llega",
+   "dificultad": 3,
+   "ejecutable": [
+    "envolvente"
+   ]
+  },
+  {
+   "id": "P02",
+   "nombre": "Doji / indecisión en extremo",
+   "familia": "patrones-estacionalidad",
+   "regla": "Doji tras movimiento extendido + confirmación vela siguiente en dirección contraria; stop extremo del doji",
+   "falla": "Indecisión que resuelve a favor de la tendencia",
+   "dificultad": 3,
+   "ejecutable": [
+    "doji"
+   ]
+  },
+  {
+   "id": "P03",
+   "nombre": "Hombro-cabeza-hombro",
+   "familia": "patrones-estacionalidad",
+   "regla": "Ruptura de la línea de cuello tras tres máximos; objetivo altura cabeza-cuello; stop sobre hombro derecho",
+   "falla": "Patrón incompleto que se convierte en continuación",
+   "dificultad": 4,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "P04",
+   "nombre": "Doble suelo/techo",
+   "familia": "patrones-estacionalidad",
+   "regla": "Dos mínimos/máximos similares con ruptura del máximo intermedio; objetivo altura del patrón",
+   "falla": "Ruptura falsa; tercer toque que rompe",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "P05",
+   "nombre": "Triángulos, banderas, cuñas",
+   "familia": "patrones-estacionalidad",
+   "regla": "Continuación: ruptura en dirección de la tendencia previa. Ficha B07",
+   "falla": "Detección automática frágil",
+   "dificultad": 4,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "P06",
+   "nombre": "Retrocesos Fibonacci",
+   "familia": "patrones-estacionalidad",
+   "regla": "En tendencia, compra retroceso a 38,2/50/61,8 % del impulso con confirmación (vela/RSI); stop bajo 78,6 %",
+   "falla": "Nivel arbitrario sin confirmación; impulso mal elegido",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "P07",
+   "nombre": "Pivotes y niveles S/R",
+   "familia": "patrones-estacionalidad",
+   "regla": "Pivotes clásicos diarios/semanales como S/R: rebote o ruptura con confirmación; stop al otro lado del nivel. Ver B06",
+   "falla": "Niveles muy conocidos: barridos de stops",
+   "dificultad": 2,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "P08",
+   "nombre": "Estacionalidad mensual",
+   "familia": "patrones-estacionalidad",
+   "regla": "Sobreponderar meses históricamente fuertes (efecto enero, rally de Navidad, «sell in May»); fuera o infraponderar meses débiles",
+   "falla": "Efectos que desaparecen al publicarse; muestra pequeña",
+   "dificultad": 2,
+   "motivo": "Da una o dos operaciones al año: nunca llegaría a las 30 que hacen falta para fiarse."
+  },
+  {
+   "id": "P09",
+   "nombre": "Efectos de calendario corto",
+   "familia": "patrones-estacionalidad",
+   "regla": "Turn-of-month (flujos de nóminas/pensiones), día de semana, pre-festivo: exposición solo en ventanas favorables",
+   "falla": "Efecto débil frente a costes si se opera mucho",
+   "dificultad": 2,
+   "motivo": "Da una o dos operaciones al año: nunca llegaría a las 30 que hacen falta para fiarse."
+  },
+  {
+   "id": "P10",
+   "nombre": "Earnings drift (PEAD)",
+   "familia": "patrones-estacionalidad",
+   "regla": "Tras sorpresa positiva de resultados, compra y mantiene semanas: el precio sigue derivando en dirección de la sorpresa",
+   "falla": "Sorpresa ya descontada; guidance contrario",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "P11",
+   "nombre": "Pre/post resultados y eventos",
+   "familia": "patrones-estacionalidad",
+   "regla": "Posicionarse antes de resultados/FDA/lanzamiento por volatilidad esperada (con opciones ver O05) o seguir el movimiento post-evento con volumen",
+   "falla": "Evento binario en contra; IV crush",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "P12",
+   "nombre": "Ciclo halving cripto",
+   "familia": "patrones-estacionalidad",
+   "regla": "Acumulación en fases del ciclo de 4 años de Bitcoin (post-halving alcista histórico); reducción en euforia",
+   "falla": "Muestra de 3 ciclos; puede no repetirse",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "P13",
+   "nombre": "Vencimientos y pinning de opciones",
+   "familia": "patrones-estacionalidad",
+   "regla": "Cerca del vencimiento mensual, el precio tiende a fijarse a strikes con gran interés abierto; operar reversión hacia el strike",
+   "falla": "Movimiento macro que arrastra el precio",
+   "dificultad": 5,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "Q01",
+   "nombre": "Pairs trading (cointegración)",
+   "familia": "cuantitativas",
+   "regla": "Dos activos relacionados: z del spread >2, largo rezagado/corto líder; cierre z≈0, stop 3,5. Ficha R10",
+   "falla": "Ruptura estructural de la relación",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "Q02",
+   "nombre": "Arbitraje estadístico en cesta (PCA/residuos)",
+   "familia": "cuantitativas",
+   "regla": "Modelar cada activo por factores comunes y operar el residuo idiosincrásico; cartera neutral a mercado",
+   "falla": "Crisis: correlaciones a 1, residuo = información",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "Q03",
+   "nombre": "Market making",
+   "familia": "cuantitativas",
+   "regla": "Cotizar bid/ask alrededor del mid capturando spread; quotes ajustadas por inventario/volatilidad; kill-switch",
+   "falla": "Selección adversa: te ejecutan antes del movimiento en contra",
+   "dificultad": 5,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "Q04",
+   "nombre": "Scalping / HFT básico",
+   "familia": "cuantitativas",
+   "regla": "Micro-movimientos: desequilibrio del libro, momentum de ticks; objetivos de pocos ticks, stop inmediato",
+   "falla": "Con 0,80 % taker, matemáticamente inviable en spot",
+   "dificultad": 5,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "Q05",
+   "nombre": "Carry genérico",
+   "familia": "cuantitativas",
+   "regla": "Cobrar diferencial por mantener: tipos, dividendos, funding, roll yield; largo alto carry financiado en bajo carry, filtro de volatilidad",
+   "falla": "«Escaleras arriba, ascensor abajo»: unwind en crisis",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "Q06",
+   "nombre": "Momentum cross-sectional",
+   "familia": "cuantitativas",
+   "regla": "Ranking por retorno 3–12 m, top decil largo, rebalanceo mensual, peso por vol inversa. Ficha M06",
+   "falla": "Momentum crash tras suelos; lateral",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "Q07",
+   "nombre": "Factor investing",
+   "familia": "cuantitativas",
+   "regla": "Carteras por value/quality/low vol/size/dividendo; scoring por ratios, top cuartil, rebalanceo trimestral/anual",
+   "falla": "Prima que tarda una década; crowding",
+   "dificultad": 4,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "Q08",
+   "nombre": "Rotación sectorial / TAA",
+   "familia": "cuantitativas",
+   "regla": "Ranking ETF sectoriales por momentum 3–6 m, top 3–5; filtro absoluto SMA200 → efectivo si todo cae",
+   "falla": "Rotaciones falsas (whipsaw), llegar tarde",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "Q09",
+   "nombre": "Volatility targeting / risk parity",
+   "familia": "cuantitativas",
+   "regla": "Overlay de tamaño: posición = vol objetivo / vol realizada; igualar contribución al riesgo",
+   "falla": "Gaps; correlaciones suben en crisis",
+   "dificultad": 2,
+   "motivo": "Cambia cuánto dinero se pone, no cuándo. Hoy el importe por compra es fijo, por seguridad."
+  },
+  {
+   "id": "Q10",
+   "nombre": "Carry FX",
+   "familia": "cuantitativas",
+   "regla": "Largo divisa tipos altos, corto tipos bajos, cobrando swap; filtro tendencia y vol",
+   "falla": "Unwinds risk-off; devaluaciones emergentes",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "Q11",
+   "nombre": "Momentum/reversión cruces FX",
+   "familia": "cuantitativas",
+   "regla": "Tendencia en majors (medias/ruptura diario); reversión z-score en cruces estables (AUD/NZD)",
+   "falla": "Intervenciones bancos centrales",
+   "dificultad": 2,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "Q12",
+   "nombre": "Tendencia CTA (managed futures)",
+   "familia": "cuantitativas",
+   "regla": "Tendencias largas largo/corto en decenas de mercados, tamaño por volatilidad, diversificado",
+   "falla": "Años laterales; reversiones en V",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "Q13",
+   "nombre": "Carry / roll yield futuros",
+   "familia": "cuantitativas",
+   "regla": "Largo mercados en backwardation (roll positivo), corto contango fuerte; señal prima curva anualizada",
+   "falla": "Inversión de curva; spikes (VIX) liquidan cortos",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "Q14",
+   "nombre": "Spreads calendario / relative value",
+   "familia": "cuantitativas",
+   "regla": "Largo un vencimiento corto otro, o sustitutos (crack, oro-plata, 2s10s); z-score del spread",
+   "falla": "Cambios estructurales oferta/demanda",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O01",
+   "nombre": "Covered call",
+   "familia": "opciones",
+   "regla": "Tener activo y vender calls OTM mensuales delta 0,20–0,30; rolar si se acerca al strike",
+   "falla": "Subida fuerte (techo) y caída (prima no amortigua)",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O02",
+   "nombre": "Cash-secured put / wheel",
+   "familia": "opciones",
+   "regla": "Vender puts con efectivo reservado; si asignan, covered calls; repetir",
+   "falla": "Caída sostenida acumula activo cayendo; aciertos pequeños, pérdida grande",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O03",
+   "nombre": "Vertical spreads",
+   "familia": "opciones",
+   "regla": "Comprar/vender mismo vencimiento distinto strike: riesgo definido. Credit con IV alta, debit dirección con IV baja; gestión 50 % beneficio",
+   "falla": "Movimiento rápido contra el spread; pin risk",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O04",
+   "nombre": "Iron condor / short strangle",
+   "familia": "opciones",
+   "regla": "Vender put spread + call spread delta ~0,15, 30–45 días, cerrar 50 % o a 21 días: gana en rango con IV cayendo",
+   "falla": "Gaps/explosiones de vol: pérdida grande vs prima",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O05",
+   "nombre": "Long straddle/strangle",
+   "familia": "opciones",
+   "regla": "Comprar call+put: gana si movimiento real > IV descontada (eventos); o delta-neutral con gamma scalping",
+   "falla": "IV crush post-evento y theta: lo habitual",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O06",
+   "nombre": "Calendar/diagonal spreads",
+   "familia": "opciones",
+   "regla": "Vender opción cercana, comprar lejana mismo strike: cobrar theta y diferencia de IV entre vencimientos",
+   "falla": "Movimiento fuerte fuera de zona rentable",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "C01",
+   "nombre": "Funding rate arbitrage",
+   "familia": "cripto",
+   "regla": "Largo spot + corto perpetuo igual tamaño (delta-neutral), cobrar funding positivo; entrar funding anualizado >10–15 %, salir si <0",
+   "falla": "Funding negativo (pasas a pagar); liquidación del corto en rally; riesgo exchange",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "C02",
+   "nombre": "Basis trade / cash-and-carry",
+   "familia": "cripto",
+   "regla": "Comprar spot, vender futuro trimestral con prima; convergencia al vencimiento captura la prima",
+   "falla": "Prima se ensancha antes de converger (margen); contraparte",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "C03",
+   "nombre": "Arbitraje triangular",
+   "familia": "cripto",
+   "regla": "Ciclo tres pares en un exchange (EUR→BTC→ETH→EUR) si beneficio neto > 3 comisiones + deslizamiento",
+   "falla": "Fills parciales dejan patas abiertas; bots colocados capturan la ventaja",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "C04",
+   "nombre": "Arbitraje entre exchanges",
+   "familia": "cripto",
+   "regla": "Comprar barato en un venue, vender caro en otro, saldos pre-posicionados; diferencial neto > comisiones + rebalanceo",
+   "falla": "Congelación retiros, quiebra venue; diferencial porque algo va mal allí",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "ML01",
+   "nombre": "Clasificación/regresión de señales",
+   "familia": "ml",
+   "regla": "Modelo (gradient boosting, random forest, red neuronal) predice probabilidad de subida/retorno desde features: momentum, volatilidad, volumen, funding, sentimiento; umbral para operar, reentreno walk-forward",
+   "falla": "Overfitting; cambio de régimen",
+   "dificultad": 5,
+   "motivo": "Es un modelo que aprende, no una regla. Con tan pocos datos se aprende el ruido."
+  },
+  {
+   "id": "ML02",
+   "nombre": "Ranking cross-sectional ML",
+   "familia": "ml",
+   "regla": "Modelo ordena universo por retorno relativo esperado; cartera top-k, rebalanceo semanal/mensual",
+   "falla": "Rotación excesiva (costes); sobreajuste al régimen",
+   "dificultad": 5,
+   "motivo": "Es un modelo que aprende, no una regla. Con tan pocos datos se aprende el ruido."
+  },
+  {
+   "id": "ML03",
+   "nombre": "Aprendizaje por refuerzo (RL)",
+   "familia": "ml",
+   "regla": "Agente aprende acciones (comprar/vender/esperar, tamaño) maximizando PnL ajustado por riesgo en entorno simulado con costes realistas",
+   "falla": "Explota fallos del simulador (fills imposibles); inestabilidad entre semillas",
+   "dificultad": 5,
+   "motivo": "Es un modelo que aprende, no una regla. Con tan pocos datos se aprende el ruido."
+  },
+  {
+   "id": "ML04",
+   "nombre": "NLP / sentimiento y eventos",
+   "familia": "ml",
+   "regla": "Score de noticias/redes/filings/on-chain (flujos a exchanges, ballenas) con modelo de lenguaje; operar solo extremos con confirmación de precio/volumen",
+   "falla": "Sentimiento ya descontado; campañas coordinadas; latencia",
+   "dificultad": 4,
+   "motivo": "Es un modelo que aprende, no una regla. Con tan pocos datos se aprende el ruido."
+  },
+  {
+   "id": "L01",
+   "nombre": "Indexación buy & hold",
+   "familia": "inversion-largo-plazo",
+   "regla": "Replicar un índice amplio (MSCI World, S&P 500, ACWI) con fondo indexado o ETF de bajo TER; mantener y rebalancear solo por aportaciones",
+   "falla": "Arrastra la caída completa del índice (−50 % histórico en crisis); concentración en pocas megacaps",
+   "dificultad": 1,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L02",
+   "nombre": "DCA a largo plazo",
+   "familia": "inversion-largo-plazo",
+   "regla": "Aportación fija mensual al índice/cartera pase lo que pase; promedia el precio de entrada y elimina el market timing. Mecánica en G03",
+   "falla": "Mercado alcista continuo: el lump sum suele ganar; activo en declive estructural",
+   "dificultad": 1,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L03",
+   "nombre": "Value investing",
+   "familia": "inversion-largo-plazo",
+   "regla": "Comprar empresas por debajo de su valor intrínseco estimado (PER, EV/EBITDA, FCF yield bajos vs historia/sector) con margen de seguridad; vender al acercarse al valor justo o si la tesis se rompe",
+   "falla": "Trampa de valor: barato porque el negocio se deteriora; la prima value puede tardar una década (ver Q07)",
+   "dificultad": 4,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L04",
+   "nombre": "Growth",
+   "familia": "inversion-largo-plazo",
+   "regla": "Priorizar compañías con crecimiento acelerado y sostenible de ingresos/beneficios (y reinversión rentable, ROIC alto); pagar múltiplos exigentes solo si el crecimiento los compensa",
+   "falla": "Múltiplos que se comprimen al subir tipos; crecimiento que no llega: caída doble (beneficios + múltiplo)",
+   "dificultad": 4,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L05",
+   "nombre": "Dividendos y rentas",
+   "familia": "inversion-largo-plazo",
+   "regla": "Cartera de empresas con dividendo recurrente y creciente (aristócratas del dividendo) o fondos de distribución; reinvertir o cobrar como flujo de caja",
+   "falla": "Recorte del dividendo en crisis; sesgo a sectores maduros; en España el dividendo tributa cada año (base del ahorro) aunque se reinvierta vía compra",
+   "dificultad": 3,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L06",
+   "nombre": "Escalera de bonos/letras",
+   "familia": "inversion-largo-plazo",
+   "regla": "Comprar bonos/letras del Tesoro con vencimientos escalonados (p. ej. 1, 2, 3, 5 años) y mantener a vencimiento; al vencer, reinvertir en el tramo largo. Flujo de caja predecible",
+   "falla": "Inflación por encima del cupón (pérdida real); subida de tipos si hay que vender antes; riesgo de crédito del emisor",
+   "dificultad": 2,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L07",
+   "nombre": "Inversión por factores (ver Q07)",
+   "familia": "inversion-largo-plazo",
+   "regla": "Primas sistemáticas value/quality/low-vol/momentum con selección por ratios y rebalanceo periódico. Ficha completa en Q07",
+   "falla": "Primas que desaparecen una década; crowding; costes de rotación",
+   "dificultad": 4,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "L08",
+   "nombre": "Vehículo en España: fondo vs ETF",
+   "familia": "inversion-largo-plazo",
+   "regla": "Misma estrategia, distinto envoltorio: fondo indexado (traspaso sin tributar, TER a veces mayor, sin comisión de compra en muchas plataformas) vs ETF (TER menor, tributa al vender, comisión de corretaje y spread, custodia según bróker)",
+   "falla": "Elegir solo por TER ignorando fiscalidad, o solo por fiscalidad pagando TER alto durante décadas",
+   "dificultad": 2,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "CP01",
+   "nombre": "Cartera permanente (Harry Browne)",
+   "familia": "construccion-cartera",
+   "regla": "25 % acciones, 25 % bonos largos, 25 % oro, 25 % efectivo/letras; rebalancear cuando una pata se desvía a 15 % o 35 % (bandas 15/35)",
+   "falla": "Años de todo subiendo: rinde mucho menos que 100 % acciones; bonos largos sufren con inflación + subida de tipos",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP02",
+   "nombre": "Core-satellite",
+   "familia": "construccion-cartera",
+   "regla": "Núcleo 70–90 % indexado global barato que no se toca; satélites 10–30 % en convicciones (sectores, temáticas, acciones, cripto) con límite por posición",
+   "falla": "Los satélites crecen y acaban dominando el riesgo; coste y rotación en la parte táctica",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP03",
+   "nombre": "Rotación sectorial/temática (ver Q08)",
+   "familia": "construccion-cartera",
+   "regla": "Mover peso entre sectores/megatendencias (tecnología, salud, defensa…) según ciclo o momentum relativo. Mecánica en Q08",
+   "falla": "Rotaciones falsas (whipsaw); llegar tarde a cada tendencia; temáticas compradas en euforia",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP04",
+   "nombre": "Asignación estratégica (SAA)",
+   "familia": "construccion-cartera",
+   "regla": "Pesos objetivo fijos por clase según perfil y horizonte (p. ej. 70/30 acciones/bonos); solo se cambia si cambia el perfil, no por noticias; rebalanceo periódico",
+   "falla": "Régimen para el que no fue diseñada (inflación con bonos largos); aburrimiento que lleva a tocarla",
+   "dificultad": 1,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP05",
+   "nombre": "Asignación táctica (TAA)",
+   "familia": "construccion-cartera",
+   "regla": "Desviarse temporalmente de la SAA según valoración, momentum o macro (sobreponderar lo barato/en tendencia, infraponderar lo caro); volver al objetivo al normalizarse",
+   "falla": "Señales que fallan años seguidos; costes e impuestos de cada giro (con fondos, traspaso sin tributar lo abarata)",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP06",
+   "nombre": "Rebalanceo por bandas/calendario (ver G08)",
+   "familia": "construccion-cartera",
+   "regla": "Volver a los pesos objetivo cuando una clase se desvía más de la banda (p. ej. ±5 pp) o en fecha fija (anual); vende lo que subió, compra lo que bajó. Mecánica en G08",
+   "falla": "En tendencia larga vende al ganador pronto; rebalancear demasiado genera costes/impuestos",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP07",
+   "nombre": "Paridad de riesgo (ver Q09)",
+   "familia": "construccion-cartera",
+   "regla": "Ponderar por inversa de volatilidad para que cada clase aporte el mismo riesgo; a menudo apalanca bonos para igualar rentabilidad. Ficha en Q09",
+   "falla": "Correlaciones que van a 1 en crisis; subida de tipos golpea la pata apalancada de bonos",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP08",
+   "nombre": "Cartera 60/40 y variantes",
+   "familia": "construccion-cartera",
+   "regla": "60 % acciones / 40 % bonos como referencia clásica; variantes 80/20 (acumulación), 40/60 o 30/70 (conservadora), o con oro/materias primas sustituyendo parte de bonos",
+   "falla": "Inflación alta: acciones y bonos caen a la vez (2022); rentabilidad esperada menor con tipos bajos",
+   "dificultad": 1,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "CP09",
+   "nombre": "Glidepath por edad/objetivo",
+   "familia": "construccion-cartera",
+   "regla": "Reducir el % en acciones a medida que se acerca la fecha objetivo (jubilación, compra de casa): p. ej. % acciones ≈ 110 − edad, o senda por años restantes; automatizado en fondos de fecha objetivo",
+   "falla": "Vender acciones tras una caída justo antes del objetivo (riesgo de secuencia); senda demasiado conservadora para longevidad",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "OF01",
+   "nombre": "VWAP de sesión",
+   "familia": "order-flow-volumen",
+   "regla": "Reversión: comprar rechazo en banda −2σ con delta girando; tendencia: largos sobre VWAP, comprar retrocesos que aguantan",
+   "falla": "Día de tendencia: camina la banda",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "OF02",
+   "nombre": "VWAP anclado",
+   "familia": "order-flow-volumen",
+   "regla": "Anclar en evento (swing, earnings, halving); actúa de S/R dinámico, comprar retroceso que lo respeta",
+   "falla": "Ancla a posteriori = sesgo",
+   "dificultad": 2,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "OF03",
+   "nombre": "Volume profile POC/VAH/VAL",
+   "familia": "order-flow-volumen",
+   "regla": "Volume profile POC/VAH/VAL",
+   "falla": "Niveles inestables con el zoom",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "OF04",
+   "nombre": "Naked POC",
+   "familia": "order-flow-volumen",
+   "regla": "POC de sesiones pasadas sin tocar = imán/objetivo; operar hacia él o rechazo al tocarlo",
+   "falla": "Tendencia fuerte los atraviesa",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "OF05",
+   "nombre": "Delta y divergencia",
+   "familia": "order-flow-volumen",
+   "regla": "Vela alcista con delta negativo en nivel clave = absorción; entrada solo con confirmación",
+   "falla": "Flujo de un venue ≠ mercado",
+   "dificultad": 4,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "OF06",
+   "nombre": "CVD y divergencia",
+   "familia": "order-flow-volumen",
+   "regla": "Precio en máximo sin CVD = máximo sin compras agresivas; operar giro en nivel + confirmación",
+   "falla": "Depende de venue y ancla",
+   "dificultad": 4,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "OF07",
+   "nombre": "Footprint imbalances/absorción",
+   "familia": "order-flow-volumen",
+   "regla": "Footprint imbalances/absorción",
+   "falla": "Datos/latencia; recorrido no paga comisiones retail",
+   "dificultad": 5,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "OF08",
+   "nombre": "OBV / Chaikin Money Flow",
+   "familia": "order-flow-volumen",
+   "regla": "Divergencia OBV/precio o ruptura de OBV confirma tendencia; CMF presión compradora",
+   "falla": "Volumen cripto fragmentado",
+   "dificultad": 1,
+   "ejecutable": [
+    "presion_compradora"
+   ]
+  },
+  {
+   "id": "OF09",
+   "nombre": "Clímax de volumen",
+   "familia": "order-flow-volumen",
+   "regla": "Volumen extremo con rango pequeño = absorción; rango amplio con mecha = clímax/giro; confirmar antes de entrar",
+   "falla": "Clímax puede iniciar tendencia",
+   "dificultad": 2,
+   "ejecutable": [
+    "climax_volumen"
+   ]
+  },
+  {
+   "id": "WY01",
+   "nombre": "Spring",
+   "familia": "wyckoff-elliott",
+   "regla": "Rango tras caída; perfora el mínimo y cierra dentro en 1–3 velas; entrada en cierre o test con menos volumen; stop bajo el spring",
+   "falla": "Era ruptura real (distribución)",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "WY02",
+   "nombre": "Upthrust/UTAD",
+   "familia": "wyckoff-elliott",
+   "regla": "Espejo del spring en techo de rango; en spot salir/no comprar",
+   "falla": "Ruptura alcista real",
+   "dificultad": 3,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "WY03",
+   "nombre": "SOS/LPS, SOW/LPSY",
+   "familia": "wyckoff-elliott",
+   "regla": "Tras spring, empuje con volumen (SOS); comprar retroceso con volumen decreciente (LPS)",
+   "falla": "Etiquetado subjetivo; tarde si markup vertical",
+   "dificultad": 4,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "WY04",
+   "nombre": "Esfuerzo vs resultado (filtro)",
+   "familia": "wyckoff-elliott",
+   "regla": "Esfuerzo vs resultado (filtro)",
+   "falla": "Volumen de un venue en cripto",
+   "dificultad": 2,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "EL01",
+   "nombre": "Comprar onda 3",
+   "familia": "wyckoff-elliott",
+   "regla": "Tras onda 1 y corrección 2 (50–61,8 %), entrar al superar máximo de onda 1; stop bajo mínimo de onda 2; objetivo 1,618× onda 1",
+   "falla": "Conteo alternativo: era ABC",
+   "dificultad": 5,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "EL02",
+   "nombre": "Comprar fin de C",
+   "familia": "wyckoff-elliott",
+   "regla": "Tras impulso 5, esperar A-B-C; comprar retroceso 38,2–61,8 % con confirmación; stop bajo C",
+   "falla": "Corrección se complica y C se extiende",
+   "dificultad": 5,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "EL03",
+   "nombre": "Escenarios e invalidación",
+   "familia": "wyckoff-elliott",
+   "regla": "Conteo principal + alternativo; tamaño según probabilidad; salir si se viola una regla; registrar conteos fechados sin reetiquetar",
+   "falla": "Reetiquetar a posteriori = ficción",
+   "dificultad": 5,
+   "motivo": "Pide reconocer un dibujo en el gráfico. Dos personas ven dos cosas distintas, así que no se puede probar con justicia."
+  },
+  {
+   "id": "IM01",
+   "nombre": "Curva 2s10s",
+   "familia": "intermarket-sentimiento",
+   "regla": "Inversión = cautela; steepening tras inversión = alerta histórica (recesiones con rezago 6–18 meses)",
+   "falla": "Rezago largo y variable",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "IM02",
+   "nombre": "Dólar DXY",
+   "familia": "intermarket-sentimiento",
+   "regla": "DXY bajista favorece oro/materias primas/emergentes; DXY alcista fuerte, viento en contra cripto/growth",
+   "falla": "Relación depende de régimen",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "IM03",
+   "nombre": "Tipos reales y oro/BTC",
+   "familia": "intermarket-sentimiento",
+   "regla": "TIPS 10Y cayendo favorece oro y activos escasos; subiendo presiona",
+   "falla": "BTC a menudo es activo de riesgo",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "IM04",
+   "nombre": "Ratio cobre/oro",
+   "familia": "intermarket-sentimiento",
+   "regla": "Subiendo = optimismo cíclico; tilt cíclico vs defensivo",
+   "falla": "Shocks de oferta en cobre",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "IM05",
+   "nombre": "Correlaciones móviles",
+   "familia": "intermarket-sentimiento",
+   "regla": "Operar solo con la relación en su régimen habitual; ruptura = reducir tamaño",
+   "falla": "En crisis todo correlaciona",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "IM06",
+   "nombre": "Spreads high yield",
+   "familia": "intermarket-sentimiento",
+   "regla": "OAS ensanchándose rápido = recortar riesgo; estrechándose = risk-on",
+   "falla": "Llega tras la caída",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE01",
+   "nombre": "Fear & Greed",
+   "familia": "intermarket-sentimiento",
+   "regla": "Miedo extremo <20 acumulación escalonada si tendencia mayor intacta; codicia >80 recortar",
+   "falla": "Miedo extremo dura meses en bajista",
+   "dificultad": 1,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE02",
+   "nombre": "Put/call ratio",
+   "familia": "intermarket-sentimiento",
+   "regla": "Alto = miedo, lectura contraria alcista; bajo = complacencia; usar percentil",
+   "falla": "Cobertura institucional contamina",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE03",
+   "nombre": "COT posicionamiento",
+   "familia": "intermarket-sentimiento",
+   "regla": "Especuladores en percentil >90 = multitud cargada, riesgo de unwind",
+   "falla": "Retraso 3 días",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE04",
+   "nombre": "VIX y estructura temporal",
+   "familia": "intermarket-sentimiento",
+   "regla": "VIX >30–40 pánico cerca de suelos; <12–15 complacencia; backwardation = estrés",
+   "falla": "Alto semanas en crisis, sin timing",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE05",
+   "nombre": "Encuestas AAII/II",
+   "familia": "intermarket-sentimiento",
+   "regla": "Alcistas extremos = vulnerabilidad; bajistas extremos = suelo potencial; confirmar con precio",
+   "falla": "Muestra sesgada",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "SE06",
+   "nombre": "Funding y open interest cripto",
+   "familia": "intermarket-sentimiento",
+   "regla": "Funding y open interest cripto",
+   "falla": "Hacinamiento puede durar",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC01",
+   "nombre": "MVRV",
+   "familia": "on-chain-defi",
+   "regla": "<1 mercado en pérdida, acumulación; >3–3,5 euforia, recortar; exposición por tramos",
+   "falla": "Extremo meses, sin timing",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC02",
+   "nombre": "SOPR/aSOPR",
+   "familia": "on-chain-defi",
+   "regla": "<1 sostenido capitulación; reset a 1 en alcista compra retroceso; >1,2 toma de beneficios",
+   "falla": "Movimientos internos de exchanges",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC03",
+   "nombre": "Flujos a exchanges",
+   "familia": "on-chain-defi",
+   "regla": "Entradas netas 3–7d presión vendedora; salidas netas suelo estructural",
+   "falla": "Depósito puede ser colateral, no venta",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC04",
+   "nombre": "Ballenas y CDD",
+   "familia": "on-chain-defi",
+   "regla": "Monedas dormidas que se mueven = distribución potencial; ballenas a autocustodia = acumulación",
+   "falla": "Etiquetas imperfectas",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC05",
+   "nombre": "Hashrate / hash ribbons",
+   "familia": "on-chain-defi",
+   "regla": "Capitulación minera cerca de suelos; cruce medias hashrate = recuperación",
+   "falla": "Eficiencia hardware/energía",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC06",
+   "nombre": "NUPL y LTH/STH",
+   "familia": "on-chain-defi",
+   "regla": "NUPL <0 capitulación, >0,75 euforia; LTH acumulando en caídas, distribuyendo en subidas",
+   "falla": "Cohortes arbitrarias, rezago",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "OC07",
+   "nombre": "Reservas exchanges/stablecoins",
+   "familia": "on-chain-defi",
+   "regla": "Reservas exchanges/stablecoins",
+   "falla": "Cambios de custodia alteran serie",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "DF01",
+   "nombre": "Staking nativo",
+   "familia": "on-chain-defi",
+   "regla": "Bloquear PoS y cobrar recompensa; salida según desbloqueo",
+   "falla": "Precio cae más que el yield",
+   "dificultad": 2,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF02",
+   "nombre": "Lending stablecoins",
+   "familia": "on-chain-defi",
+   "regla": "Prestar USDC/USDT en Aave/Compound o exchange",
+   "falla": "Exploit, depeg",
+   "dificultad": 3,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF03",
+   "nombre": "LP stable/stable",
+   "familia": "on-chain-defi",
+   "regla": "Pool Curve stablecoins, IL casi cero si mantiene peg",
+   "falla": "Depeg: te quedas la moneda rota",
+   "dificultad": 3,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF04",
+   "nombre": "LP par volátil",
+   "familia": "on-chain-defi",
+   "regla": "ETH/USDC cobra comisiones con IL = 2√r/(1+r) − 1 (precio ×2 → −5,7 %)",
+   "falla": "Tendencia fuerte: IL + fuera de rango",
+   "dificultad": 4,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF05",
+   "nombre": "Yield farming",
+   "familia": "on-chain-defi",
+   "regla": "Rotar por APY con token de recompensa; vender recompensas",
+   "falla": "Dilución, rug pull; APY >30–50 % alarma",
+   "dificultad": 4,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF06",
+   "nombre": "Liquid staking/restaking",
+   "familia": "on-chain-defi",
+   "regla": "stETH/rETH como colateral; restaking añade capas de riesgo",
+   "falla": "Depeg en estrés, riesgo apilado",
+   "dificultad": 4,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "DF07",
+   "nombre": "Delta-neutral DeFi",
+   "familia": "on-chain-defi",
+   "regla": "Largo spot/LST + corto perpetuo cobrando funding/yield",
+   "falla": "Liquidación, funding se gira, exploit",
+   "dificultad": 4,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "EV01",
+   "nombre": "Anuncio de split",
+   "familia": "eventos-corporativos",
+   "regla": "Comprar tras anuncio (retorno anormal ~+3 % histórico), mantener semanas",
+   "falla": "Efecto conocido y debilitado",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV02",
+   "nombre": "Buyback",
+   "familia": "eventos-corporativos",
+   "regla": "Comprar tras anuncio de recompra (+2,47 % a 30d en muestra SEC); mejor si insiders compraron antes",
+   "falla": "Anuncio sin ejecutar; compensar dilución",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV03",
+   "nombre": "Compras insiders cluster",
+   "familia": "eventos-corporativos",
+   "regla": "≥3 directivos comprando en 30d = señal; ventas poco informativas",
+   "falla": "Retraso; señalización pequeña",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV04",
+   "nombre": "Cambios de dividendo",
+   "familia": "eventos-corporativos",
+   "regla": "Inicio/subida fuerte = confianza, comprar; recorte = evitar",
+   "falla": "Subidas insostenibles",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV05",
+   "nombre": "Spin-offs",
+   "familia": "eventos-corporativos",
+   "regla": "Comprar escindida tras separación: venta forzada de índices crea descuento",
+   "falla": "Escindida cargada de deuda",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV06",
+   "nombre": "Inclusión/exclusión índice",
+   "familia": "eventos-corporativos",
+   "regla": "Inclusión/exclusión índice",
+   "falla": "Arbitrado; prima revierte",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EV07",
+   "nombre": "Guidance y revisiones",
+   "familia": "eventos-corporativos",
+   "regla": "Deriva tras subida de guidance o revisiones al alza en cascada",
+   "falla": "Consenso sesgado, datos caros",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC01",
+   "nombre": "Squeeze en valores muy vendidos en corto",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo solo tras catalizador + ruptura/volumen, nunca por short interest solo; salida stop temporal 5–10 sesiones o trailing",
+   "falla": "El corto tenía razón; dilución",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC02",
+   "nombre": "Calidad de beneficios / accruals",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Accruals=(beneficio−flujo operativo)/activos; long decil bajo, short alto o long-only excluyendo quintil alto; rebalanceo tras filing",
+   "falla": "Anomalía decayada (2021–26 spread no significativo); borrow",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC03",
+   "nombre": "Captura de dividendo ex-date (falsación)",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Comprar víspera ex-dividendo, vender ex/+1/+5; comparar vs no operar. Ficha para demostrar que no hay alfa",
+   "falla": "Precio cae ≈dividendo y este tributa; dos comisiones",
+   "dificultad": 2,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC04",
+   "nombre": "Merger arbitrage en efectivo",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Tras OPA/fusión definitiva en efectivo, comprar objetivo si spread anualizado compensa; salir cierre/ruptura",
+   "falla": "Deal break: ganancia pequeña, pérdida grande",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC05",
+   "nombre": "Merger arbitrage en acciones/collar",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo objetivo, corto comprador según ratio canje; reajustar collar/dividendo",
+   "falla": "Ruptura, squeeze comprador, recall",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "AC06",
+   "nombre": "Arbitraje convertibles delta-neutral",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo convertible barato vs modelo, corto delta×ratio; rehedgear por bandas",
+   "falla": "Crédito, iliquidez, recall; institucional",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "AC07",
+   "nombre": "ETF UCITS prima/descuento vs iNAV",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Comprar solo precio ≤iNAV−umbral con límite, vender al normalizar; no es arbitraje AP (solo autorizados crean/reembolsan)",
+   "falla": "iNAV obsoleto (subyacente cerrado)",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC08",
+   "nombre": "ETF apalancado/inverso UCITS táctico",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Solo con tendencia/vol compatibles; salida por tiempo máximo/stop/subida vol realizada",
+   "falla": "Volatility decay en lateral zigzag",
+   "dificultad": 3,
+   "ejecutable": [
+    "tendencia_tranquila"
+   ]
+  },
+  {
+   "id": "AC09",
+   "nombre": "Tax-loss harvesting España",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Vender lotes FIFO en pérdida si beneficio fiscal > costes; sustituto no homogéneo o esperar plazo legal (2 meses mercados oficiales UE, 1 año no admitidos, AEAT)",
+   "falla": "Recompra homogéneos aplaza pérdida; sustituto diverge",
+   "dificultad": 3,
+   "motivo": "Es una decisión de impuestos, no una señal de compra o de venta."
+  },
+  {
+   "id": "AC10",
+   "nombre": "REIT/SOCIMI descuento NAV + AFFO",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo descuento amplio vs NAV/EPRA NTA con payout AFFO sostenible; salir si descuento cierra o LTV empeora",
+   "falla": "NAV tasado obsoleto, cap rates suben",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC11",
+   "nombre": "REIT rotación por sensibilidad a tipos",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Clasificar por beta a tipos largos, deuda fija/variable y vencimientos; rotar por régimen de tipos con regla previa",
+   "falla": "NOI compensa tipos; tipos bajan por recesión",
+   "dificultad": 4,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "AC12",
+   "nombre": "Momentum de fondos con traspasos",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Top N fondos RV por momentum ajustado vol, saltando correlacionados; stop a monetario; ejecutar por traspasos (diferimiento; ETF fuera desde 2022)",
+   "falla": "Momentum crash, VL con retraso, supervivencia",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "AC13",
+   "nombre": "Closed-end funds descuento NAV",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo CEF con descuento extremo vs su historia/categoría; salir z neutro o catalizador",
+   "falla": "Descuento persiste (fees, iliquidez); acceso PRIIPs a verificar",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC14",
+   "nombre": "Expiración lockup IPO",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Reducir/corto antes en IPOs grandes con gran fracción liberada, o comprar caída post si no hay ventas insider",
+   "falla": "Efecto anticipado; evidencia tras costes débil",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC15",
+   "nombre": "SPAC descuento a trust y redención",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Comprar común bajo trust value, redimir en voto/extensión/liquidación; no mantener tras de-SPAC por defecto",
+   "falla": "Extensión, deal malo sin redimir, acceso UE",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "AC16",
+   "nombre": "Paridad dual-class / ADR-local",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Largo clase/listing barato, corto caro si prima > costes; o long-only wrapper barato",
+   "falla": "Prima estructural voto/liquidez/controles",
+   "dificultad": 5,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "AC17",
+   "nombre": "Clon 13F paciente / crowding",
+   "familia": "acciones-etf-fondos-reit",
+   "regla": "Copiar gestores baja rotación, top holdings repetidas 2 trimestres, rebalancear tras filing (retraso 45d); o evitar crowding extremo",
+   "falla": "Retraso, pata corta invisible, ya salió",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "XS01",
+   "nombre": "Prima/descuento xStock fuera de horario",
+   "familia": "xstocks",
+   "regla": "Comprar descuento vs valor justo (cierre+futuros índice+FX), vender al converger en apertura",
+   "falla": "La prima es información real; en EEE exige >2,3 %: rarísimo",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, desde España solo se compran a mano y con cerca de un 1 % de coste por cambio. Tampoco tenemos sus precios."
+  },
+  {
+   "id": "XS02",
+   "nombre": "Gap de apertura del lunes xStocks",
+   "familia": "xstocks",
+   "regla": "Fade gap finde <1 % sin noticia ni confirmación futuros; continuación si >2 % alineado; salida 1ª hora lunes",
+   "falla": "Gap por noticia que se amplía; EEE sin Convert finde",
+   "dificultad": 3,
+   "motivo": "Según tu catálogo, desde España solo se compran a mano y con cerca de un 1 % de coste por cambio. Tampoco tenemos sus precios."
+  },
+  {
+   "id": "XS03",
+   "nombre": "Ex-dividendo y multiplier xStocks (datos)",
+   "familia": "xstocks",
+   "regla": "Corregir series/señales por multiplier neto 30 %; medir si mercado descuenta más/menos que dividendo neto",
+   "falla": "Confundir ajuste mecánico con alfa",
+   "dificultad": 3,
+   "motivo": "Según tu catálogo, desde España solo se compran a mano y con cerca de un 1 % de coste por cambio. Tampoco tenemos sus precios."
+  },
+  {
+   "id": "XS04",
+   "nombre": "Base xStock vs acción real misma cuenta",
+   "familia": "xstocks",
+   "regla": "Comprar pata barata/vender cara si diferencia > costes (xStock Convert 1 %, acción real sin comisión según Kraken)",
+   "falla": "No fungibles ni canjeables; convergencia no garantizada",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, desde España solo se compran a mano y con cerca de un 1 % de coste por cambio. Tampoco tenemos sus precios."
+  },
+  {
+   "id": "XS05",
+   "nombre": "IPO Access vía xStocks",
+   "familia": "xstocks",
+   "regla": "Suscribir salidas tokenizadas (spread sobre oferta, asignación no garantizada), simular venta apertura/5 sesiones/mantener",
+   "falla": "Asignación nula, debut bajo precio+spread",
+   "dificultad": 3,
+   "motivo": "Según tu catálogo, desde España solo se compran a mano y con cerca de un 1 % de coste por cambio. Tampoco tenemos sus precios."
+  },
+  {
+   "id": "XS06",
+   "nombre": "Yield overlay xStocks Vaults",
+   "familia": "xstocks",
+   "regla": "SPYx/QQQx/NVDAx en vaults lending on-chain cobrando en el mismo xStock; salir si yield neto cae o descuento amplía",
+   "falla": "Riesgo protocolo/contraparte e iliquidez 3 días",
+   "dificultad": 4,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "FX01",
+   "nombre": "Ruptura rango asiático apertura Londres",
+   "familia": "forex",
+   "regla": "Rango 00:00–07:00 Londres; ruptura con cierre M15 + retesteo, o fade de barrida que recupera rango",
+   "falla": "Festivos, rango ya expandido por noticias",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "FX02",
+   "nombre": "Solape Londres–Nueva York",
+   "familia": "forex",
+   "regla": "Continuación si retroceso no invalida y recupera nivel; reversión si impulso se agota tras dato macro",
+   "falla": "Dato macro dominante, fixing fin de mes",
+   "dificultad": 3,
+   "motivo": "Depende de la apertura de una sesión o del precio medio del día. La cripto no cierra y en bolsa solo hay velas diarias."
+  },
+  {
+   "id": "FX03",
+   "nombre": "Fixing WMR fin de mes",
+   "familia": "forex",
+   "regla": "Estimar flujo cobertura por retorno mensual RV extranjera; posicionar antes fixing 16:00 Londres, cerrar en fixing",
+   "falla": "Flujos compensados, señal anticipada",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "FX04",
+   "nombre": "Sorpresa macro CPI/NFP/FOMC diferida",
+   "familia": "forex",
+   "regla": "Sorpresa=(dato−consenso)/σ histórica; entrar tras 5–15 min solo si dirección coherente con tipos esperados",
+   "falla": "Componentes contradictorios, spread de evento",
+   "dificultad": 5,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "FX05",
+   "nombre": "Overlay defensivo de eventos macro",
+   "familia": "forex",
+   "regla": "Reducir/cerrar antes CPI/NFP/FOMC/BCE; reabrir si spread/vol normalizan",
+   "falla": "Coste oportunidad en tendencia",
+   "dificultad": 2,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "FX06",
+   "nombre": "Intervención bancos centrales",
+   "familia": "forex",
+   "regla": "Tras intervención efectiva confirmada seguir ruptura; fade a días si vuelve nivel previo sin cambio política. Verbal = alerta",
+   "falla": "Intervención repetida/coordinada",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "FX07",
+   "nombre": "Desalineación PPP/BEER largo plazo",
+   "familia": "forex",
+   "regla": "Contrario a desalineación amplia solo con carry no muy negativo (PPP predice a largo plazo, BCE)",
+   "falla": "Desalineación persiste años; swap domina",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "FX08",
+   "nombre": "Risk reversal FX filtro skew",
+   "familia": "forex",
+   "regla": "No abrir carry/momentum contra skew 25Δ extremo en deterioro; contrario solo percentil extremo + spot sin nuevos extremos",
+   "falla": "Skew = cobertura estructural; datos OTC caros",
+   "dificultad": 5,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "FX09",
+   "nombre": "Carry FX vol targeting y filtro crash",
+   "familia": "forex",
+   "regla": "Cesta carry escalada inversa a vol realizada; reducir si vol FX/VIX supera umbral o pérdida rápida (difiere de Q10)",
+   "falla": "Unwind correlacionado, markup swap",
+   "dificultad": 4,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "FX10",
+   "nombre": "Repricing senda tipos diferencial 2 años",
+   "familia": "forex",
+   "regla": "Convergencia spot vs diferencial OIS/rendimiento 2 años, o continuación post-reunión si ambos confirman",
+   "falla": "Prima riesgo, refugio, intervención",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "CM01",
+   "nombre": "Basis cross-section backwardation/contango",
+   "familia": "materias-primas-futuros",
+   "regla": "Largo tercio mayor backwardation, corto mayor contango, peso vol inversa (ranking explícito vs Q13)",
+   "falla": "Escasez temporal se resuelve de golpe",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "CM02",
+   "nombre": "Roll óptimo / enhanced roll",
+   "familia": "materias-primas-futuros",
+   "regla": "Exposición larga ya decidida: elegir vencimiento mejor roll implícito con liquidez, roll repartido en días",
+   "falla": "Menor beta spot, tracking error",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "CM03",
+   "nombre": "Escasez por inventarios stocks-to-use",
+   "familia": "materias-primas-futuros",
+   "regla": "Largo stocks-to-use bajos vs historia estacional + backwardation; corto/infraponderar inventarios altos + contango",
+   "falla": "Stocks fuera perímetro, reservas estratégicas",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "CM04",
+   "nombre": "Sorpresa EIA petróleo",
+   "familia": "materias-primas-futuros",
+   "regla": "Inventarios/Cushing/productos vs consenso y media estacional; entrada diferida solo sorpresa conjunta coherente",
+   "falla": "API ya descontado, ajuste estadístico",
+   "dificultad": 5,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "CM05",
+   "nombre": "Gas natural almacenamiento + HDD/CDD",
+   "familia": "materias-primas-futuros",
+   "regla": "Modelar inyección/retirada por HDD/CDD y desviación stocks vs media 5 años; spreads invierno/verano",
+   "falla": "Meteo errónea, LNG, límites almacenamiento",
+   "dificultad": 5,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "CM06",
+   "nombre": "Estacionalidad agrícola old/new crop",
+   "familia": "materias-primas-futuros",
+   "regla": "Largo old-crop vs new-crop en polinización con riesgo meteo; reversión post-cosecha",
+   "falla": "Año meteo extremo, hemisferio sur",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "CM07",
+   "nombre": "Sorpresa WASDE stocks finales",
+   "familia": "materias-primas-futuros",
+   "regla": "Sorpresa normalizada por uso; contrario solo con confirmación precio y sin contradicción mundial",
+   "falla": "Cambios simultáneos producción/exportación",
+   "dificultad": 5,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "CM08",
+   "nombre": "Crack spread 3-2-1 estacional",
+   "familia": "materias-primas-futuros",
+   "regla": "(2·RBOB·42+ULSD·42−3·WTI)/3; reversión/tendencia margen refino por estación",
+   "falla": "Paradas refinería, huracanes",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "CM09",
+   "nombre": "Crush soja y Brent-WTI físico",
+   "familia": "materias-primas-futuros",
+   "regla": "Crush=harina+aceite−soja; Brent–WTI por Cushing/exportación; z extremo + confirmación fundamental",
+   "falla": "Cambio logístico desplaza media",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "CM10",
+   "nombre": "Ratio oro/plata ventana rodante",
+   "familia": "materias-primas-futuros",
+   "regla": "Z ratio/spread cointegrado; corto oro/largo plata ratio extremo alto y viceversa, peso por vol",
+   "falla": "Plata industrial vs oro monetario; extremo años",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "RF01",
+   "nombre": "Duración táctica + convexidad",
+   "familia": "renta-fija",
+   "regla": "Desviar duración vs benchmark por momentum bonos/tipos reales/macro; barbell vs bullet misma duración distinta convexidad",
+   "falla": "Giro política monetaria, correlación bonos-bolsa +",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "RF02",
+   "nombre": "Steepener/flattener y butterfly DV01",
+   "familia": "renta-fija",
+   "regla": "Largo/corto vencimientos igual DV01 (pendiente) o 2-5-10/5-10-30 (curvatura); z spread curva",
+   "falla": "Intervención BC, emisiones, flight-to-quality",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "RF03",
+   "nombre": "Carry y roll-down riding the curve",
+   "familia": "renta-fija",
+   "regla": "Comprar vencimiento > horizonte en curva creciente con máximo cupón+roll-down; rotar al mejor rolling yield",
+   "falla": "Curva sube/aplana más que carry",
+   "dificultad": 2,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "RF04",
+   "nombre": "Relative value crédito BBB/BB e IG/HY",
+   "familia": "renta-fija",
+   "regla": "Rotar calidad según compensación por spread-duration; calidad si BBB-BB estrecho vs historia",
+   "falla": "Recesión, defaults correlacionados",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "RF05",
+   "nombre": "Fallen angels venta forzada",
+   "familia": "renta-fija",
+   "regla": "Entrada escalonada tras downgrade IG→HY/exclusión índice IG filtrando balance; salir compresión o deterioro",
+   "falla": "Downgrade anticipa insolvencia",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "RF06",
+   "nombre": "Convertibles carry baja delta",
+   "familia": "renta-fija",
+   "regla": "Convertibles delta baja, vencimiento corto, rendimiento atractivo (arbitraje delta-hedged = AC06)",
+   "falla": "Crédito, iliquidez",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "RF07",
+   "nombre": "Breakeven inflación linkers vs nominales",
+   "familia": "renta-fija",
+   "regla": "Largo linkers/corto nominales DV01 igualado si se simula ampliación breakeven; inversa estrechamiento",
+   "falla": "Tipos reales suben, prima liquidez linkers",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "RF08",
+   "nombre": "Letras Tesoro rotación subasta vs €STR",
+   "familia": "renta-fija",
+   "regla": "Peticiones no competitivas 3/6/9/12m escalonadas; elegir plazo por rendimiento neto vs monetario/€STR",
+   "falla": "Reinversión a tipos menores, inflación",
+   "dificultad": 1,
+   "motivo": "Se compra en una subasta y se espera al vencimiento. No hay una señal que el robot pueda seguir."
+  },
+  {
+   "id": "RF09",
+   "nombre": "Bonos emergentes divisa local carry+FX",
+   "familia": "renta-fija",
+   "regla": "Cesta por rendimiento real/carry con límites país; reducir si vol FX/inflación/política sube; con/sin cobertura",
+   "falla": "Depreciación > cupón, controles capital",
+   "dificultad": 4,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "RF10",
+   "nombre": "Callable convexidad negativa remunerada",
+   "familia": "renta-fija",
+   "regla": "Comprar callable solo si OAS compensa opción vendida; valorar yield-to-worst vs bullet mismo emisor",
+   "falla": "Call al caer tipos trunca subida",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "O07",
+   "nombre": "Variance risk premium delta-hedged",
+   "familia": "opciones",
+   "regla": "Vender vol ATM 30–45d si IV>RV esperada, cubrir delta, alas riesgo definido",
+   "falla": "Salto/gap, RV>>IV",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O08",
+   "nombre": "Skew trade risk reversal 25 delta",
+   "familia": "opciones",
+   "regla": "Vender put 25Δ/comprar call 25Δ skew extremo vs historia; delta neutra inicial",
+   "falla": "Crash, skew más extremo",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O09",
+   "nombre": "Gamma scalping delta-hedged",
+   "familia": "opciones",
+   "regla": "Comprar straddle IV baja, cubrir delta vendiendo subidas/comprando caídas",
+   "falla": "Lateral, IV crush, costes cobertura",
+   "dificultad": 5,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O10",
+   "nombre": "Curva futuros VIX contango/decay ETP",
+   "familia": "opciones",
+   "regla": "Corto M1/largo M2 o corto vol solo contango con filtros; ETP largo = cesta rodante con decay",
+   "falla": "Spike, inversión curva",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O11",
+   "nombre": "0DTE riesgo definido intradía",
+   "familia": "opciones",
+   "regla": "Iron fly/condor/verticales día vencimiento, ventana fija, cierre objetivo/stop/hora",
+   "falla": "Gamma extrema, noticias",
+   "dificultad": 5,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O12",
+   "nombre": "Dispersión índice vs componentes",
+   "familia": "opciones",
+   "regla": "Corto straddles índice, largo cesta componentes vega/varianza, delta neutra",
+   "falla": "Crisis correlación realizada > implícita",
+   "dificultad": 5,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O13",
+   "nombre": "Tail hedging / collar presupuesto",
+   "familia": "opciones",
+   "regla": "Puts OTM 3–12m presupuesto fijo, put spread o collar vendiendo call; monetizar por regla",
+   "falla": "Años sin crash, caída gradual",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O14",
+   "nombre": "LEAPS sustituto acciones / PMCC",
+   "familia": "opciones",
+   "regla": "Call LEAPS delta 0,70–0,90, vender calls cortas OTM contra ella",
+   "falla": "Caída prolongada, IV cae, sin dividendos",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O15",
+   "nombre": "Ratio spreads / backspreads",
+   "familia": "opciones",
+   "regla": "1×2 monetizar IV/skew o backspread movimiento explosivo; ala si riesgo definido",
+   "falla": "Movimiento contra cortas desnudas",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O16",
+   "nombre": "Butterfly / broken-wing nivel objetivo",
+   "familia": "opciones",
+   "regla": "1-2-1 centrado en nivel/OI objetivo; broken-wing sesga dirección",
+   "falla": "Precio final lejos del cuerpo",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "O17",
+   "nombre": "Opciones cripto Deribit IV-RV/skew",
+   "familia": "opciones",
+   "regla": "Vender/comprar vol IV vs RV, skew, calendarios, delta hedge perp; límites liquidación/colateral",
+   "falla": "Gaps 24/7, plataforma, sin licencia MiCA según fuentes 2026: simulación",
+   "dificultad": 5,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "C05",
+   "nombre": "Depeg stablecoin reversión a par",
+   "familia": "cripto",
+   "regla": "Comprar USDC/EURC bajo par >umbral con redención operativa, vender a par; cortar si descuento >2 % o noticia emisor",
+   "falla": "Depeg por insolvencia real",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C06",
+   "nombre": "Cascada liquidaciones absorción",
+   "familia": "cripto",
+   "regla": "Liquidaciones extremas + OI cae + funding normaliza: entrar spot reversión al agotarse flujo forzado",
+   "falla": "Cascada = inicio tendencia",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C07",
+   "nombre": "Unlocks/vesting presión y reentrada",
+   "familia": "cripto",
+   "regla": "Reducir/corto 30→7 días antes cliff grande; reentrar 7–14 días después si estabiliza",
+   "falla": "Ya descontado, venta OTC previa",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C08",
+   "nombre": "Airdrop venta al claim / EV farming",
+   "familia": "cripto",
+   "regla": "Vender en primeras horas claim/listado; farming solo si EV > gas+slippage+oportunidad, wallet legítima",
+   "falla": "Criterios opacos, Sybil, sube tras claim",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C09",
+   "nombre": "Flujos ETF BTC/ETH como régimen",
+   "familia": "cripto",
+   "regla": "Flujos netos 5–20 sesiones como filtro que escala tamaño, no señal diaria",
+   "falla": "Flujos basis, siguen al precio",
+   "dificultad": 3,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "C10",
+   "nombre": "Staking Kraken flexible vs bonded + tendencia",
+   "familia": "cripto",
+   "regla": "Staking solo en tendencia (precio>SMA200); flexible recompensa hasta 50 % y comisión 30 %, bonded unbonding 3+ días comisión desde 25 %",
+   "falla": "APY pequeño vs volatilidad; plataforma",
+   "dificultad": 2,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "C11",
+   "nombre": "Memecoin bonding curve (simulación)",
+   "familia": "cripto",
+   "regla": "Entradas curva con filtros y salida pre/post graduación; graduación ~0,2–1,7 %",
+   "falla": "Rug, snipers/MEV",
+   "dificultad": 5,
+   "motivo": "Necesita el libro de órdenes al instante y comisiones casi nulas. Desde un PC y con tus comisiones no es viable."
+  },
+  {
+   "id": "C12",
+   "nombre": "MEV/sandwich modelo coste y defensa",
+   "familia": "cripto",
+   "regla": "Simular extracción según tamaño/liquidez/slippage; defensas: slippage, partir orden, TWAP, mempool privado",
+   "falla": "Ordenación bloque real",
+   "dificultad": 4,
+   "motivo": "Compara costes o formas de invertir. No dice cuándo comprar ni vender."
+  },
+  {
+   "id": "C13",
+   "nombre": "Beta BTC altcoins cobertura",
+   "familia": "cripto",
+   "regla": "Beta rodante 30–90d; largo alts + corto perp BTC beta×peso, o escalar tamaño a beta objetivo",
+   "falla": "Beta inestable, correlación a 0,9",
+   "dificultad": 4,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "C14",
+   "nombre": "Rotación dominancia BTC + stablecoin",
+   "familia": "cripto",
+   "regla": "BTC→ETH/SOL→alts solo si BTC.D y dominancia stablecoin caen, BTC estable y amplitud sube",
+   "falla": "Índice retardado, altseason ~16 días",
+   "dificultad": 3,
+   "motivo": "Reparte el dinero entre varios activos y los compara entre sí. El motor decide activo por activo."
+  },
+  {
+   "id": "C15",
+   "nombre": "Listing/delisting Kraken evento",
+   "familia": "cripto",
+   "regla": "Comprar tras anuncio listing con liquidez previa, salida temporal estricta 24h–7d; salir antes delisting",
+   "falla": "Descontado, liquidez artificial",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C16",
+   "nombre": "Emisión neta buyback/burn menos unlocks",
+   "familia": "cripto",
+   "regla": "Rotar a oferta neta negativa con ingresos reales que financien recompra",
+   "falla": "Burn bloqueado no cambia circulante",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "C17",
+   "nombre": "Régimen fin de semana cripto",
+   "familia": "cripto",
+   "regla": "Escalar tamaño/stops o pausar intradía finde (vol/volumen menores), reactivar lunes; no apostar efecto lunes",
+   "falla": "Finde de noticia con gap",
+   "dificultad": 1,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "C18",
+   "nombre": "Oferta stablecoins liquidez régimen",
+   "familia": "cripto",
+   "regla": "Δ30d capitalización USDT+USDC como filtro risk-on/off con histéresis",
+   "falla": "Emisión no especulativa",
+   "dificultad": 2,
+   "motivo": "No compra ni vende por sí sola: es un filtro para combinar con otra."
+  },
+  {
+   "id": "PM01",
+   "nombre": "Arbitraje set completo YES+NO",
+   "familia": "prediccion",
+   "regla": "Comprar YES+NO si suma asks+fees+slippage <1−umbral; merge/redención",
+   "falla": "Fill parcial, resolución disputada",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM02",
+   "nombre": "Arbitraje multi-outcome predicción",
+   "familia": "prediccion",
+   "regla": "Cesta completa si suma asks <1−costes; vender si suma bids >1+costes",
+   "falla": "Outcomes no excluyentes",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM03",
+   "nombre": "Cross-venue Polymarket/Kalshi",
+   "familia": "prediccion",
+   "regla": "YES barato en una, NO barato en otra, suma+fees<1",
+   "falla": "Definiciones distintas, fees dobles",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM04",
+   "nombre": "Market making binario predicción",
+   "familia": "prediccion",
+   "regla": "Bid/ask alrededor fair value, spread por vol evento/tiempo, skew inventario, cancelar ante catalizador",
+   "falla": "Selección adversa noticias",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM05",
+   "nombre": "Calibración favorito-longshot",
+   "familia": "prediccion",
+   "regla": "Operar si |p modelo−p mercado|>margen tras fees; Kelly fraccionado",
+   "falla": "Modelo mal calibrado",
+   "dificultad": 3,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM06",
+   "nombre": "Event-driven macro fair value binario",
+   "familia": "prediccion",
+   "regla": "Distribución previa CPI/Fed/elecciones vs precio binario por strike/fecha",
+   "falla": "Mercado ya lo incorpora",
+   "dificultad": 4,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "PM07",
+   "nombre": "Convergencia a vencimiento binario",
+   "familia": "prediccion",
+   "regla": "Favoritos p>0,90–0,98 cerca resolución si rendimiento anualizado tras fees supera hurdle",
+   "falla": "Cola: una pérdida borra muchas",
+   "dificultad": 2,
+   "motivo": "Según tu catálogo, en España estos mercados se tratan como juego y están bloqueados. Además, no tenemos sus precios."
+  },
+  {
+   "id": "RW01",
+   "nombre": "Rotación cash T-bill tokenizado vs monetario",
+   "familia": "rwa-crowdlending",
+   "regla": "Liquidez ociosa al mayor yield neto tras fees/riesgo emisor/fricción",
+   "falla": "Depeg, freeze, elegibilidad",
+   "dificultad": 2,
+   "motivo": "No es comprar y vender: es prestar o bloquear dinero en otros servicios."
+  },
+  {
+   "id": "RW02",
+   "nombre": "Prima/descuento RWA vs NAV",
+   "familia": "rwa-crowdlending",
+   "regla": "Comprar descuento >umbral vs NAV/redención, vender convergencia",
+   "falla": "Descuento = riesgo real",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "RW03",
+   "nombre": "Bono tokenizado carry+duración",
+   "familia": "rwa-crowdlending",
+   "regla": "Como bono tradicional: YTM, duración, spread; token solo cambia liquidación",
+   "falla": "Crédito SPV, sin secundario continuo",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "RW04",
+   "nombre": "Inmobiliario fraccionado alquiler+salida",
+   "familia": "rwa-crowdlending",
+   "regla": "Monte Carlo proyecto: renta, vacancia, gastos, revalorización, salida con descuento",
+   "falla": "Retrasos, iliquidez, plataforma",
+   "dificultad": 3,
+   "motivo": "No tiene un precio diario con el que probarla: el dinero queda bloqueado meses o años."
+  },
+  {
+   "id": "CL01",
+   "nombre": "Ladder crowdlending diversificado",
+   "familia": "rwa-crowdlending",
+   "regla": "N préstamos, límite promotor/plataforma, reinvertir cobros",
+   "falla": "Correlación inmobiliaria, quiebra originador",
+   "dificultad": 3,
+   "motivo": "No tiene un precio diario con el que probarla: el dinero queda bloqueado meses o años."
+  },
+  {
+   "id": "CL02",
+   "nombre": "Scoring selección préstamos",
+   "familia": "rwa-crowdlending",
+   "regla": "Filtrar garantía 1er rango, LTV máx., experiencia promotor, tipo mínimo",
+   "falla": "Pocos defaults observados",
+   "dificultad": 4,
+   "motivo": "No tiene un precio diario con el que probarla: el dinero queda bloqueado meses o años."
+  },
+  {
+   "id": "CL03",
+   "nombre": "Autoinvest control mora/concentración",
+   "familia": "rwa-crowdlending",
+   "regla": "Topes originador, pausa si mora plataforma supera umbral",
+   "falla": "Buyback enmascara riesgo",
+   "dificultad": 3,
+   "motivo": "No tiene un precio diario con el que probarla: el dinero queda bloqueado meses o años."
+  },
+  {
+   "id": "CL04",
+   "nombre": "Secundario crowdlending con descuento",
+   "familia": "rwa-crowdlending",
+   "regla": "Comprar descuento si yield implícito compensa mora restante",
+   "falla": "Selección adversa",
+   "dificultad": 3,
+   "motivo": "No tiene un precio diario con el que probarla: el dinero queda bloqueado meses o años."
+  },
+  {
+   "id": "EU01",
+   "nombre": "Tendencia/momentum EUA vía ETC",
+   "familia": "carbono-electricidad-vol",
+   "regla": "SMA/ruptura sobre ETC/futuro dic. ajustado roll",
+   "falla": "Política ETS/MSR, recesión",
+   "dificultad": 2,
+   "ejecutable": [
+    "chandelier",
+    "etf_media_200",
+    "tortugas_55_20"
+   ]
+  },
+  {
+   "id": "EU02",
+   "nombre": "Calendar spread EUA y roll",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Contango dic/dic+1; modelar roll yield ETC futuros",
+   "falla": "Cambio MSR/subastas",
+   "dificultad": 3,
+   "motivo": "Necesita dos patas a la vez, una comprada y otra vendida en corto. El robot solo compra."
+  },
+  {
+   "id": "EU03",
+   "nombre": "Evento subasta/MSR/emisiones EUA",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Posición simulada antes/después emisiones verificadas, ajuste MSR, calendario EEX",
+   "falla": "Evento descontado",
+   "dificultad": 3,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EU04",
+   "nombre": "Fuel switching gas-carbón",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Señal EUA vs TTF/eficiencia que cambia competitividad gas/carbón",
+   "falla": "Renovables, demanda",
+   "dificultad": 4,
+   "motivo": "Necesita datos de fuera, con su fecha de publicación, para no hacer trampas con el pasado. Hoy no los tenemos."
+  },
+  {
+   "id": "EN01",
+   "nombre": "Arbitraje batería intradía OMIE",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Cargar cuartos baratos, descargar caros, eficiencia/degradación/SOC",
+   "falla": "Peajes no en pool, previsión perfecta",
+   "dificultad": 3,
+   "motivo": "Trata de gastar, producir o guardar electricidad, no de comprar y vender un activo de la app."
+  },
+  {
+   "id": "EN02",
+   "nombre": "Desplazamiento carga PVPC vs fija",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Mover consumo flexible a horas baratas; comparar PVPC/indexada/fija",
+   "falla": "Peajes/impuestos dominan",
+   "dificultad": 2,
+   "motivo": "Trata de gastar, producir o guardar electricidad, no de comprar y vender un activo de la app."
+  },
+  {
+   "id": "EN03",
+   "nombre": "Precio capturado solar",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Ingreso=producción×precio OMIE por cuarto; capture rate vs baseload",
+   "falla": "Canibalización solar mediodía",
+   "dificultad": 3,
+   "motivo": "Trata de gastar, producir o guardar electricidad, no de comprar y vender un activo de la app."
+  },
+  {
+   "id": "EN04",
+   "nombre": "Spread ES-PT/ES-FR congestión",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Long zona barata/short cara cuando interconexión satura (modelo)",
+   "falla": "Acoplamiento elimina spread",
+   "dificultad": 4,
+   "motivo": "Trata de gastar, producir o guardar electricidad, no de comprar y vender un activo de la app."
+  },
+  {
+   "id": "VO01",
+   "nombre": "Short vol filtro estructura temporal",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Vender futuro VSTOXX/VIX front solo contango + spot percentil bajo; salir inversión/salto",
+   "falla": "Crash: pérdida convexa",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "VO02",
+   "nombre": "Long vol tail hedge por régimen",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Comprar vol carry barato con cartera expuesta; monetizar spike",
+   "falla": "Decay sin evento",
+   "dificultad": 3,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "VO03",
+   "nombre": "Calendar spread volatilidad",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Long lejano/short cercano o inversa según pendiente",
+   "falla": "Liquidez lejanos, settlement",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "VO04",
+   "nombre": "Relative value VSTOXX vs VIX",
+   "familia": "carbono-electricidad-vol",
+   "regla": "Spread normalizado Europa–EE. UU., reversión desacoplo local",
+   "falla": "Correlación crisis a 1",
+   "dificultad": 4,
+   "motivo": "Necesita futuros, opciones o apalancamiento, que están fuera de tus límites."
+  },
+  {
+   "id": "RA01",
+   "nombre": "Glidepath perfil/edad con bandas",
+   "familia": "roboadvisors-nulo",
+   "regla": "Asignación por perfil, rebalanceo desviación > banda",
+   "falla": "Secuencia retornos jubilación",
+   "dificultad": 1,
+   "motivo": "Es una forma de invertir a años vista, no una señal. Úsala como vara de medir: el robot ya compara con comprar y no tocar."
+  },
+  {
+   "id": "RA02",
+   "nombre": "Rebalanceo absoluto vs relativo/asimétrico",
+   "familia": "roboadvisors-nulo",
+   "regla": "Comparar reglas en turnover/tracking/coste",
+   "falla": "Tu catálogo no lo dice",
+   "dificultad": 3,
+   "motivo": "Compara costes o formas de invertir. No dice cuándo comprar ni vender."
+  },
+  {
+   "id": "RA03",
+   "nombre": "Aportación periódica vs lump sum con costes",
+   "familia": "roboadvisors-nulo",
+   "regla": "Monte Carlo/histórico coste 0,4–0,8 % y fiscalidad fondos",
+   "falla": "Retorno medio sin secuencia",
+   "dificultad": 2,
+   "motivo": "Compara costes o formas de invertir. No dice cuándo comprar ni vender."
+  },
+  {
+   "id": "RA04",
+   "nombre": "Optimización fiscal traspasos fondos",
+   "familia": "roboadvisors-nulo",
+   "regla": "Traspasar para rebalancear sin tributar; pérdidas solo si compensa",
+   "falla": "Normativa cambia; ETF ≠ fondo",
+   "dificultad": 3,
+   "motivo": "Es una decisión de impuestos, no una señal de compra o de venta."
+  },
+  {
+   "id": "RA05",
+   "nombre": "Coste drag roboadvisor vs DIY",
+   "familia": "roboadvisors-nulo",
+   "regla": "Misma cartera: coste total, cash drag, rebalanceo, comportamiento",
+   "falla": "Tu catálogo no lo dice",
+   "dificultad": 1,
+   "motivo": "Compara costes o formas de invertir. No dice cuándo comprar ni vender."
+  },
+  {
+   "id": "SI01",
+   "nombre": "Modelo nulo RNG validación",
+   "familia": "roboadvisors-nulo",
+   "regla": "Serie sintética vol/saltos conocidos: tendencia/grid/patrones no deben crear edge tras spread",
+   "falla": "Confundir con mercado real",
+   "dificultad": 2,
+   "motivo": "No busca ganar dinero: sirve para comprobar que un simulador no se engaña."
+  },
+  {
+   "id": "SI02",
+   "nombre": "Ruina martingala/grid proceso con saltos",
+   "familia": "roboadvisors-nulo",
+   "regla": "Doblar tras pérdida en proceso asimétrico; probabilidad ruina/drawdown",
+   "falla": "Siempre, antes o después: una racha mala se lleva el dinero",
+   "dificultad": 1,
+   "motivo": "Dobla el dinero después de cada pérdida. Va contra tu límite de pérdida y no se va a programar."
+  }
+ ]
+}

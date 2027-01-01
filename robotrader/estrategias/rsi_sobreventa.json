@@ -1,0 +1,51 @@
+{
+ "esquema": 1,
+ "id": "rsi_sobreventa",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R01"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "rsi_sobreventa",
+  "nombre": "RSI, salida de sobreventa",
+  "idea": "Compra cuando una caída fuerte empieza a frenarse.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14
+    },
+    "op": "cruza_arriba",
+    "b": 30
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14
+    },
+    "op": ">",
+    "b": 55
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 30
+ },
+ "llano": {
+  "resumen": "Compra cuando una caída fuerte empieza a frenarse.",
+  "compra": "El RSI vuelve a subir de 30.",
+  "vende": "El RSI pasa de 55, o pasan 30 velas.",
+  "falla": "Falla en las caídas largas: rebota un poco y sigue bajando."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R01",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -19,6 +19,30 @@ venue y activo modelados aparte en su ficha de `activos/`. Una estrategia
 que solo funcione en un broker o un activo concreto debe decirlo
 explícitamente en su ficha.
 
+## `robotrader/`: lo que ejecuta la app
+
+Todo lo demás de este repo es para leer. Lo que RoboTrader descarga y ejecuta está en `robotrader/`, que la app lee
+por defecto desde `https://raw.githubusercontent.com/helicr/kordada-rt-strategies/main/robotrader`, sin claves:
+
+- `repositorio.json`: versión, fecha y la huella SHA-256 de cada fichero. La app no usa nada cuya huella no coincida.
+- `catalogo.json`: las 285 fichas y, en las que todavía no se pueden ejecutar, el motivo.
+- `estrategias/<id>.json`: una estrategia por fichero. Solo reglas y textos en JSON, nunca código. Cada una pasa
+  la comprobación de la app (`custom.check_definition`) antes de publicarse y otra vez al descargarse.
+- `validaciones.json`: nuestra validación de cada estrategia en Kraken (5 criptos) y eToro (19 ETF), con el motor
+  de la app, los activos y el periodo por defecto, y los costes restados. Se publica tal como sale, pase o no pase:
+  fecha, versión de la app, activos, periodo, veredicto, neto con datos no vistos, caída máxima, operaciones y
+  robustez. Es informativa: en la app sale como «Validación oficial» y no sustituye a la validación de cada persona
+  ni rebaja ningún mínimo.
+
+Se genera desde el proyecto RoboTrader, nunca a mano:
+
+```powershell
+.venv\Scripts\python.exe herramientas\publicar_repos.py estrategias --repo <este repo> --version 1.2 --validar
+```
+
+Solo mantenemos y validamos lo que está aquí. Las estrategias que cada persona crea o sube desde su PC se quedan en
+su RoboTrader (etiqueta «Tuya») y no se suben a este repo.
+
 ## Estructura
 
 - `estrategias/` — una ficha por familia (tendencia, momentum, reversión,

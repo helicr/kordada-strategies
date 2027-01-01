@@ -1,0 +1,78 @@
+{
+ "esquema": 1,
+ "id": "chandelier",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T13"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "chandelier",
+  "nombre": "Medias con salida Chandelier",
+  "idea": "Sigue la tendencia y sale cuando el precio se descuelga del máximo.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 20
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 50
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "chandelier",
+     "n": 22,
+     "k": 3
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 20
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "chandelier",
+     "n": 22,
+     "k": 3
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Sigue la tendencia y sale cuando el precio se descuelga del máximo.",
+  "compra": "La media de 20 está sobre la de 50 y el precio sobre las dos.",
+  "vende": "Cae tres rangos normales desde el máximo de 22 velas.",
+  "falla": "Falla con los saltos de precio, que atraviesan la salida."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T13",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

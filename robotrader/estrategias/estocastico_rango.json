@@ -1,0 +1,75 @@
+{
+ "esquema": 1,
+ "id": "estocastico_rango",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R07"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "estocastico_rango",
+  "nombre": "Estocástico en lateral",
+  "idea": "Solo trabaja cuando no hay tendencia: compra abajo y vende arriba.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "adx",
+     "n": 14
+    },
+    "op": "<",
+    "b": 20
+   },
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "estoc_d",
+     "n": 14,
+     "s": 3
+    }
+   },
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3,
+     "lag": 1
+    },
+    "op": "<",
+    "b": 20
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "estoc_k",
+     "n": 14,
+     "s": 3
+    },
+    "op": ">",
+    "b": 80
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Solo trabaja cuando no hay tendencia: compra abajo y vende arriba.",
+  "compra": "El mercado va de lado y el estocástico gira al alza desde abajo.",
+  "vende": "El estocástico pasa de 80, o pasan 20 velas.",
+  "falla": "Falla cuando el lateral se rompe a la baja."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R07",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

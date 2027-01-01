@@ -1,0 +1,86 @@
+{
+ "esquema": 1,
+ "id": "banda_alta",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "B13"
+ ],
+ "familia": "ruptura-volatilidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "banda_alta",
+  "nombre": "Pegado a la banda alta",
+  "idea": "En una tendencia fuerte, compra la primera visita a la media de 20.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "bb_pct",
+     "n": 20,
+     "k": 2,
+     "lag": 5
+    },
+    "op": ">",
+    "b": 0.8
+   },
+   {
+    "a": {
+     "ind": "low"
+    },
+    "op": "<=",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "sma",
+     "n": 20
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "En una tendencia fuerte, compra la primera visita a la media de 20.",
+  "compra": "Venía pegado a la banda alta, toca su media de 20 y cierra por encima.",
+  "vende": "Cierra bajo su media de 50 velas.",
+  "falla": "Falla cuando esa visita es el final de la tendencia."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha B13",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,81 @@
+{
+ "esquema": 1,
+ "id": "squeeze",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "B02"
+ ],
+ "familia": "ruptura-volatilidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "squeeze",
+  "nombre": "Compresión y salida (squeeze)",
+  "idea": "Espera a que el precio se quede muy quieto y compra cuando despierta al alza.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "bb_up",
+     "n": 20,
+     "k": 2,
+     "lag": 1
+    },
+    "op": "<",
+    "b": {
+     "ind": "keltner_up",
+     "n": 20,
+     "k": 1.5,
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "bb_up",
+     "n": 20,
+     "k": 2
+    },
+    "op": ">=",
+    "b": {
+     "ind": "keltner_up",
+     "n": 20,
+     "k": 1.5
+    }
+   },
+   {
+    "a": {
+     "ind": "roc",
+     "n": 12
+    },
+    "op": ">",
+    "b": 0
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Espera a que el precio se quede muy quieto y compra cuando despierta al alza.",
+  "compra": "Las bandas estaban comprimidas, se abren y el precio viene subiendo.",
+  "vende": "Cierra bajo su media de 20 velas.",
+  "falla": "Falla cuando la primera salida es un engaño."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha B02",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,73 @@
+{
+ "esquema": 1,
+ "id": "adx_direccion",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T08"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "adx_direccion",
+  "nombre": "Tendencia con fuerza (ADX)",
+  "idea": "Mide si la tendencia tiene fuerza antes de subirse a ella.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "adx",
+     "n": 14
+    },
+    "op": ">",
+    "b": 25
+   },
+   {
+    "a": {
+     "ind": "di_mas",
+     "n": 14
+    },
+    "op": ">",
+    "b": {
+     "ind": "di_menos",
+     "n": 14
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "di_menos",
+     "n": 14
+    },
+    "op": ">",
+    "b": {
+     "ind": "di_mas",
+     "n": 14
+    }
+   },
+   {
+    "a": {
+     "ind": "adx",
+     "n": 14
+    },
+    "op": "<",
+    "b": 20
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Mide si la tendencia tiene fuerza antes de subirse a ella.",
+  "compra": "El ADX pasa de 25 y el empuje al alza supera al de la baja.",
+  "vende": "El empuje a la baja gana, o el ADX baja de 20.",
+  "falla": "Falla porque el ADX avisa tarde y en mercados laterales."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

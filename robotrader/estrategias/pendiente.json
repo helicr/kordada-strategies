@@ -1,0 +1,61 @@
+{
+ "esquema": 1,
+ "id": "pendiente",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T15"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "pendiente",
+  "nombre": "Pendiente de la recta",
+  "idea": "Traza una recta sobre las últimas 30 velas y mira hacia dónde apunta.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "pendiente",
+     "n": 30
+    },
+    "op": ">",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "recta",
+     "n": 30
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "pendiente",
+     "n": 30
+    },
+    "op": "<",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Traza una recta sobre las últimas 30 velas y mira hacia dónde apunta.",
+  "compra": "La recta sube y el precio está por encima.",
+  "vende": "La recta empieza a bajar.",
+  "falla": "Falla en los cambios bruscos: la recta tarda en girar."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T15",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

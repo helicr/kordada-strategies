@@ -1,0 +1,83 @@
+{
+ "esquema": 1,
+ "id": "climax_volumen",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "OF09"
+ ],
+ "familia": "order-flow-volumen",
+ "clase": "ambos",
+ "definicion": {
+  "key": "climax_volumen",
+  "nombre": "Clímax de volumen",
+  "idea": "Busca el día en que todos venden a la vez y compra si el precio se recupera.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "vol_rel",
+     "n": 20,
+     "lag": 1
+    },
+    "op": ">",
+    "b": 2.5
+   },
+   {
+    "a": {
+     "ind": "roc",
+     "n": 5,
+     "lag": 1
+    },
+    "op": "<",
+    "b": -8
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "high",
+     "lag": 1
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 5
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Busca el día en que todos venden a la vez y compra si el precio se recupera.",
+  "compra": "Tras caer más de un 8 % con un volumen 2,5 veces lo normal, supera el máximo de ayer.",
+  "vende": "Llega a su media de 20, pierde el mínimo de 5 velas, o pasan 20.",
+  "falla": "Falla cuando después de ese día viene otro peor."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha OF09",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

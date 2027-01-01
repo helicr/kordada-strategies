@@ -1,0 +1,69 @@
+{
+ "esquema": 1,
+ "id": "expansion_rango",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "B03"
+ ],
+ "familia": "ruptura-volatilidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "expansion_rango",
+  "nombre": "Vela de gran recorrido",
+  "idea": "Compra tras una vela mucho mayor de lo normal que cierra en lo alto.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "rango_rel",
+     "n": 14
+    },
+    "op": ">",
+    "b": 2
+   },
+   {
+    "a": {
+     "ind": "cierre_rel"
+    },
+    "op": ">",
+    "b": 0.75
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "open"
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 5
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compra tras una vela mucho mayor de lo normal que cierra en lo alto.",
+  "compra": "La vela es el doble de lo normal, sube y cierra en su parte alta.",
+  "vende": "Cierra bajo el mínimo de 5 velas.",
+  "falla": "Falla cuando esa vela era el final del movimiento."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha B03",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

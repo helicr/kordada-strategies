@@ -1,0 +1,59 @@
+{
+ "esquema": 1,
+ "id": "zscore",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R05"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "zscore",
+  "nombre": "Distancia a la media (z-score)",
+  "idea": "Mide cuánto se ha alejado el precio de su media y apuesta por la vuelta.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "zscore",
+     "n": 40
+    },
+    "op": "<",
+    "b": -2
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "zscore",
+     "n": 40
+    },
+    "op": ">",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "zscore",
+     "n": 40
+    },
+    "op": "<",
+    "b": -3.5
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 40
+ },
+ "llano": {
+  "resumen": "Mide cuánto se ha alejado el precio de su media y apuesta por la vuelta.",
+  "compra": "Está dos desviaciones por debajo de su media de 40 velas.",
+  "vende": "Vuelve a su media, se aleja todavía más, o pasan 40 velas.",
+  "falla": "Falla cuando el precio cambia de nivel y ya no vuelve."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R05",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

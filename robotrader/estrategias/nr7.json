@@ -1,0 +1,74 @@
+{
+ "esquema": 1,
+ "id": "nr7",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "B08"
+ ],
+ "familia": "ruptura-volatilidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "nr7",
+  "nombre": "Vela estrecha y ruptura (NR7)",
+  "idea": "Tras la vela más pequeña de siete, compra si rompe hacia arriba.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "rango_min",
+     "n": 6,
+     "lag": 1
+    },
+    "op": "<=",
+    "b": 1
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "high",
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 5
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Tras la vela más pequeña de siete, compra si rompe hacia arriba.",
+  "compra": "Ayer fue la vela más estrecha de siete, hoy supera su máximo y la tendencia acompaña.",
+  "vende": "Cierra bajo el mínimo de 5 velas.",
+  "falla": "Falla porque da muchas señales y las comisiones pesan."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha B08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

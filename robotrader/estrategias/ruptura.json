@@ -1,0 +1,27 @@
+{
+ "esquema": 1,
+ "id": "ruptura",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M12",
+  "B06"
+ ],
+ "familia": "ruptura-volatilidad",
+ "clase": "ambos",
+ "serie": true,
+ "nombre": "Ruptura con volumen",
+ "llano": {
+  "resumen": "Compra cuando el precio supera su máximo reciente con mucha actividad. Vende cuando pierde su mínimo reciente.",
+  "compra": "Cierra por encima del máximo de 20 velas con un volumen 1,5 veces mayor de lo normal.",
+  "vende": "Cierra por debajo del mínimo de 10 velas.",
+  "falla": "Falla con las falsas alarmas: compra arriba y el precio vuelve atrás."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo, M12 y B06",
+  "url": ""
+ },
+ "evidencia": "Viene con RoboTrader desde el principio. Mira su última validación.",
+ "cuidado": "Mover sus números hasta que el pasado salga bien no la mejora."
+}

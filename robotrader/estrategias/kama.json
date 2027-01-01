@@ -1,0 +1,67 @@
+{
+ "esquema": 1,
+ "id": "kama",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T14"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "kama",
+  "nombre": "Media adaptativa KAMA",
+  "idea": "Una media que corre cuando hay tendencia y se para cuando hay ruido.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "kama",
+     "n": 10
+    }
+   },
+   {
+    "a": {
+     "ind": "kama",
+     "n": 10
+    },
+    "op": ">",
+    "b": {
+     "ind": "kama",
+     "n": 10,
+     "lag": 3
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "kama",
+     "n": 10
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Una media que corre cuando hay tendencia y se para cuando hay ruido.",
+  "compra": "El precio cruza por encima de la media, y la media sube.",
+  "vende": "El precio cruza por debajo de la media.",
+  "falla": "Falla porque menos retraso también es más ruido."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T14",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,93 @@
+{
+ "esquema": 1,
+ "id": "envolvente",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "P01"
+ ],
+ "familia": "patrones-estacionalidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "envolvente",
+  "nombre": "Vela envolvente",
+  "idea": "Una vela verde que se come a la roja anterior tras un tramo flojo.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close",
+     "lag": 1
+    },
+    "op": "<",
+    "b": {
+     "ind": "open",
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "open",
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "low"
+    },
+    "op": "<=",
+    "b": {
+     "ind": "low",
+     "lag": 1
+    }
+   },
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14,
+     "lag": 1
+    },
+    "op": "<",
+    "b": 45
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14
+    },
+    "op": ">",
+    "b": 60
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 10
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Una vela verde que se come a la roja anterior tras un tramo flojo.",
+  "compra": "La vela de hoy borra la caída de ayer, con el RSI bajo.",
+  "vende": "El RSI pasa de 60, pierde el mínimo de 10 velas, o pasan 20.",
+  "falla": "Falla porque una sola vela dice poco."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha P01",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

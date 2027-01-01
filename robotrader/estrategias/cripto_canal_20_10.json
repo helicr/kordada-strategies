@@ -1,0 +1,63 @@
+{
+ "esquema": 1,
+ "id": "cripto_canal_20_10",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T06"
+ ],
+ "familia": "tendencia",
+ "clase": "cripto",
+ "definicion": {
+  "key": "cripto_canal_20_10",
+  "nombre": "Ruptura de canal 20/10 con filtro (cripto)",
+  "idea": "Compra al cerrar sobre el máximo de 20 días si el precio está sobre su media de 100; vende al cerrar bajo el mínimo de 10 días. Sin volumen.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "max",
+     "n": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 100
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 10
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Compra cuando el precio supera su máximo de 20 días con la tendencia a favor. Vende cuando pierde el mínimo de 10 días.",
+  "compra": "Cierra sobre el máximo de 20 velas, con el precio sobre su media de 100.",
+  "vende": "Cierra bajo el mínimo de 10 velas.",
+  "falla": "Falla con las falsas rupturas: compra arriba y el precio vuelve atrás."
+ },
+ "fuente": {
+  "titulo": "Hudson y Urquhart, Technical trading and cryptocurrencies (Annals of Operations Research)",
+  "url": "https://d-nb.info/1202710646/34"
+ },
+ "evidencia": "De casi 15.000 reglas técnicas, la ruptura de canal fue de las mejores dentro de la muestra en Bitcoin y Litecoin.",
+ "cuidado": "Fuera de la muestra, ninguna regla ganó en Bitcoin; sí en otras criptos. Es justo lo que hay que comprobar aquí."
+}

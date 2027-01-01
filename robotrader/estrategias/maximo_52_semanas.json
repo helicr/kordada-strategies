@@ -1,0 +1,55 @@
+{
+ "esquema": 1,
+ "id": "maximo_52_semanas",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T07"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "maximo_52_semanas",
+  "nombre": "Nuevo máximo de 252 velas",
+  "idea": "Compra lo que marca un máximo de un año y lo aguanta mientras no se desplome.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "max",
+     "n": 252
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 126
+    }
+   }
+  ],
+  "trailing_pct": 25,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compra lo que marca un máximo de un año y lo aguanta mientras no se desplome.",
+  "compra": "Cierra sobre el máximo de las 252 velas anteriores.",
+  "vende": "Cierra bajo el mínimo de 126 velas, o cae un 25 % desde su máximo.",
+  "falla": "Falla cuando compra en plena euforia, justo antes de una corrección."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T07",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,56 @@
+{
+ "esquema": 1,
+ "id": "keltner_ruptura",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T12"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "keltner_ruptura",
+  "nombre": "Ruptura del canal de Keltner",
+  "idea": "Compra cuando el precio se sale por arriba de su canal normal.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "keltner_up",
+     "n": 20,
+     "k": 2
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "ema",
+     "n": 20
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compra cuando el precio se sale por arriba de su canal normal.",
+  "compra": "Cierra por encima de la banda alta de Keltner.",
+  "vende": "Vuelve por debajo de su media de 20 velas.",
+  "falla": "Falla cuando la ruptura es una reacción de un día."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T12",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

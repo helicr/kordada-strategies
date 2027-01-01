@@ -1,0 +1,59 @@
+{
+ "esquema": 1,
+ "id": "momentum_12m",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M05"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "momentum_12m",
+  "nombre": "Momentum de 12 meses (TSMOM)",
+  "idea": "Dentro si el activo sube en los últimos 12 meses (252 velas) y está sobre su media de 200 días; fuera si la variación de 12 meses se vuelve negativa.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "roc",
+     "n": 252
+    },
+    "op": ">",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "roc",
+     "n": 252
+    },
+    "op": "<",
+    "b": 0
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Está dentro si el precio ha subido en las últimas 252 velas y está sobre su media de 200 días.",
+  "compra": "Vale más que hace 252 velas y está sobre su media de 200.",
+  "vende": "Vale menos que hace 252 velas.",
+  "falla": "Falla al final de una crisis, cuando todo gira de golpe."
+ },
+ "fuente": {
+  "titulo": "Moskowitz, Ooi y Pedersen, Time series momentum (Journal of Financial Economics, 2012)",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0304405X11002613"
+ },
+ "evidencia": "La rentabilidad de los últimos 12 meses predijo la siguiente en los 58 futuros estudiados (índices, divisas, materias primas y bonos), 1985-2009.",
+ "cuidado": "Pierde en los giros bruscos al final de una crisis. Las 252 velas son de bolsa: en cripto equivalen a unos 8 meses y medio."
+}

@@ -1,0 +1,61 @@
+{
+ "esquema": 1,
+ "id": "rsi_fuerza",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M07"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "rsi_fuerza",
+  "nombre": "RSI como fuerza",
+  "idea": "Usa el RSI al revés de lo habitual: compra fuerza, no caídas.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14
+    },
+    "op": "cruza_arriba",
+    "b": 55
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14
+    },
+    "op": "<",
+    "b": 45
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Usa el RSI al revés de lo habitual: compra fuerza, no caídas.",
+  "compra": "El RSI pasa de 55 con el precio sobre su media de 200.",
+  "vende": "El RSI baja de 45.",
+  "falla": "Falla cuando el precio va y viene alrededor del nivel."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M07",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

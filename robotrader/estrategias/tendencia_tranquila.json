@@ -1,0 +1,77 @@
+{
+ "esquema": 1,
+ "id": "tendencia_tranquila",
+ "version": 1,
+ "fecha": "2026-12-28",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "AC08"
+ ],
+ "familia": "acciones-etf-fondos-reit",
+ "clase": "ambos",
+ "definicion": {
+  "key": "tendencia_tranquila",
+  "nombre": "Tendencia tranquila, 10 días",
+  "idea": "Se sube unos días a una subida cuando el precio se mueve menos que de costumbre.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   },
+   {
+    "a": {
+     "ind": "atr",
+     "n": 10
+    },
+    "op": "<",
+    "b": {
+     "ind": "atr",
+     "n": 20
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "sma",
+     "n": 50
+    }
+   },
+   {
+    "a": {
+     "ind": "atr",
+     "n": 10
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "atr",
+     "n": 20
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 10
+ },
+ "llano": {
+  "resumen": "Se sube unos días a una subida cuando el precio se mueve menos que de costumbre.",
+  "compra": "El precio está sobre su media de 50 días y se mueve menos en los últimos 10 días que en los últimos 20.",
+  "vende": "Pierde la media de 50, el precio vuelve a moverse más de lo normal o pasan 10 días.",
+  "falla": "Falla cuando el precio sube y baja sin rumbo. Entra y sale a menudo, y los costes se notan."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha AC08",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía. Tu ficha dice «tendencia y vaivén compatibles» y 1 a 10 sesiones; la media de 50 días y medir el vaivén con el rango medio los he elegido yo, sin ajustarlos a tus activos.",
+ "cuidado": "La ficha está pensada para ETF apalancados, que quedan fuera de tus límites. Aquí se usa sin apalancamiento. Valídala antes de simularla."
+}

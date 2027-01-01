@@ -1,0 +1,61 @@
+{
+ "esquema": 1,
+ "id": "williams_r",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R09"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "definicion": {
+  "key": "williams_r",
+  "nombre": "Williams %R",
+  "idea": "Compra al salir de la zona baja y vende al salir de la alta.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "williams_r",
+     "n": 14
+    },
+    "op": "cruza_arriba",
+    "b": -80
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 100
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "williams_r",
+     "n": 14
+    },
+    "op": "cruza_abajo",
+    "b": -20
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 30
+ },
+ "llano": {
+  "resumen": "Compra al salir de la zona baja y vende al salir de la alta.",
+  "compra": "El indicador sube de −80 con el precio sobre su media de 100.",
+  "vende": "El indicador baja de −20, o pasan 30 velas.",
+  "falla": "Falla cuando el precio se queda pegado abajo."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha R09",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

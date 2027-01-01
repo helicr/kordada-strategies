@@ -1,0 +1,53 @@
+{
+ "esquema": 1,
+ "id": "etf_media_200",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T03"
+ ],
+ "familia": "tendencia",
+ "clase": "acciones",
+ "definicion": {
+  "key": "etf_media_200",
+  "nombre": "Precio sobre la media de 200 días (Faber)",
+  "idea": "Dentro del índice mientras cierra sobre su media de 200 días; fuera cuando cierra por debajo.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Está dentro mientras el precio cierra sobre su media de 200 días. Sale cuando cierra por debajo.",
+  "compra": "El precio cruza por encima de su media de 200 velas.",
+  "vende": "El precio cruza por debajo de su media de 200.",
+  "falla": "Falla cuando el precio cruza la media muchas veces seguidas."
+ },
+ "fuente": {
+  "titulo": "Faber, A Quantitative Approach to Tactical Asset Allocation (actualización de 2013)",
+  "url": "https://mebfaber.com/wp-content/uploads/2016/05/SSRN-id962461.pdf"
+ },
+ "evidencia": "Con la media de 10 meses (la de 200 días en mensual), rentabilidad parecida a la de las acciones con volatilidad y caídas de bonos, y gran estabilidad de parámetros.",
+ "cuidado": "Faber decide una vez al mes; en diario hay más entradas y salidas falsas. Sirve más para evitar caídas que para ganar a mantener."
+}

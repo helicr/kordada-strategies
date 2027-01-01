@@ -1,0 +1,53 @@
+{
+ "esquema": 1,
+ "id": "tortugas_55_20",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T06"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "tortugas_55_20",
+  "nombre": "Ruptura de 55 días (tortugas)",
+  "idea": "La regla clásica de Donchian: compra al superar el máximo de 55 días y vende al perder el mínimo de 20.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "max",
+     "n": 55
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 20
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Compra cuando el precio supera su máximo de 55 días. Vende cuando pierde el mínimo de 20 días.",
+  "compra": "Cierra sobre el máximo de 55 velas.",
+  "vende": "Cierra bajo el mínimo de 20 velas.",
+  "falla": "Falla casi siempre acierta poco: depende de unas pocas operaciones grandes."
+ },
+ "fuente": {
+  "titulo": "Hudson y Urquhart: las rupturas de canal entre las reglas más rentables en cripto",
+  "url": "https://d-nb.info/1202710646/34"
+ },
+ "evidencia": "Las rupturas de canal largas son una forma de seguir la tendencia, muy relacionada con el momentum de serie temporal.",
+ "cuidado": "Pocos aciertos (30-40 %), y el beneficio depende de pocas operaciones grandes."
+}

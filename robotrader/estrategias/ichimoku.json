@@ -1,0 +1,91 @@
+{
+ "esquema": 1,
+ "id": "ichimoku",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T10"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "ichimoku",
+  "nombre": "Ichimoku",
+  "idea": "Mira la nube de Ichimoku: por encima hay tendencia, dentro hay dudas.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "ichi_nube_alta",
+     "n": 9,
+     "m": 26,
+     "s": 52
+    }
+   },
+   {
+    "a": {
+     "ind": "ichi_tenkan",
+     "n": 9
+    },
+    "op": ">",
+    "b": {
+     "ind": "ichi_tenkan",
+     "n": 26
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "close",
+     "lag": 26
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "ichi_nube_alta",
+     "n": 9,
+     "m": 26,
+     "s": 52
+    }
+   },
+   {
+    "a": {
+     "ind": "ichi_tenkan",
+     "n": 9
+    },
+    "op": "<",
+    "b": {
+     "ind": "ichi_tenkan",
+     "n": 26
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Mira la nube de Ichimoku: por encima hay tendencia, dentro hay dudas.",
+  "compra": "El precio está sobre la nube, la línea rápida sobre la lenta y vale más que hace 26 velas.",
+  "vende": "El precio entra en la nube, o la línea rápida cae bajo la lenta.",
+  "falla": "Falla cuando no hay tendencia."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T10",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

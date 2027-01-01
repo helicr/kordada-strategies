@@ -1,0 +1,84 @@
+{
+ "esquema": 1,
+ "id": "retroceso_keltner",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T05"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "retroceso_keltner",
+  "nombre": "Retroceso en tendencia con Keltner (propuesta IA)",
+  "idea": "Con la tendencia de fondo al alza (EMA 50 sobre SMA 200), compra cuando el precio recupera la EMA de 20 tras un retroceso con RSI bajo; vende en la banda alta de Keltner o al perder la EMA de 50.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "ema",
+     "n": 50
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 200
+    }
+   },
+   {
+    "a": {
+     "ind": "rsi",
+     "n": 14,
+     "lag": 1
+    },
+    "op": "<",
+    "b": 45
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "ema",
+     "n": 20
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "keltner_up",
+     "n": 20,
+     "k": 2.5
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "ema",
+     "n": 50
+    }
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Con la tendencia al alza, compra cuando el precio se recupera tras un descanso. Vende si sube mucho o si la tendencia se rompe.",
+  "compra": "Con la tendencia al alza, el precio recupera su media de 20 tras un descanso.",
+  "vende": "Sube hasta la banda alta de Keltner, o cierra bajo su media de 50.",
+  "falla": "Falla cuando el descanso era en realidad el principio de una caída."
+ },
+ "fuente": {
+  "titulo": "Propuesta del asesor de IA de robo-trader (24/12/2026), sin estudio publicado detrás",
+  "url": ""
+ },
+ "evidencia": "Ninguna publicada: es una combinación razonable de piezas conocidas.",
+ "cuidado": "Más reglas implica más riesgo de ajustar al pasado. Exigirle lo mismo que a las demás."
+}

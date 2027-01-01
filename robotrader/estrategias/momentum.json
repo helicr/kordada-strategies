@@ -1,0 +1,26 @@
+{
+ "esquema": 1,
+ "id": "momentum",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M04"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "serie": true,
+ "nombre": "Momentum",
+ "llano": {
+  "resumen": "Compra lo que lleva tiempo subiendo con fuerza. Vende cuando pierde esa fuerza.",
+  "compra": "El precio pasa a valer más de un 5 % por encima de hace 90 velas y está sobre su media de 200.",
+  "vende": "Vale menos que hace 90 velas, o cae un 15 % desde su máximo.",
+  "falla": "Falla en los giros bruscos: tarda en salir."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo, M04",
+  "url": ""
+ },
+ "evidencia": "Viene con RoboTrader desde el principio. Mira su última validación.",
+ "cuidado": "Mover sus números hasta que el pasado salga bien no la mejora."
+}

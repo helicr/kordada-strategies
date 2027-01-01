@@ -1,0 +1,63 @@
+{
+ "esquema": 1,
+ "id": "macd_senal",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M01"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "macd_senal",
+  "nombre": "MACD, cruce de señal",
+  "idea": "Compara dos medias y compra cuando la subida empieza a acelerar.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "macd",
+     "n": 12,
+     "m": 26
+    },
+    "op": "cruza_arriba",
+    "b": {
+     "ind": "macd_senal",
+     "n": 12,
+     "m": 26,
+     "s": 9
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "macd",
+     "n": 12,
+     "m": 26
+    },
+    "op": "cruza_abajo",
+    "b": {
+     "ind": "macd_senal",
+     "n": 12,
+     "m": 26,
+     "s": 9
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compara dos medias y compra cuando la subida empieza a acelerar.",
+  "compra": "La línea MACD cruza por encima de su señal.",
+  "vende": "La línea MACD cruza por debajo de su señal.",
+  "falla": "Falla en mercados laterales: cruza muchas veces."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M01",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,59 @@
+{
+ "esquema": 1,
+ "id": "cripto_momentum_12s",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M04"
+ ],
+ "familia": "momentum",
+ "clase": "cripto",
+ "definicion": {
+  "key": "cripto_momentum_12s",
+  "nombre": "Momentum lento de 12 semanas (cripto)",
+  "idea": "Solo en el mercado si la variación de 84 días (12 semanas) es positiva y el precio está sobre su media de 50 días.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "roc",
+     "n": 84
+    },
+    "op": ">",
+    "b": 0
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "ema",
+     "n": 50
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "roc",
+     "n": 84
+    },
+    "op": "<",
+    "b": 0
+   }
+  ]
+ },
+ "llano": {
+  "resumen": "Está dentro si el precio lleva 12 semanas subiendo y sigue sobre su media de 50 días. Sale cuando esa subida desaparece.",
+  "compra": "Vale más que hace 84 velas y está sobre su media de 50.",
+  "vende": "Vale menos que hace 84 velas.",
+  "falla": "Falla en los giros bruscos: entra tarde y sale tarde."
+ },
+ "fuente": {
+  "titulo": "Kang y Ryu, Time-series momentum and market timing in Bitcoin (Risk Management, 2026)",
+  "url": "https://link.springer.com/article/10.1057/s41283-026-00234-7"
+ },
+ "evidencia": "En Bitcoin, las señales de momentum lentas (base de 12 semanas) dan mejor resultado ajustado a riesgo que las rápidas, que reaccionan al ruido.",
+ "cuidado": "Entra tarde y sale tarde: devuelve parte de la subida en los giros bruscos."
+}

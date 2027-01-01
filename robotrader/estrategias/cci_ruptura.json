@@ -1,0 +1,51 @@
+{
+ "esquema": 1,
+ "id": "cci_ruptura",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "M09"
+ ],
+ "familia": "momentum",
+ "clase": "ambos",
+ "definicion": {
+  "key": "cci_ruptura",
+  "nombre": "CCI, ruptura de +100",
+  "idea": "Compra cuando el precio se aleja con fuerza de lo habitual.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "cci",
+     "n": 20
+    },
+    "op": "cruza_arriba",
+    "b": 100
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "cci",
+     "n": 20
+    },
+    "op": "<",
+    "b": 0
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Compra cuando el precio se aleja con fuerza de lo habitual.",
+  "compra": "El CCI pasa de 100.",
+  "vende": "El CCI baja de 0.",
+  "falla": "Falla en las subidas de un solo día."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha M09",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

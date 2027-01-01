@@ -1,0 +1,70 @@
+{
+ "esquema": 1,
+ "id": "sar_parabolico",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "T11"
+ ],
+ "familia": "tendencia",
+ "clase": "ambos",
+ "definicion": {
+  "key": "sar_parabolico",
+  "nombre": "SAR parabólico",
+  "idea": "Unos puntos que se acercan al precio cada vez más deprisa.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "psar",
+     "k": 2,
+     "m": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "close",
+     "lag": 1
+    },
+    "op": "<=",
+    "b": {
+     "ind": "psar",
+     "k": 2,
+     "m": 20,
+     "lag": 1
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "psar",
+     "k": 2,
+     "m": 20
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 0
+ },
+ "llano": {
+  "resumen": "Unos puntos que se acercan al precio cada vez más deprisa.",
+  "compra": "El precio pasa por encima de los puntos.",
+  "vende": "El precio cierra por debajo de los puntos.",
+  "falla": "Falla en mercados laterales: salta de un lado a otro y paga comisiones."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha T11",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

@@ -1,0 +1,82 @@
+{
+ "esquema": 1,
+ "id": "doji",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "P02"
+ ],
+ "familia": "patrones-estacionalidad",
+ "clase": "ambos",
+ "definicion": {
+  "key": "doji",
+  "nombre": "Doji tras una caída",
+  "idea": "Tras una caída, una vela de duda y otra que confirma el giro.",
+  "entrada": [
+   {
+    "a": {
+     "ind": "cuerpo_rel",
+     "lag": 1
+    },
+    "op": "<",
+    "b": 0.1
+   },
+   {
+    "a": {
+     "ind": "roc",
+     "n": 5,
+     "lag": 1
+    },
+    "op": "<",
+    "b": -5
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "high",
+     "lag": 1
+    }
+   }
+  ],
+  "salida": [
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": ">",
+    "b": {
+     "ind": "sma",
+     "n": 20
+    }
+   },
+   {
+    "a": {
+     "ind": "close"
+    },
+    "op": "<",
+    "b": {
+     "ind": "min",
+     "n": 5
+    }
+   }
+  ],
+  "trailing_pct": 0,
+  "max_dias": 20
+ },
+ "llano": {
+  "resumen": "Tras una caída, una vela de duda y otra que confirma el giro.",
+  "compra": "Cae más de un 5 % en 5 velas, aparece un doji y la siguiente supera su máximo.",
+  "vende": "Llega a su media de 20, pierde el mínimo de 5 velas, o pasan 20.",
+  "falla": "Falla porque ocurre pocas veces y cuesta tener pruebas."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo de estrategias, ficha P02",
+  "url": ""
+ },
+ "evidencia": "Ninguna propia todavía: es una regla conocida, escrita con sus números habituales y sin ajustarlos a tus activos.",
+ "cuidado": "Que esté en el repositorio no quiere decir que gane. Valídala antes de simularla."
+}

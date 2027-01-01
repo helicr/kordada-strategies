@@ -1,0 +1,27 @@
+{
+ "esquema": 1,
+ "id": "reversion",
+ "version": 1,
+ "fecha": "2026-12-27",
+ "cambios": "Primera versión.",
+ "catalogo": [
+  "R01",
+  "R03"
+ ],
+ "familia": "reversion",
+ "clase": "ambos",
+ "serie": true,
+ "nombre": "Reversión a la media",
+ "llano": {
+  "resumen": "Compra tras una caída exagerada, esperando un rebote. Vende cuando el precio vuelve a su media.",
+  "compra": "La caída es exagerada para lo habitual y la recuperación esperada cubre las comisiones.",
+  "vende": "El precio vuelve a su media de 20 velas, o pasan 20 velas.",
+  "falla": "Falla en las caídas largas: compra barato algo que sigue bajando."
+ },
+ "fuente": {
+  "titulo": "Tu catálogo, R01 y R03",
+  "url": ""
+ },
+ "evidencia": "Viene con RoboTrader desde el principio. Mira su última validación.",
+ "cuidado": "Mover sus números hasta que el pasado salga bien no la mejora."
+}
