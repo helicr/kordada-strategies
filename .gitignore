@@ -1,0 +1,23 @@
+# Claves y secretos: nunca al repo (Kraken, eToro, etc.)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+secrets.*
+credentials.*
+*api-key*
+*apikey*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
