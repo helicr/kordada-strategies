@@ -19,3 +19,12 @@ giros violentos (*momentum crash*).
 | M11 | Divergencias RSI/MACD | Compra mínimo de precio más bajo con RSI/MACD más alto + confirmación; salida en divergencia contraria | RSI(14)/MACD, pivotes | 1h–diario | C A FX FU | Subjetiva; en tendencia dura semanas | Alto | 4 | sí |
 | M12 | Ruptura con volumen | Ruptura Donchian/resistencia con volumen > k× media; salida bajo nivel roto o trailing ATR | Volumen > 1,5–2× SMA(20) | 15m–diario | A C ETF | Volumen cripto poco fiable entre exchanges | Alto | 3 | sí |
 | M13 | Fuerza relativa vs índice | Comprar activos con ratio precio/índice en máximos y sobre su media; rotar mensual | RS 3–6 meses vs SPX/BTC | Semanal–mensual | A ETF C | El líder cae con el mercado; correlación en crisis | Medio | 3 | parcial |
+| M14 | Impulso + volumen + sesión con TP/SL fijos (tipo F-INVEST PLUS) | Señal buy/sell por vela de impulso (medias RMA rápida/lenta) filtrada por volumen y sesión horaria; salida por TP1/TP2/TP3 y SL a distancias fijas | Impulso 50/112 RMA, volumen lookback 10, sesiones configurables, TP/SL fijos (p. ej. oro 2m: TP 5/10/15, SL 10) | 1m–15m | MP FX C A | TP1 < SL exige winrate >60 % antes de costes; spread/deslizamiento en TF bajo; posible repaint en indicadores comerciales; muestra pequeña en reclamos de winrate | Alto | 3 | parcial |
+
+Nota M14 (2027-01-02): añadida a petición de Helí tras ver un reel del
+indicador premium F-INVEST PLUS EN (oro XAUUSD 2m, winrate anunciado 96 %
+sobre 50 operaciones, TP1 a ~6 USD y SL a ~9 USD). No se ha verificado
+backtest público ni ausencia de repaint; estado idea, a validar en el
+simulador con spread, comisiones y deslizamiento antes de cualquier uso.
+Venues: Kraken manual (oro no es cripto spot; xStock/Convert no aplica a
+oro), eToro por_confirmar (oro como CFD, instrumento y costes por cruzar).

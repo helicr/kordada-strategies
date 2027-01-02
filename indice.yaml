@@ -2,7 +2,7 @@
 # venues: modo api|api_demo|api_real|manual|no|por_confirmar; instrumento spot_cripto|xstock_convert|real|cfd|-
 # estado: idea | en simulacion | validada | descartada
 esquema: 2
-total: 285
+total: 286
 estrategias:
 - id: T01
   nombre: Cruce SMA rápida/lenta
@@ -5649,3 +5649,24 @@ estrategias:
       instrumento: '-'
       notas: API de eToro configurada en RoboTrader (Helí, 2027-01-01); instrumento real/CFD por familia
         pendiente de cruzar
+- id: M14
+  nombre: Impulso + volumen + sesión con TP/SL fijos (tipo F-INVEST PLUS)
+  familia: momentum
+  activos:
+  - materias-primas
+  - forex
+  - cripto
+  - acciones
+  timeframe: 1m–15m
+  dificultad: 3
+  estado: idea
+  venues:
+    kraken:
+      modo: manual
+      instrumento: '-'
+      notas: Oro no es cripto spot en Kraken; sin API para esta señal
+    etoro:
+      modo: por_confirmar
+      instrumento: cfd
+      notas: Oro en eToro como CFD; spread y overnight por cruzar. Reclamo comercial 96% winrate sin verificar
+        (2027-01-02)
