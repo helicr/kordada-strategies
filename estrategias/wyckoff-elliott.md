@@ -26,3 +26,11 @@ con definiciones mecánicas cerradas (pivotes, tamaño mínimo de FVG en ATR,
 qué cuenta como CHOCH) y validación en simulador con costes; el gráfico
 de ejemplo está etiquetado a posteriori y no prueba nada. Venues: Kraken
 api solo en cripto spot sin cortos; eToro por_confirmar según instrumento.
+| WY06 | SMC + cruce EMA 9/15 (ICT 9 & 15 EMA) | Tras tendencia y barrido de liquidez en OB, cruce EMA9 bajo EMA15 (o inverso) con MSS/BOS que deja FVG; entrada en retesteo de las EMA/FVG, SL sobre el retesteo (1R), TP 4R | EMA 9/15, FVG de 3 velas, TP 1:4 fijo | 5m–1h; FX, cripto, acciones, MP | Cruce EMA en lateral = latigazos; 1:4 exige recorrido que rara vez llega sin parciales; ejemplo etiquetado a posteriori | 3 / parcial |
+
+Nota WY06 (2027-01-02): variante de WY05 con confirmación mecánica por
+cruce EMA 9/15, de una imagen que envió Helí («ICT 9 & 15 EMA Strategy»,
+TP 1:4 alcanzado en el ejemplo). El cruce EMA hace la señal más
+backtesteable que el SMC puro; el 1:4 fijo hay que validarlo con
+parciales y costes, no darlo por hecho. Venues: Kraken api solo cripto
+spot sin cortos (el ejemplo es corto); eToro por_confirmar.

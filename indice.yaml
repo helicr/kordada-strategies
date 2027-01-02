@@ -2,7 +2,7 @@
 # venues: modo api|api_demo|api_real|manual|no|por_confirmar; instrumento spot_cripto|xstock_convert|real|cfd|-
 # estado: idea | en simulacion | validada | descartada
 esquema: 2
-total: 287
+total: 288
 estrategias:
 - id: T01
   nombre: Cruce SMA rápida/lenta
@@ -5686,6 +5686,26 @@ estrategias:
       modo: api
       instrumento: spot_cripto
       notas: Solo cripto spot y sin cortos; el lado sell no es ejecutable en spot
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: Instrumento real/CFD según activo por cruzar
+- id: WY06
+  nombre: SMC + cruce EMA 9/15 (ICT 9 & 15 EMA)
+  familia: wyckoff-elliott
+  activos:
+  - forex
+  - cripto
+  - acciones
+  - materias-primas
+  timeframe: 5m–1h
+  dificultad: 3
+  estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: Solo cripto spot sin cortos; lado largo ejecutable, corto no
     etoro:
       modo: por_confirmar
       instrumento: '-'
