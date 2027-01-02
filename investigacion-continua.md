@@ -76,3 +76,4 @@ verificación es una ficha sospechosa.
 | 2027-01-02 | WY05 SMC barrido+CHOCH+FVG/OB (287 total), a petición de Helí tras publicación BOS+CHOCH+FVG | Captura de Helí |
 | 2027-01-02 | WY06 SMC + cruce EMA 9/15 (288 total), imagen enviada por Helí | Captura de Helí |
 | 2027-01-02 | Variante larga de WY06 documentada (sin id nuevo; total 288) | Captura de Helí |
+| 2027-01-02 | OF10 footprint intravela nivel+absorción+delta+subasta incompleta (289 total), prompt/vídeo traído por Helí | Vídeo Boring Traders; glosarios order flow; Kraken WS v2 |

@@ -2,7 +2,7 @@
 # venues: modo api|api_demo|api_real|manual|no|por_confirmar; instrumento spot_cripto|xstock_convert|real|cfd|-
 # estado: idea | en simulacion | validada | descartada
 esquema: 2
-total: 288
+total: 289
 estrategias:
 - id: T01
   nombre: Cruce SMA rápida/lenta
@@ -5710,3 +5710,22 @@ estrategias:
       modo: por_confirmar
       instrumento: '-'
       notas: Instrumento real/CFD según activo por cruzar
+- id: OF10
+  nombre: 'Footprint intravela: nivel + absorción + delta + subasta incompleta'
+  familia: order-flow-volumen
+  activos:
+  - cripto
+  - futuros
+  timeframe: 1m–15m
+  dificultad: 5
+  estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: 'WS v2 trade da lado del taker: footprint construible en cripto spot, solo largos; costes
+        taker 1,6% ida/vuelta ponen el listón'
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: Sin feed tick con agresor conocido; footprint no construible
