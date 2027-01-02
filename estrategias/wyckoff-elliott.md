@@ -34,3 +34,10 @@ TP 1:4 alcanzado en el ejemplo). El cruce EMA hace la señal más
 backtesteable que el SMC puro; el 1:4 fijo hay que validarlo con
 parciales y costes, no darlo por hecho. Venues: Kraken api solo cripto
 spot sin cortos (el ejemplo es corto); eToro por_confirmar.
+
+Variante WY06 lado largo (imagen de Helí, 2027-01-02 noche): «9 & 15 EMA
+Reversal Trend / SMC» — tendencia bajista previa, barrido de liquidez en
+swing low, CHOCH, OB alcista como zona de interés, cruce EMA9 sobre EMA15
+con BOS como entrada confirmada, EMA como soporte dinámico en el retesteo
+y objetivo en el pool de liquidez (BSL) superior. Es la misma WY06 en
+largo, ejecutable en Kraken cripto spot; no se crea id nuevo.
