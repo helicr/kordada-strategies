@@ -73,3 +73,4 @@ verificación es una ficha sospechosa.
 | 2026-12-28 | Ampliación por activo: +112 estrategias (285 total, 26 familias), carpeta `activos/` (13 vistas), este documento. xStocks EEE solo Convert; perpetuos tensión 2x/10x; predicción solo simulación España | Kraken, CNMV, ESMA, DGOJ, BME, fuentes por ficha |
 | 2027-01-01 | Repo en GitHub helicr/kordada-rt-strategies; indice.yaml esquema v2 con venues Kraken/eToro, venues.md, validador, .gitignore | Helí; eToro builders |
 | 2027-01-02 | M14 impulso+volumen+sesión TP/SL fijos (286 total), a petición de Helí tras reel F-INVEST PLUS; reclamo 96 % sin verificar | Capturas de Helí |
+| 2027-01-02 | WY05 SMC barrido+CHOCH+FVG/OB (287 total), a petición de Helí tras publicación BOS+CHOCH+FVG | Captura de Helí |

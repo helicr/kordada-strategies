@@ -16,3 +16,13 @@ con invalidaciones precisas, no como señal.
 | EL01 | Comprar onda 3 | Tras onda 1 y corrección 2 (50–61,8 %), entrar al superar máximo de onda 1; stop bajo mínimo de onda 2; objetivo 1,618× onda 1 | ZigZag; reglas estrictas | Diario–semanal; índices, cripto, FX | Conteo alternativo: era ABC | 5 / manual |
 | EL02 | Comprar fin de C | Tras impulso 5, esperar A-B-C; comprar retroceso 38,2–61,8 % con confirmación; stop bajo C | Fibonacci del impulso | Diario; todos | Corrección se complica y C se extiende | 5 / manual |
 | EL03 | Escenarios e invalidación | Conteo principal + alternativo; tamaño según probabilidad; salir si se viola una regla; registrar conteos fechados sin reetiquetar | Dos conteos mínimo | Diario+; todos | Reetiquetar a posteriori = ficción | 5 / no automatizable |
+| WY05 | SMC: barrido de liquidez + CHOCH + entrada en FVG/OB | Tras tendencia con BOS sucesivos, barrido de liquidez (liquidity sweep) sobre mínimo/máximo previo y CHOCH (ruptura de estructura contra tendencia); entrada en retesteo del FVG (fair value gap) u order block (OB) dejado por el impulso, stop tras el extremo del barrido, objetivo liquidez opuesta/zona de demanda-oferta | Pivotes fractales N=2–5, FVG de 3 velas, retesteo sin cierre más allá del 50 % del gap | 5m–4h; FX, cripto, acciones, MP | Etiquetado subjetivo y a posteriori; en lateral CHOCH constantes; FVG se rellena sin girar; sin definición mecánica no es backtesteable | 4 / parcial |
+
+Nota WY05 (2027-01-02): añadida a petición de Helí tras una publicación de
+Facebook («BOS + CHOCH + FVG», contenido de IA según la propia plataforma,
+con venta de ebook). Es la familia Smart Money Concepts/ICT, derivada de
+Wyckoff (spring/upthrust = barrido de liquidez). Para RoboTrader solo vale
+con definiciones mecánicas cerradas (pivotes, tamaño mínimo de FVG en ATR,
+qué cuenta como CHOCH) y validación en simulador con costes; el gráfico
+de ejemplo está etiquetado a posteriori y no prueba nada. Venues: Kraken
+api solo en cripto spot sin cortos; eToro por_confirmar según instrumento.

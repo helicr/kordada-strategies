@@ -2,7 +2,7 @@
 # venues: modo api|api_demo|api_real|manual|no|por_confirmar; instrumento spot_cripto|xstock_convert|real|cfd|-
 # estado: idea | en simulacion | validada | descartada
 esquema: 2
-total: 286
+total: 287
 estrategias:
 - id: T01
   nombre: Cruce SMA rápida/lenta
@@ -5670,3 +5670,23 @@ estrategias:
       instrumento: cfd
       notas: Oro en eToro como CFD; spread y overnight por cruzar. Reclamo comercial 96% winrate sin verificar
         (2027-01-02)
+- id: WY05
+  nombre: 'SMC: barrido de liquidez + CHOCH + entrada en FVG/OB'
+  familia: wyckoff-elliott
+  activos:
+  - forex
+  - cripto
+  - acciones
+  - materias-primas
+  timeframe: 5m–4h
+  dificultad: 4
+  estado: idea
+  venues:
+    kraken:
+      modo: api
+      instrumento: spot_cripto
+      notas: Solo cripto spot y sin cortos; el lado sell no es ejecutable en spot
+    etoro:
+      modo: por_confirmar
+      instrumento: '-'
+      notas: Instrumento real/CFD según activo por cruzar
